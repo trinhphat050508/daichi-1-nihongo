@@ -1,0 +1,878 @@
+{
+  "id": "lesson-02",
+  "lesson": 2,
+  "title": "Bài 2 (第2課): Từ chỉ định 1 — これ / それ / あれ",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l02_01",
+      "lesson": 2,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "これは N です",
+      "kanjiIds": [
+        "014"
+      ],
+      "jp": "これは本です。",
+      "jpWithRuby": "これは<ruby>本<rt>ほん</rt></ruby>です。",
+      "hiragana": "これは ほんです。",
+      "romaji": "kore wa hon desu.",
+      "vi": "Đây là quyển sách.",
+      "acceptedJp": [
+        "これは本です",
+        "これはほんです"
+      ],
+      "acceptedVi": [
+        "Đây là quyển sách",
+        "Cái này là sách",
+        "Đây là sách"
+      ],
+      "blocksJp": [
+        "これは",
+        "本",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Đây",
+        "là",
+        "quyển sách",
+        "."
+      ],
+      "hints": {
+        "grammar": "これは N です (gần người nói)",
+        "vocab": "これ (cái này), 本 (sách)",
+        "template": "これは [Danh từ] です。"
+      },
+      "breakdown": [
+        {
+          "token": "これは",
+          "reading": "これは",
+          "role": "Chỉ định",
+          "note": "Vật gần người nói"
+        },
+        {
+          "token": "本",
+          "reading": "ほん",
+          "role": "Danh từ",
+          "note": "Kanji 014"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "これ đứng một mình làm chủ ngữ; không viết これ本."
+    },
+    {
+      "id": "s_l02_02",
+      "lesson": 2,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "それは N です",
+      "kanjiIds": [
+        "027",
+        "028"
+      ],
+      "jp": "それは辞書です。",
+      "jpWithRuby": "それは<ruby>辞書<rt>じしょ</rt></ruby>です。",
+      "hiragana": "それは じしょです。",
+      "romaji": "sore wa jisho desu.",
+      "vi": "Đó là quyển từ điển.",
+      "acceptedJp": [
+        "それは辞書です",
+        "それはじしょです"
+      ],
+      "acceptedVi": [
+        "Đó là quyển từ điển",
+        "Cái đó là từ điển",
+        "Đó là từ điển"
+      ],
+      "blocksJp": [
+        "それは",
+        "辞書",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Đó",
+        "là",
+        "từ điển",
+        "."
+      ],
+      "hints": {
+        "grammar": "それは N です (gần người nghe)",
+        "vocab": "それ (cái đó), 辞書 (từ điển)",
+        "template": "それは [Danh từ] です。"
+      },
+      "breakdown": [
+        {
+          "token": "それは",
+          "reading": "それは",
+          "role": "Chỉ định",
+          "note": "Vật gần người nghe"
+        },
+        {
+          "token": "辞書",
+          "reading": "じしょ",
+          "role": "Danh từ",
+          "note": "Ghép 辞(027)+書(028)"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Phân biệt これ (gần tôi) vs それ (gần bạn) vs あれ (xa cả hai)."
+    },
+    {
+      "id": "s_l02_03",
+      "lesson": 2,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "あれは 何ですか",
+      "kanjiIds": [
+        "019"
+      ],
+      "jp": "あれは何ですか。",
+      "jpWithRuby": "あれは<ruby>何<rt>なん</rt></ruby>ですか。",
+      "hiragana": "あれは なんですか。",
+      "romaji": "are wa nan desu ka.",
+      "vi": "Kia là cái gì vậy?",
+      "acceptedJp": [
+        "あれは何ですか",
+        "あれはなんですか"
+      ],
+      "acceptedVi": [
+        "Kia là cái gì?",
+        "Cái kia là gì vậy?",
+        "Đằng kia là cái gì?"
+      ],
+      "blocksJp": [
+        "あれは",
+        "何",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Kia",
+        "là",
+        "cái gì",
+        "?"
+      ],
+      "hints": {
+        "grammar": "あれは 何ですか",
+        "vocab": "あれ (cái kia), 何 (gì)",
+        "template": "あれは 何ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "あれは",
+          "reading": "あれは",
+          "role": "Chỉ định",
+          "note": "Vật xa cả hai"
+        },
+        {
+          "token": "何",
+          "reading": "なん",
+          "role": "Từ hỏi",
+          "note": "Đọc なん trước で"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Câu hỏi"
+        }
+      ],
+      "commonMistake": "Trả lời cho câu hỏi bằng あれ vẫn dùng あれ (あれは…です)."
+    },
+    {
+      "id": "s_l02_04",
+      "lesson": 2,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "この N は 〜 です",
+      "kanjiIds": [
+        "025",
+        "026"
+      ],
+      "jp": "この時計は私のです。",
+      "jpWithRuby": "この<ruby>時計<rt>とけい</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>のです。",
+      "hiragana": "このとけいは わたしのです。",
+      "romaji": "kono tokei wa watashi no desu.",
+      "vi": "Chiếc đồng hồ này là của tôi.",
+      "acceptedJp": [
+        "この時計は私のです",
+        "このとけいはわたしのです"
+      ],
+      "acceptedVi": [
+        "Chiếc đồng hồ này là của tôi",
+        "Đồng hồ này là của tôi"
+      ],
+      "blocksJp": [
+        "この",
+        "時計は",
+        "私の",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Chiếc đồng hồ này",
+        "là",
+        "của tôi",
+        "."
+      ],
+      "hints": {
+        "grammar": "この N は N2 の です",
+        "vocab": "時計 (đồng hồ), 私の (của tôi)",
+        "template": "この [Danh từ] は [Người] のです。"
+      },
+      "breakdown": [
+        {
+          "token": "この",
+          "reading": "この",
+          "role": "Chỉ định",
+          "note": "Luôn đi trước danh từ"
+        },
+        {
+          "token": "時計は",
+          "reading": "とけいは",
+          "role": "Chủ đề",
+          "note": "Đọc đặc biệt とけい"
+        },
+        {
+          "token": "私の",
+          "reading": "わたしの",
+          "role": "Sở hữu",
+          "note": "Lược bỏ danh từ 時計"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "時計 đọc là とけい (tokei), không đọc là じけい."
+    },
+    {
+      "id": "s_l02_05",
+      "lesson": 2,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "その N は だれのですか",
+      "kanjiIds": [
+        "030"
+      ],
+      "jp": "その紙はだれのですか。",
+      "jpWithRuby": "その<ruby>紙<rt>かみ</rt></ruby>はだれのですか。",
+      "hiragana": "そのかみは だれのですか。",
+      "romaji": "sono kami wa dare no desu ka.",
+      "vi": "Tờ giấy đó là của ai?",
+      "acceptedJp": [
+        "その紙はだれのですか",
+        "そのかみはだれのですか",
+        "その紙は誰のですか"
+      ],
+      "acceptedVi": [
+        "Tờ giấy đó là của ai?",
+        "Giấy đó là của ai vậy?"
+      ],
+      "blocksJp": [
+        "その",
+        "紙は",
+        "だれの",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Tờ giấy đó",
+        "là",
+        "của ai",
+        "?"
+      ],
+      "hints": {
+        "grammar": "その N は だれのですか",
+        "vocab": "紙 (giấy), だれ (ai)",
+        "template": "その [Danh từ] は だれのですか。"
+      },
+      "breakdown": [
+        {
+          "token": "その",
+          "reading": "その",
+          "role": "Chỉ định",
+          "note": "Đi kèm danh từ"
+        },
+        {
+          "token": "紙は",
+          "reading": "かみは",
+          "role": "Chủ đề",
+          "note": "Kanji 030"
+        },
+        {
+          "token": "だれの",
+          "reading": "だれの",
+          "role": "Từ hỏi sở hữu",
+          "note": "Của ai"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Câu hỏi"
+        }
+      ],
+      "commonMistake": "Hỏi vật là của ai: dùng だれの (dare no), không phải だれ."
+    },
+    {
+      "id": "s_l02_06",
+      "lesson": 2,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 ですか、N2 ですか",
+      "kanjiIds": [
+        "029",
+        "030"
+      ],
+      "jp": "これは手紙ですか、切手ですか。",
+      "jpWithRuby": "これは<ruby>手紙<rt>てがみ</rt></ruby>ですか、<ruby>切手<rt>きって</rt></ruby>ですか。",
+      "hiragana": "これは てがみですか、きってですか。",
+      "romaji": "kore wa tegami desu ka, kitte desu ka.",
+      "vi": "Đây là thư hay tem vậy?",
+      "acceptedJp": [
+        "これは手紙ですか、切手ですか",
+        "これはてがみですかきってですか"
+      ],
+      "acceptedVi": [
+        "Đây là thư hay tem?",
+        "Cái này là lá thư hay con tem?"
+      ],
+      "blocksJp": [
+        "これは",
+        "手紙",
+        "ですか、",
+        "切手",
+        "ですか。"
+      ],
+      "blocksVi": [
+        "Đây là",
+        "thư",
+        "hay",
+        "tem",
+        "?"
+      ],
+      "hints": {
+        "grammar": "N1 ですか、N2 ですか (câu hỏi lựa chọn)",
+        "vocab": "手紙 (thư), 切手 (tem)",
+        "template": "これは [N1] ですか、[N2] ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "これは",
+          "reading": "これは",
+          "role": "Chủ đề",
+          "note": "Gần người nói"
+        },
+        {
+          "token": "手紙",
+          "reading": "てがみ",
+          "role": "Danh từ",
+          "note": "Biến âm て+かみ → てがみ"
+        },
+        {
+          "token": "ですか、",
+          "reading": "ですか、",
+          "role": "Nghi vấn 1",
+          "note": "Vế chọn 1"
+        },
+        {
+          "token": "切手",
+          "reading": "きって",
+          "role": "Danh từ",
+          "note": "Âm ngắt きって"
+        },
+        {
+          "token": "ですか。",
+          "reading": "ですか。",
+          "role": "Nghi vấn 2",
+          "note": "Vế chọn 2"
+        }
+      ],
+      "commonMistake": "Câu hỏi lựa chọn không trả lời はい/いいえ mà nêu thẳng N1 hoặc N2."
+    },
+    {
+      "id": "s_l02_07",
+      "lesson": 2,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "これ / それ / あれ + の",
+      "kanjiIds": [
+        "013",
+        "014",
+        "027",
+        "028"
+      ],
+      "jp": "それは日本語の辞書です。",
+      "jpWithRuby": "それは<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>辞書<rt>じしょ</rt></ruby>です。",
+      "hiragana": "それは にほんごの じしょです。",
+      "romaji": "sore wa nihongo no jisho desu.",
+      "vi": "Đó là từ điển tiếng Nhật.",
+      "acceptedJp": [
+        "それは日本語の辞書です",
+        "それはにほんごのじしょです"
+      ],
+      "acceptedVi": [
+        "Đó là từ điển tiếng Nhật",
+        "Cái đó là quyển từ điển tiếng Nhật"
+      ],
+      "blocksJp": [
+        "それは",
+        "日本語の",
+        "辞書",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Đó là",
+        "từ điển",
+        "tiếng Nhật",
+        "."
+      ],
+      "hints": {
+        "grammar": "それは [N1] の [N2] です",
+        "vocab": "日本語 (tiếng Nhật), 辞書 (từ điển)",
+        "template": "それは [Ngôn ngữ] の [Vật] です。"
+      },
+      "breakdown": [
+        {
+          "token": "それは",
+          "reading": "それは",
+          "role": "Chủ đề",
+          "note": "Gần người nghe"
+        },
+        {
+          "token": "日本語の",
+          "reading": "にほんごの",
+          "role": "Bổ nghĩa",
+          "note": "Chuyên ngành/ngôn ngữ"
+        },
+        {
+          "token": "辞書",
+          "reading": "じしょ",
+          "role": "Danh từ",
+          "note": "Từ điển"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "辞書 có âm じ + しょ (chữ よ nhỏ)."
+    },
+    {
+      "id": "s_l02_08",
+      "lesson": 2,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "何の N ですか",
+      "kanjiIds": [
+        "019",
+        "014"
+      ],
+      "jp": "これは何の本ですか。",
+      "jpWithRuby": "これは<ruby>何<rt>なん</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>ですか。",
+      "hiragana": "これは なんの ほんですか。",
+      "romaji": "kore wa nan no hon desu ka.",
+      "vi": "Đây là sách về cái gì?",
+      "acceptedJp": [
+        "これは何の本ですか",
+        "これはなんのほんですか"
+      ],
+      "acceptedVi": [
+        "Đây là sách về cái gì?",
+        "Đây là sách gì vậy?"
+      ],
+      "blocksJp": [
+        "これは",
+        "何の",
+        "本",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Đây là",
+        "sách",
+        "về cái gì",
+        "?"
+      ],
+      "hints": {
+        "grammar": "何の N ですか (hỏi nội dung)",
+        "vocab": "何の (về cái gì), 本 (sách)",
+        "template": "これは 何の [Danh từ] ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "これは",
+          "reading": "これは",
+          "role": "Chủ đề",
+          "note": "Vật gần người nói"
+        },
+        {
+          "token": "何の",
+          "reading": "なんの",
+          "role": "Từ hỏi nội dung",
+          "note": "何 đứng trước の đọc なん"
+        },
+        {
+          "token": "本",
+          "reading": "ほん",
+          "role": "Danh từ",
+          "note": "Sách"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "何の hỏi thể loại/nội dung sách (không dùng なにの)."
+    },
+    {
+      "id": "s_l02_09",
+      "lesson": 2,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "あの N",
+      "kanjiIds": [
+        "015",
+        "020",
+        "021"
+      ],
+      "jp": "あの人は先生です。",
+      "jpWithRuby": "あの<ruby>人<rt>ひと</rt></ruby>は<ruby>先生<rt>せんせい</rt></ruby>です。",
+      "hiragana": "あのひとは せんせいです。",
+      "romaji": "ano hito wa sensei desu.",
+      "vi": "Người kia là giáo viên.",
+      "acceptedJp": [
+        "あの人は先生です",
+        "あのひとはせんせいです"
+      ],
+      "acceptedVi": [
+        "Người kia là giáo viên",
+        "Người đằng kia là thầy/cô giáo"
+      ],
+      "blocksJp": [
+        "あの",
+        "人は",
+        "先生",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Người kia",
+        "là",
+        "giáo viên",
+        "."
+      ],
+      "hints": {
+        "grammar": "あの N は N2 です",
+        "vocab": "あの人 (người kia), 先生 (giáo viên)",
+        "template": "あの人は [Nghề] です。"
+      },
+      "breakdown": [
+        {
+          "token": "あの",
+          "reading": "あの",
+          "role": "Chỉ định",
+          "note": "Xa cả hai người"
+        },
+        {
+          "token": "人は",
+          "reading": "ひとは",
+          "role": "Chủ đề",
+          "note": "Người"
+        },
+        {
+          "token": "先生",
+          "reading": "せんせい",
+          "role": "Danh từ",
+          "note": "Giáo viên"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Dùng あの + 人 (không dùng あれ + 人)."
+    },
+    {
+      "id": "s_l02_10",
+      "lesson": 2,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "そうです / そうではありません",
+      "kanjiIds": [
+        "038",
+        "028"
+      ],
+      "jp": "いいえ、そうではありません。教科書です。",
+      "jpWithRuby": "いいえ、そうではありません。<ruby>教科書<rt>きょうかしょ</rt></ruby>です。",
+      "hiragana": "いいえ、そうではありません。きょうかしょです。",
+      "romaji": "iie, sou dewa arimasen. kyoukasho desu.",
+      "vi": "Không, không phải vậy. Là sách giáo khoa.",
+      "acceptedJp": [
+        "いいえ、そうではありません。教科書です",
+        "いいえそうではありませんきょうかしょです",
+        "いいえ、そうじゃありません。教科書です"
+      ],
+      "acceptedVi": [
+        "Không, không phải vậy. Là sách giáo khoa.",
+        "Không phải thế, đó là sách giáo khoa."
+      ],
+      "blocksJp": [
+        "いいえ、",
+        "そう",
+        "ではありません。",
+        "教科書",
+        "です。"
+      ],
+      "blocksVi": [
+        "Không,",
+        "không phải vậy.",
+        "Là",
+        "sách giáo khoa."
+      ],
+      "hints": {
+        "grammar": "いいえ、そうではありません。",
+        "vocab": "教科書 (sách giáo khoa)",
+        "template": "いいえ、そうではありません。[N] です。"
+      },
+      "breakdown": [
+        {
+          "token": "いいえ、",
+          "reading": "いいえ、",
+          "role": "Phủ định",
+          "note": "Trả lời không"
+        },
+        {
+          "token": "そう",
+          "reading": "そう",
+          "role": "Phó từ",
+          "note": "Như vậy"
+        },
+        {
+          "token": "ではありません。",
+          "reading": "ではありません。",
+          "role": "Phủ định",
+          "note": "Lịch sự"
+        },
+        {
+          "token": "教科書",
+          "reading": "きょうかしょ",
+          "role": "Danh từ",
+          "note": "Ghép 教(038)+科+書(028)"
+        },
+        {
+          "token": "です。",
+          "reading": "です。",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "教科書 đọc là きょうかしょ (không phải きょかしょ)."
+    },
+    {
+      "id": "s_l02_11",
+      "lesson": 2,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab"
+      ],
+      "grammarPattern": "どれ",
+      "kanjiIds": [],
+      "jp": "あなたの傘はどれですか。",
+      "jpWithRuby": "あなたのかさはどれですか。",
+      "hiragana": "あなたの かさは どれですか。",
+      "romaji": "anata no kasa wa dore desu ka.",
+      "vi": "Cái ô của bạn là cái nào?",
+      "acceptedJp": [
+        "あなたの傘はどれですか",
+        "あなたのかさはどれですか"
+      ],
+      "acceptedVi": [
+        "Cái ô của bạn là cái nào?",
+        "Ô của bạn là cái nào vậy?"
+      ],
+      "blocksJp": [
+        "あなたの",
+        "傘は",
+        "どれ",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Ô của bạn",
+        "là",
+        "cái nào",
+        "?"
+      ],
+      "hints": {
+        "grammar": "N は どれですか (chọn từ 3 vật trở lên)",
+        "vocab": "傘 (ô/dù), どれ (cái nào)",
+        "template": "[Vật] は どれですか。"
+      },
+      "breakdown": [
+        {
+          "token": "あなたの",
+          "reading": "あなたの",
+          "role": "Sở hữu",
+          "note": "Của bạn"
+        },
+        {
+          "token": "傘は",
+          "reading": "かさは",
+          "role": "Chủ đề",
+          "note": "Chiếc ô"
+        },
+        {
+          "token": "どれ",
+          "reading": "どれ",
+          "role": "Từ hỏi",
+          "note": "Cái nào (≥3 vật)"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "どれ đứng một mình; どの phải đi kèm danh từ."
+    },
+    {
+      "id": "s_l02_12",
+      "lesson": 2,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "これ / 書類",
+      "kanjiIds": [
+        "034",
+        "035",
+        "028"
+      ],
+      "jp": "これは会社の書類です。",
+      "jpWithRuby": "これは<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>書類<rt>しょるい</rt></ruby>です。",
+      "hiragana": "これは かいしゃの しょるいです。",
+      "romaji": "kore wa kaisha no shorui desu.",
+      "vi": "Đây là giấy tờ của công ty.",
+      "acceptedJp": [
+        "これは会社の書類です",
+        "これはかいしゃのしょるいです"
+      ],
+      "acceptedVi": [
+        "Đây là giấy tờ của công ty",
+        "Cái này là tài liệu công ty"
+      ],
+      "blocksJp": [
+        "これは",
+        "会社の",
+        "書類",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Đây là",
+        "giấy tờ",
+        "của công ty",
+        "."
+      ],
+      "hints": {
+        "grammar": "これは N1 の N2 です",
+        "vocab": "会社 (công ty), 書類 (giấy tờ/tài liệu)",
+        "template": "これは [Tổ chức] の [Vật] です。"
+      },
+      "breakdown": [
+        {
+          "token": "これは",
+          "reading": "これは",
+          "role": "Chủ đề",
+          "note": "Gần người nói"
+        },
+        {
+          "token": "会社の",
+          "reading": "かいしゃの",
+          "role": "Sở hữu",
+          "note": "Ghép 会(034)+社(035)"
+        },
+        {
+          "token": "書類",
+          "reading": "しょるい",
+          "role": "Danh từ",
+          "note": "Chứa 書(028)"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "書類 đọc là しょるい (không có âm kéo dài)."
+    }
+  ]
+}

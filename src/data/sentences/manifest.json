@@ -1,0 +1,91 @@
+{
+  "version": "1.0.0",
+  "source": "だいち1 (Bài 1–11) & kanji-007-054.md",
+  "totalSentences": 144,
+  "sets": [
+    {
+      "id": "lesson-01",
+      "lesson": 1,
+      "title": "Bài 1 (第1課): Câu danh từ — Khẳng định & Phủ định",
+      "file": "lesson-01.json",
+      "count": 12
+    },
+    {
+      "id": "lesson-02",
+      "lesson": 2,
+      "title": "Bài 2 (第2課): Từ chỉ định 1 — これ / それ / あれ",
+      "file": "lesson-02.json",
+      "count": 12
+    },
+    {
+      "id": "lesson-03",
+      "lesson": 3,
+      "title": "Bài 3 (第3課): Từ chỉ định 2 — ここ / そこ / あそこ & Giá tiền",
+      "file": "lesson-03.json",
+      "count": 12
+    },
+    {
+      "id": "lesson-04",
+      "lesson": 4,
+      "title": "Bài 4 (第4課): Động từ 1 — Khẳng định & Phủ định phi quá khứ",
+      "file": "lesson-04.json",
+      "count": 12
+    },
+    {
+      "id": "lesson-05",
+      "lesson": 5,
+      "title": "Bài 5 (第5課): Động từ 2 — Thời gian & Thì quá khứ",
+      "file": "lesson-05.json",
+      "count": 12
+    },
+    {
+      "id": "lesson-06",
+      "lesson": 6,
+      "title": "Bài 6 (第6課): Động từ 3 — Di chuyển (行きます / 来ます / 帰ります)",
+      "file": "lesson-06.json",
+      "count": 12
+    },
+    {
+      "id": "lesson-07",
+      "lesson": 7,
+      "title": "Bài 7 (第7課): Tính từ 1 — Khẳng định & Phủ định phi quá khứ",
+      "file": "lesson-07.json",
+      "count": 12
+    },
+    {
+      "id": "lesson-08",
+      "lesson": 8,
+      "title": "Bài 8 (第8課): Câu tồn tại — あります / います",
+      "file": "lesson-08.json",
+      "count": 12
+    },
+    {
+      "id": "lesson-09",
+      "lesson": 9,
+      "title": "Bài 9 (第9課): Bổ ngữ が & Lý do (から)",
+      "file": "lesson-09.json",
+      "count": 12
+    },
+    {
+      "id": "lesson-10",
+      "lesson": 10,
+      "title": "Bài 10 (第10課): Động từ 4 — Đối tượng tiếp nhận & đưa hành động (に)",
+      "file": "lesson-10.json",
+      "count": 12
+    },
+    {
+      "id": "lesson-11",
+      "lesson": 11,
+      "title": "Bài 11 (第11課): Câu so sánh & Nối tính từ / danh từ",
+      "file": "lesson-11.json",
+      "count": 12
+    },
+    {
+      "id": "mixed-review",
+      "lesson": 0,
+      "title": "Tổng hợp liên bài (Bài 1–11 + Cụm Kanji + Xưng hô gia đình)",
+      "file": "mixed-review.json",
+      "count": 12
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "g08-01",
+    "lesson": 8,
+    "code": "8.1",
+    "title": "Có vật / người ở đâu (あります / います)",
+    "formula": "N1 (địa điểm) に N2 が あります / います。",
+    "explanation": "あります dùng cho đồ vật, cây cối, tòa nhà (không tự chuyển động); います dùng cho người và động vật. Hỏi vật: 何が, hỏi người: だれが.",
+    "examples": [
+      {
+        "ruby": "あそこに スーパーが あります。",
+        "vi": "Ở đằng kia có siêu thị."
+      },
+      {
+        "ruby": "あそこに <ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さんが います。",
+        "vi": "Ở đằng kia có anh Tanaka."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g08-02",
+    "lesson": 8,
+    "code": "8.2",
+    "title": "Mô tả vị trí tương đối (N1 の vị trí に)",
+    "formula": "N1 の <ruby>上<rt>うえ</rt></ruby>/<ruby>下<rt>した</rt></ruby>/<ruby>前<rt>まえ</rt></ruby>/<ruby>後<rt>うし</rt></ruby>ろ/<ruby>中<rt>なか</rt></ruby>/<ruby>隣<rt>となり</rt></ruby>... に",
+    "explanation": "Dùng の nối vật mốc N1 với từ chỉ vị trí: 上 (trên), 下 (dưới), 右 (phải), 左 (trái), 前 (trước), 後ろ (sau), 中 (trong), 外 (ngoài), 横 (bên cạnh), 隣 (kế bên), 間 (giữa).",
+    "examples": [
+      {
+        "ruby": "<ruby>駅<rt>えき</rt></ruby>の <ruby>前<rt>まえ</rt></ruby>に <ruby>銀<rt>ぎん</rt></ruby><ruby>行<rt>こう</rt></ruby>が あります。",
+        "vi": "Ở phía trước nhà ga có ngân hàng."
+      }
+    ],
+    "note": "Mở rộng: Trợ từ cuối câu よ báo thông tin mới (花屋の隣にありますよ); ね xác nhận điều cả hai cùng biết."
+  },
+  {
+    "id": "g08-03",
+    "lesson": 8,
+    "code": "8.3",
+    "title": "Nhấn mạnh địa điểm của chủ thể (N1 は N2 に います/あります)",
+    "formula": "N1 は N2 (địa điểm) に います / あります。",
+    "explanation": "Đưa chủ thể N1 lên đầu câu làm chủ đề với は để hỏi/trả lời nó đang ở đâu (hỏi: どこに).",
+    "examples": [
+      {
+        "ruby": "リンさんは ロビーに います。",
+        "vi": "Bạn Lin đang ở đại sảnh."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g08-04",
+    "lesson": 8,
+    "code": "8.4",
+    "title": "Đếm số người (～人 います) & Liệt kê tiêu biểu (や)",
+    "formula": "N (người) が ～<ruby>人<rt>にん</rt></ruby> います。／ N1 や N2",
+    "explanation": "Hỏi số người dùng 何人 (なんにん). Bất quy tắc: 1 người = 一人 (ひとり), 2 người = 二人 (ふたり). Mở rộng: や liệt kê tiêu biểu một vài đối tượng (ám chỉ còn thứ khác nữa, khác と liệt kê hết).",
+    "examples": [
+      {
+        "ruby": "あそこに <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>が 4<ruby>人<rt>にん</rt></ruby> います。",
+        "vi": "Ở đằng kia có 4 sinh viên."
+      },
+      {
+        "ruby": "<ruby>町<rt>まち</rt></ruby>に <ruby>古<rt>ふる</rt></ruby>い <ruby>教<rt>きょう</rt></ruby><ruby>会<rt>かい</rt></ruby>や きれいな <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>が あります。",
+        "vi": "Trong thành phố có nhà thờ cũ, công viên đẹp (và nhiều nơi khác nữa)."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g08-05",
+    "lesson": 8,
+    "code": "8.5",
+    "title": "Kêu gọi chủ động cùng làm (Vましょう)",
+    "formula": "Vましょう。",
+    "explanation": "Dùng kêu gọi mọi người cùng làm hành động hoặc đáp lại đồng ý với lời mời Vませんか.",
+    "examples": [
+      {
+        "ruby": "<ruby>一<rt>いっ</rt></ruby><ruby>緒<rt>しょ</rt></ruby>に <ruby>歌<rt>うた</rt></ruby>いましょう。",
+        "vi": "Chúng ta cùng hát nào!"
+      }
+    ],
+    "note": "Phân biệt: Vませんか lịch sự hỏi ý người nghe; Vましょう chủ động rủ/kêu gọi hơn."
+  }
+]

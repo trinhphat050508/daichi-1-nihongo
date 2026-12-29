@@ -1,0 +1,829 @@
+{
+  "id": "lesson-09",
+  "lesson": 9,
+  "title": "Bài 9 (第9課): Bổ ngữ が & Lý do (から)",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l09_01",
+      "lesson": 9,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N が 好きです",
+      "kanjiIds": [
+        "042"
+      ],
+      "jp": "私は水泳が好きです。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>水泳<rt>すいえい</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。",
+      "hiragana": "わたしは すいえいが すきです。",
+      "romaji": "watashi wa suiei ga suki desu.",
+      "vi": "Tôi thích bơi lội.",
+      "acceptedJp": [
+        "私は水泳が好きです",
+        "わたしはすいえいがすきです",
+        "水泳が好きです"
+      ],
+      "acceptedVi": [
+        "Tôi thích bơi lội",
+        "Tôi thích bơi"
+      ],
+      "blocksJp": [
+        "私は",
+        "水泳が",
+        "好きです",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "thích",
+        "bơi lội",
+        "."
+      ],
+      "hints": {
+        "grammar": "N が 好きです (thích)",
+        "vocab": "水泳 (bơi lội), 好き(な) (thích)",
+        "template": "私は [Thứ] が 好きです。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Người nói"
+        },
+        {
+          "token": "水泳が",
+          "reading": "すいえいが",
+          "role": "Bổ ngữ",
+          "note": "Dùng が trước 好き"
+        },
+        {
+          "token": "好きです",
+          "reading": "すきです",
+          "role": "Tính từ な",
+          "note": "Thích"
+        }
+      ],
+      "commonMistake": "Trước 好き / 嫌い luôn dùng が, KHÔNG dùng を."
+    },
+    {
+      "id": "s_l09_02",
+      "lesson": 9,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N が わかります",
+      "kanjiIds": [
+        "013",
+        "014"
+      ],
+      "jp": "私は日本語がわかります。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>日本語<rt>にほんご</rt></ruby>がわかります。",
+      "hiragana": "わたしは にほんごが わかります。",
+      "romaji": "watashi wa nihongo ga wakarimasu.",
+      "vi": "Tôi hiểu tiếng Nhật.",
+      "acceptedJp": [
+        "私は日本語がわかります",
+        "わたしはにほんごがわかります",
+        "日本語がわかります"
+      ],
+      "acceptedVi": [
+        "Tôi hiểu tiếng Nhật",
+        "Mình biết tiếng Nhật"
+      ],
+      "blocksJp": [
+        "私は",
+        "日本語が",
+        "わかります",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "hiểu",
+        "tiếng Nhật",
+        "."
+      ],
+      "hints": {
+        "grammar": "N が わかります (hiểu/biết)",
+        "vocab": "日本語 (tiếng Nhật), わかります (hiểu)",
+        "template": "私は [Ngôn ngữ] が わかります。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Người nói"
+        },
+        {
+          "token": "日本語が",
+          "reading": "にほんごが",
+          "role": "Bổ ngữ",
+          "note": "Dùng が trước わかります"
+        },
+        {
+          "token": "わかります",
+          "reading": "わかります",
+          "role": "Động từ",
+          "note": "Hiểu"
+        }
+      ],
+      "commonMistake": "Đừng nhầm dùng を — わかります luôn đi với が."
+    },
+    {
+      "id": "s_l09_03",
+      "lesson": 9,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N が 上手です",
+      "kanjiIds": [
+        "018",
+        "013",
+        "014",
+        "029"
+      ],
+      "jp": "山田さんは日本語が上手です。",
+      "jpWithRuby": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>です。",
+      "hiragana": "やまださんは にほんごが じょうずです。",
+      "romaji": "yamada-san wa nihongo ga jouzu desu.",
+      "vi": "Anh/chị Yamada giỏi tiếng Nhật.",
+      "acceptedJp": [
+        "山田さんは日本語が上手です",
+        "やまださんはにほんごがじょうずです"
+      ],
+      "acceptedVi": [
+        "Anh Yamada giỏi tiếng Nhật",
+        "Chị Yamada giỏi tiếng Nhật",
+        "Anh/chị Yamada giỏi tiếng Nhật"
+      ],
+      "blocksJp": [
+        "山田さんは",
+        "日本語が",
+        "上手です",
+        "。"
+      ],
+      "blocksVi": [
+        "Anh/chị Yamada",
+        "giỏi",
+        "tiếng Nhật",
+        "."
+      ],
+      "hints": {
+        "grammar": "N が 上手です (giỏi)",
+        "vocab": "上手(な) (giỏi/khéo)",
+        "template": "[Người] は [Kỹ năng] が 上手です。"
+      },
+      "breakdown": [
+        {
+          "token": "山田さんは",
+          "reading": "やまださんは",
+          "role": "Chủ đề",
+          "note": "Người khác"
+        },
+        {
+          "token": "日本語が",
+          "reading": "にほんごが",
+          "role": "Bổ ngữ",
+          "note": "Dùng が"
+        },
+        {
+          "token": "上手です",
+          "reading": "じょうずです",
+          "role": "Tính từ な",
+          "note": "Giỏi"
+        }
+      ],
+      "commonMistake": "Người Nhật hiếm khi tự khen mình 上手です (nói khiêm tốn)."
+    },
+    {
+      "id": "s_l09_04",
+      "lesson": 9,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "family",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Gia đình tôi: 父",
+      "kanjiIds": [
+        "034",
+        "035"
+      ],
+      "jp": "私の父は会社員です。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>父<rt>ちち</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
+      "hiragana": "わたしの ちちは かいしゃいんです。",
+      "romaji": "watashi no chichi wa kaishain desu.",
+      "vi": "Bố tôi là nhân viên công ty.",
+      "acceptedJp": [
+        "私の父は会社員です",
+        "わたしのちちはかいしゃいんです",
+        "父は会社員です"
+      ],
+      "acceptedVi": [
+        "Bố tôi là nhân viên công ty",
+        "Cha tôi là nhân viên công ty"
+      ],
+      "blocksJp": [
+        "私の",
+        "父は",
+        "会社員",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Bố tôi",
+        "là",
+        "nhân viên công ty",
+        "."
+      ],
+      "hints": {
+        "grammar": "Xưng hô bố mình: 父",
+        "vocab": "父 (bố tôi), 会社員 (nhân viên công ty)",
+        "template": "私の父は [Nghề] です。"
+      },
+      "breakdown": [
+        {
+          "token": "私の",
+          "reading": "わたしの",
+          "role": "Sở hữu",
+          "note": "Của tôi"
+        },
+        {
+          "token": "父は",
+          "reading": "ちちは",
+          "role": "Chủ đề",
+          "note": "Bố mình khi nói với người ngoài"
+        },
+        {
+          "token": "会社員",
+          "reading": "かいしゃいん",
+          "role": "Nghề nghiệp",
+          "note": "Nhân viên công ty"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Nói về bố MÌNH với người ngoài phải dùng 父 (chichi), KHÔNG dùng お父さん."
+    },
+    {
+      "id": "s_l09_05",
+      "lesson": 9,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "family",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Gia đình người khác: お父さん",
+      "kanjiIds": [
+        "018",
+        "016",
+        "020",
+        "021"
+      ],
+      "jp": "田中さんのお父さんは先生です。",
+      "jpWithRuby": "<ruby>田中<rt>たなか</rt></ruby>さんのお<ruby>父<rt>とう</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>です。",
+      "hiragana": "たなかさんの おとうさんは せんせいです。",
+      "romaji": "tanaka-san no otousan wa sensei desu.",
+      "vi": "Bố của anh/chị Tanaka là giáo viên.",
+      "acceptedJp": [
+        "田中さんのお父さんは先生です",
+        "たなかさんのおとうさんはせんせいです"
+      ],
+      "acceptedVi": [
+        "Bố của anh Tanaka là giáo viên",
+        "Bố của chị Tanaka là giáo viên",
+        "Bố của anh/chị Tanaka là giáo viên"
+      ],
+      "blocksJp": [
+        "田中さんの",
+        "お父さんは",
+        "先生",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Bố của anh/chị Tanaka",
+        "là",
+        "giáo viên",
+        "."
+      ],
+      "hints": {
+        "grammar": "Xưng hô bố người khác: お父さん",
+        "vocab": "お父さん (bố người khác), 先生 (giáo viên)",
+        "template": "[Tên] さんのお父さんは [Nghề] です。"
+      },
+      "breakdown": [
+        {
+          "token": "田中さんの",
+          "reading": "たなかさんの",
+          "role": "Sở hữu",
+          "note": "Của anh/chị Tanaka"
+        },
+        {
+          "token": "お父さんは",
+          "reading": "おとうさんは",
+          "role": "Chủ đề",
+          "note": "Bố người khác"
+        },
+        {
+          "token": "先生",
+          "reading": "せんせい",
+          "role": "Nghề",
+          "note": "Giáo viên"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Nói về bố NGƯỜI KHÁC luôn phải dùng お父さん (otousan)."
+    },
+    {
+      "id": "s_l09_06",
+      "lesson": 9,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "〜 から、〜 (lý do)",
+      "kanjiIds": [
+        "025"
+      ],
+      "jp": "時間がないですから、タクシーで行きます。",
+      "jpWithRuby": "<ruby>時間<rt>じかん</rt></ruby>がないですから、タクシーで<ruby>行<rt>い</rt></ruby>きます。",
+      "hiragana": "じかんがないですから、たくしーで いきます。",
+      "romaji": "jikan ga nai desu kara, takushii de ikimasu.",
+      "vi": "Vì không có thời gian nên tôi đi bằng taxi.",
+      "acceptedJp": [
+        "時間がないですから、タクシーで行きます",
+        "じかんがないですからたくしーでいきます",
+        "時間がありませんから、タクシーで行きます"
+      ],
+      "acceptedVi": [
+        "Vì không có thời gian nên tôi đi bằng taxi",
+        "Không có thời gian nên tôi đi taxi"
+      ],
+      "blocksJp": [
+        "時間がない",
+        "ですから、",
+        "タクシーで",
+        "行きます",
+        "。"
+      ],
+      "blocksVi": [
+        "Vì không có thời gian",
+        "nên tôi đi bằng taxi",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Lý do] から、[Kết quả]",
+        "vocab": "時間がない (không có thời gian), タクシー (taxi)",
+        "template": "[Lý do] から、[Kết quả]."
+      },
+      "breakdown": [
+        {
+          "token": "時間がない",
+          "reading": "じかんがない",
+          "role": "Lý do",
+          "note": "Không có thời gian"
+        },
+        {
+          "token": "ですから、",
+          "reading": "ですから、",
+          "role": "Liên từ",
+          "note": "から = vì / nên"
+        },
+        {
+          "token": "タクシーで",
+          "reading": "たくしーで",
+          "role": "Phương tiện",
+          "note": "Bằng taxi"
+        },
+        {
+          "token": "行きます",
+          "reading": "いきます",
+          "role": "Kết quả",
+          "note": "Đi"
+        }
+      ],
+      "commonMistake": "から đứng SAU mệnh đề lý do, ngược trật tự 'Vì...' ở đầu câu tiếng Việt."
+    },
+    {
+      "id": "s_l09_07",
+      "lesson": 9,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab"
+      ],
+      "grammarPattern": "どうして 〜 か",
+      "kanjiIds": [],
+      "jp": "どうして勉強しますか。",
+      "jpWithRuby": "どうして<ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
+      "hiragana": "どうして べんきょうしますか。",
+      "romaji": "doushite benkyou shimasu ka.",
+      "vi": "Tại sao bạn học bài?",
+      "acceptedJp": [
+        "どうして勉強しますか",
+        "どうしてべんきょうしますか"
+      ],
+      "acceptedVi": [
+        "Tại sao bạn học?",
+        "Tại sao bạn học bài vậy?"
+      ],
+      "blocksJp": [
+        "どうして",
+        "勉強しますか",
+        "。"
+      ],
+      "blocksVi": [
+        "Tại sao",
+        "bạn học bài",
+        "?"
+      ],
+      "hints": {
+        "grammar": "どうして [V] ますか (hỏi lý do)",
+        "vocab": "どうして (tại sao)",
+        "template": "どうして [V] ますか。"
+      },
+      "breakdown": [
+        {
+          "token": "どうして",
+          "reading": "どうして",
+          "role": "Từ hỏi lý do",
+          "note": "Tại sao"
+        },
+        {
+          "token": "勉強しますか",
+          "reading": "べんきょうしますか",
+          "role": "Động từ nghi vấn",
+          "note": "Học"
+        }
+      ],
+      "commonMistake": "Câu trả lời cho どうして luôn kết thúc bằng 〜 から (です)."
+    },
+    {
+      "id": "s_l09_08",
+      "lesson": 9,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N が 欲しいです",
+      "kanjiIds": [
+        "025",
+        "026"
+      ],
+      "jp": "私は新しい時計が欲しいです。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>時計<rt>とけい</rt></ruby>が<ruby>欲<rt>ほ</rt></ruby>しいです。",
+      "hiragana": "わたしは あたらしい とけいが ほしいです。",
+      "romaji": "watashi wa atarashii tokei ga hoshii desu.",
+      "vi": "Tôi muốn có chiếc đồng hồ mới.",
+      "acceptedJp": [
+        "私は新しい時計が欲しいです",
+        "わたしはあたらしいとけいがほしいです"
+      ],
+      "acceptedVi": [
+        "Tôi muốn một chiếc đồng hồ mới",
+        "Tôi muốn có đồng hồ mới"
+      ],
+      "blocksJp": [
+        "私は",
+        "新しい",
+        "時計が",
+        "欲しいです",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi muốn",
+        "chiếc đồng hồ mới",
+        "."
+      ],
+      "hints": {
+        "grammar": "N が 欲しいです (muốn có đồ vật)",
+        "vocab": "新しい (mới), 時計 (đồng hồ), 欲しい (muốn có)",
+        "template": "私は [Vật] が 欲しいです。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Người nói"
+        },
+        {
+          "token": "新しい",
+          "reading": "あたらしい",
+          "role": "いA bổ nghĩa",
+          "note": "Mới"
+        },
+        {
+          "token": "時計が",
+          "reading": "とけいが",
+          "role": "Bổ ngữ",
+          "note": "Dùng が"
+        },
+        {
+          "token": "欲しいです",
+          "reading": "ほしいです",
+          "role": "Tính từ い",
+          "note": "Muốn có"
+        }
+      ],
+      "commonMistake": "Trước 欲しい luôn dùng が (không dùng を)."
+    },
+    {
+      "id": "s_l09_09",
+      "lesson": 9,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "family",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "家族 / お母さん",
+      "kanjiIds": [
+        "029"
+      ],
+      "jp": "お母さんは料理が上手です。",
+      "jpWithRuby": "お<ruby>母<rt>かあ</rt></ruby>さんは<ruby>料理<rt>りょうり</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>です。",
+      "hiragana": "おかあさんは りょうりが じょうずです。",
+      "romaji": "okaasan wa ryouri ga jouzu desu.",
+      "vi": "Mẹ (của bạn) nấu ăn giỏi.",
+      "acceptedJp": [
+        "お母さんは料理が上手です",
+        "おかあさんはりょうりがじょうずです"
+      ],
+      "acceptedVi": [
+        "Mẹ bạn nấu ăn giỏi",
+        "Mẹ nấu ăn ngon/giỏi"
+      ],
+      "blocksJp": [
+        "お母さんは",
+        "料理が",
+        "上手です",
+        "。"
+      ],
+      "blocksVi": [
+        "Mẹ bạn",
+        "nấu ăn giỏi",
+        "."
+      ],
+      "hints": {
+        "grammar": "お母さんは N が 上手です",
+        "vocab": "お母さん (mẹ người khác / gọi trực tiếp), 料理 (nấu ăn)",
+        "template": "お母さんは 料理が 上手です。"
+      },
+      "breakdown": [
+        {
+          "token": "お母さんは",
+          "reading": "おかあさんは",
+          "role": "Chủ đề",
+          "note": "Mẹ người khác"
+        },
+        {
+          "token": "料理が",
+          "reading": "りょうりが",
+          "role": "Bổ ngữ",
+          "note": "Dùng が"
+        },
+        {
+          "token": "上手です",
+          "reading": "じょうずです",
+          "role": "Tính từ な",
+          "note": "Giỏi"
+        }
+      ],
+      "commonMistake": "Khi giới thiệu mẹ mình cho người ngoài, dùng 母 (はは), KHÔNG dùng お母さん."
+    },
+    {
+      "id": "s_l09_10",
+      "lesson": 9,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "少し + V",
+      "kanjiIds": [
+        "013",
+        "014"
+      ],
+      "jp": "日本語が少しわかります。",
+      "jpWithRuby": "<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>しわかります。",
+      "hiragana": "にほんごが すこし わかります。",
+      "romaji": "nihongo ga sukoshi wakarimasu.",
+      "vi": "Tôi hiểu một chút tiếng Nhật.",
+      "acceptedJp": [
+        "日本語が少しわかります",
+        "にほんごがすこしわかります"
+      ],
+      "acceptedVi": [
+        "Tôi hiểu một chút tiếng Nhật",
+        "Tôi biết sơ sơ tiếng Nhật"
+      ],
+      "blocksJp": [
+        "日本語が",
+        "少し",
+        "わかります",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi hiểu",
+        "một chút",
+        "tiếng Nhật",
+        "."
+      ],
+      "hints": {
+        "grammar": "少し + V (một chút)",
+        "vocab": "少し (một chút), わかります (hiểu)",
+        "template": "[Ngôn ngữ] が 少し わかります。"
+      },
+      "breakdown": [
+        {
+          "token": "日本語が",
+          "reading": "にほんごが",
+          "role": "Bổ ngữ",
+          "note": "Tiếng Nhật"
+        },
+        {
+          "token": "少し",
+          "reading": "すこし",
+          "role": "Phó từ mức độ",
+          "note": "Một chút"
+        },
+        {
+          "token": "わかります",
+          "reading": "わかります",
+          "role": "Động từ",
+          "note": "Hiểu"
+        }
+      ],
+      "commonMistake": "少し đi với khẳng định; ぜんぜん đi với phủ định."
+    },
+    {
+      "id": "s_l09_11",
+      "lesson": 9,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "ぜんぜん 〜 ません",
+      "kanjiIds": [
+        "044"
+      ],
+      "jp": "お金がぜんぜんありません。",
+      "jpWithRuby": "お<ruby>金<rt>かね</rt></ruby>がぜんぜんありません。",
+      "hiragana": "おかねが ぜんぜん ありません。",
+      "romaji": "okane ga zenzen arimasen.",
+      "vi": "Tôi hoàn toàn không có tiền.",
+      "acceptedJp": [
+        "お金がぜんぜんありません",
+        "おかねがぜんぜんありません",
+        "お金が全然ありません"
+      ],
+      "acceptedVi": [
+        "Tôi hoàn toàn không có tiền",
+        "Tôi chẳng có đồng nào"
+      ],
+      "blocksJp": [
+        "お金が",
+        "ぜんぜん",
+        "ありません",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi hoàn toàn",
+        "không có tiền",
+        "."
+      ],
+      "hints": {
+        "grammar": "ぜんぜん + phủ định (hoàn toàn không)",
+        "vocab": "お金 (tiền), ぜんぜん (hoàn toàn không)",
+        "template": "お金が ぜんぜん ありません。"
+      },
+      "breakdown": [
+        {
+          "token": "お金が",
+          "reading": "おかねが",
+          "role": "Chủ ngữ",
+          "note": "Tiền"
+        },
+        {
+          "token": "ぜんぜん",
+          "reading": "ぜんぜん",
+          "role": "Phó từ phủ định",
+          "note": "Hoàn toàn không"
+        },
+        {
+          "token": "ありません",
+          "reading": "ありません",
+          "role": "Phủ định",
+          "note": "Không có"
+        }
+      ],
+      "commonMistake": "ぜんぜん bắt buộc phải đi với động từ/tính từ phủ định."
+    },
+    {
+      "id": "s_l09_12",
+      "lesson": 9,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Lý do với 時々",
+      "kanjiIds": [
+        "025",
+        "028"
+      ],
+      "jp": "時々図書館へ行きます。静かですから。",
+      "jpWithRuby": "<ruby>時々<rt>ときどき</rt></ruby><ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>静<rt>しず</rt></ruby>かですから。",
+      "hiragana": "ときどき としょかんへ いきます。しずかですから。",
+      "romaji": "tokidoki toshokan e ikimasu. shizuka desu kara.",
+      "vi": "Thỉnh thoảng tôi đến thư viện. Vì ở đó yên tĩnh.",
+      "acceptedJp": [
+        "時々図書館へ行きます。静かですから",
+        "ときどきとしょかんへいきますしずかですから"
+      ],
+      "acceptedVi": [
+        "Thỉnh thoảng tôi đến thư viện. Vì ở đó yên tĩnh.",
+        "Đôi khi tôi đi thư viện vì yên tĩnh."
+      ],
+      "blocksJp": [
+        "時々",
+        "図書館へ",
+        "行きます。",
+        "静かですから",
+        "。"
+      ],
+      "blocksVi": [
+        "Thỉnh thoảng",
+        "tôi đi thư viện.",
+        "Vì yên tĩnh",
+        "."
+      ],
+      "hints": {
+        "grammar": "Nêu kết quả trước + [Lý do] から。",
+        "vocab": "時々 (đôi khi), 静か (yên tĩnh)",
+        "template": "時々 [Nơi] へ 行きます。静かですから。"
+      },
+      "breakdown": [
+        {
+          "token": "時々",
+          "reading": "ときどき",
+          "role": "Tần suất",
+          "note": "時(025)+々"
+        },
+        {
+          "token": "図書館へ",
+          "reading": "としょかんへ",
+          "role": "Hướng",
+          "note": "Thư viện"
+        },
+        {
+          "token": "行きます。",
+          "reading": "いきます。",
+          "role": "Kết quả",
+          "note": "Đi"
+        },
+        {
+          "token": "静かですから",
+          "reading": "しずかですから",
+          "role": "Lý do",
+          "note": "Vì yên tĩnh"
+        }
+      ],
+      "commonMistake": "Chú ý 時々 đọc biến âm là ときどき (tokidoki), không phải ときとき."
+    }
+  ]
+}

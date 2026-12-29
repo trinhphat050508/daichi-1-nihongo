@@ -1,0 +1,93 @@
+[
+  {
+    "id": "g06-01",
+    "lesson": 6,
+    "code": "6.1",
+    "title": "Hướng di chuyển (N へ 行きます / 来ます / 帰ります)",
+    "formula": "N (địa điểm) へ <ruby>行<rt>い</rt></ruby>きます / <ruby>来<rt>き</rt></ruby>ます / <ruby>帰<rt>かえ</rt></ruby>ります",
+    "explanation": "Trợ từ へ (viết 'he', đọc là え / e) chỉ hướng di chuyển đến địa điểm. Hỏi nơi đến dùng どこへ.",
+    "examples": [
+      {
+        "ruby": "わたしは ロンドンへ <ruby>行<rt>い</rt></ruby>きます。",
+        "vi": "Tôi đi tới Luân Đôn."
+      }
+    ],
+    "note": "Mở rộng: Từ để hỏi + へ + も + phủ định → 'không đi đâu cả' (どこへも 行きませんでした)."
+  },
+  {
+    "id": "g06-02",
+    "lesson": 6,
+    "code": "6.2",
+    "title": "Quy tắc dùng và KHÔNG dùng に với thời gian",
+    "formula": "N (thời gian có số) に V ／ N (tương đối) V",
+    "explanation": "Dùng に với mốc thời gian có con số (1時に, 4月に, 3月30日に) hoặc thứ trong tuần. KHÔNG dùng に với 朝, 今日, あした, 毎日, 去年, いつ.",
+    "examples": [
+      {
+        "ruby": "A：いつ <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>へ <ruby>来<rt>き</rt></ruby>ましたか。　B：3<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>に <ruby>来<rt>き</rt></ruby>ました。",
+        "vi": "A: Bạn đến Nhật khi nào? B: Tôi đến vào ngày 30/3."
+      },
+      {
+        "ruby": "<ruby>去<rt>きょ</rt></ruby><ruby>年<rt>ねん</rt></ruby> <ruby>来<rt>き</rt></ruby>ました。",
+        "vi": "Tôi đến vào năm ngoái (không có に)."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g06-03",
+    "lesson": 6,
+    "code": "6.3",
+    "title": "Phương tiện di chuyển (N で)",
+    "formula": "N (phương tiện) で <ruby>行<rt>い</rt></ruby>きます / <ruby>来<rt>き</rt></ruby>ます / <ruby>帰<rt>かえ</rt></ruby>ります",
+    "explanation": "Trợ từ で chỉ phương tiện đi lại (hỏi bằng なんで). Ngoại lệ quan trọng: đi bộ dùng 歩いて (あるいて) và KHÔNG thêm で.",
+    "examples": [
+      {
+        "ruby": "わたしは バスで <ruby>大<rt>たい</rt></ruby><ruby>使<rt>し</rt></ruby><ruby>館<rt>かん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+        "vi": "Tôi đi đến đại sứ quán bằng xe buýt."
+      },
+      {
+        "ruby": "<ruby>歩<rt>ある</rt></ruby>いて <ruby>行<rt>い</rt></ruby>きます。",
+        "vi": "Tôi đi bộ."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g06-04",
+    "lesson": 6,
+    "code": "6.4",
+    "title": "Làm gì cùng với ai (N と V)",
+    "formula": "N (người) と V",
+    "explanation": "Trợ từ と chỉ người cùng thực hiện hành động (hỏi bằng だれと). Đi một mình nói 一人で (ひとりで), không dùng と.",
+    "examples": [
+      {
+        "ruby": "わたしは <ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さんと <ruby>病<rt>びょう</rt></ruby><ruby>院<rt>いん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+        "vi": "Tôi đi bệnh viện cùng anh Tanaka."
+      },
+      {
+        "ruby": "<ruby>一<rt>ひと</rt></ruby><ruby>人<rt>り</rt></ruby>で <ruby>行<rt>い</rt></ruby>きます。",
+        "vi": "Tôi đi một mình."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g06-05",
+    "lesson": 6,
+    "code": "6.5",
+    "title": "Mời rủ lịch sự (Vませんか)",
+    "formula": "Vませんか。",
+    "explanation": "Dùng mời rủ người khác một cách lịch sự, tôn trọng ý kiến đối phương. Đồng ý: ええ、いいですね; Từ chối khéo: すみません。ちょっと…….",
+    "examples": [
+      {
+        "ruby": "<ruby>一<rt>いっ</rt></ruby><ruby>緒<rt>しょ</rt></ruby>に <ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を <ruby>食<rt>た</rt></ruby>べませんか。",
+        "vi": "Bạn ăn cơm trưa cùng tôi nhé?"
+      },
+      {
+        "ruby": "どこへも <ruby>行<rt>い</rt></ruby>きませんでした。",
+        "vi": "Tôi đã không đi đâu cả."
+      }
+    ],
+    "note": ""
+  }
+]

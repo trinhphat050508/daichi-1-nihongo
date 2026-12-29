@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans", "Noto Sans JP", system-ui, -apple-system, sans-serif;
+    --font-jp: "Noto Sans JP", "Plus Jakarta Sans", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    overflow-x: clip;
+  }
+}
+
+/* Japanese typography & Furigana (<ruby>/<rt>) */
+.font-jp {
+  font-family: var(--font-jp);
+  font-feature-settings: "palt";
+}
+
+ruby {
+  ruby-position: over;
+  ruby-align: center;
+  font-family: var(--font-jp);
+  font-feature-settings: "palt";
+}
+
+rt {
+  font-size: 0.58em;
+  line-height: 1.1;
+  font-weight: 500;
+  color: #475569;
+  letter-spacing: 0;
+  user-select: none;
+  transition: opacity 0.16s ease;
+}
+
+.dark rt {
+  color: #94a3b8;
+}
+
+/* Global or local furigana toggle */
+.hide-furigana rt,
+.force-hide-furigana rt {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+.force-show-furigana rt {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.jp-line {
+  font-family: var(--font-jp);
+  line-height: 2.2;
+}
+
+/* 3D Flashcard Flip */
+.perspective-1000 {
+  perspective: 1200px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Safe area bottom padding for mobile bottom nav */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.65);
+}

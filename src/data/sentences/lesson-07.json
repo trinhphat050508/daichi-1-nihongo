@@ -1,0 +1,876 @@
+{
+  "id": "lesson-07",
+  "lesson": 7,
+  "title": "Bài 7 (第7課): Tính từ 1 — Khẳng định & Phủ định phi quá khứ",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l07_01",
+      "lesson": 7,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "いA です",
+      "kanjiIds": [
+        "025",
+        "026"
+      ],
+      "jp": "この時計は高いです。",
+      "jpWithRuby": "この<ruby>時計<rt>とけい</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いです。",
+      "hiragana": "このとけいは たかいです。",
+      "romaji": "kono tokei wa takai desu.",
+      "vi": "Chiếc đồng hồ này đắt.",
+      "acceptedJp": [
+        "この時計は高いです",
+        "このとけいはたかいです"
+      ],
+      "acceptedVi": [
+        "Chiếc đồng hồ này đắt",
+        "Đồng hồ này mắc"
+      ],
+      "blocksJp": [
+        "この",
+        "時計は",
+        "高い",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Chiếc đồng hồ này",
+        "đắt",
+        "."
+      ],
+      "hints": {
+        "grammar": "N は [いA] です",
+        "vocab": "時計 (đồng hồ), 高い (đắt/cao)",
+        "template": "この [Vật] は [いA] です。"
+      },
+      "breakdown": [
+        {
+          "token": "この",
+          "reading": "この",
+          "role": "Chỉ định",
+          "note": "Đi kèm danh từ"
+        },
+        {
+          "token": "時計は",
+          "reading": "とけいは",
+          "role": "Chủ đề",
+          "note": "Đồng hồ"
+        },
+        {
+          "token": "高い",
+          "reading": "たかい",
+          "role": "Tính từ đuôi い",
+          "note": "Giữ nguyên い"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Lịch sự"
+        }
+      ],
+      "commonMistake": "Với tính từ đuôi い khẳng định, giữ nguyên い rồi thêm です."
+    },
+    {
+      "id": "s_l07_02",
+      "lesson": 7,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "いA くないです",
+      "kanjiIds": [
+        "014"
+      ],
+      "jp": "この本は新しくないです。",
+      "jpWithRuby": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しくないです。",
+      "hiragana": "このほんは あたらしくないです。",
+      "romaji": "kono hon wa atarashikunai desu.",
+      "vi": "Quyển sách này không mới.",
+      "acceptedJp": [
+        "この本は新しくないです",
+        "このほんはあたらしくないです",
+        "この本は新しくありません"
+      ],
+      "acceptedVi": [
+        "Quyển sách này không mới",
+        "Cuốn sách này không mới"
+      ],
+      "blocksJp": [
+        "この",
+        "本は",
+        "新しくない",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Quyển sách này",
+        "không mới",
+        "."
+      ],
+      "hints": {
+        "grammar": "Phủ định いA: bỏ い + くないです",
+        "vocab": "新しい (mới)",
+        "template": "この [Vật] は [いA bỏ い] くないです。"
+      },
+      "breakdown": [
+        {
+          "token": "この",
+          "reading": "この",
+          "role": "Chỉ định",
+          "note": "Này"
+        },
+        {
+          "token": "本は",
+          "reading": "ほんは",
+          "role": "Chủ đề",
+          "note": "Sách"
+        },
+        {
+          "token": "新しくない",
+          "reading": "あたらしくない",
+          "role": "Phủ định いA",
+          "note": "新しい → 新しくない"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Lịch sự",
+          "note": "Đuôi câu"
+        }
+      ],
+      "commonMistake": "Không viết 新しいではありません — phải bỏ い thành くない."
+    },
+    {
+      "id": "s_l07_03",
+      "lesson": 7,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "いい → よくない (ngoại lệ)",
+      "kanjiIds": [
+        "051",
+        "013"
+      ],
+      "jp": "今日は天気がよくないです。",
+      "jpWithRuby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がよくないです。",
+      "hiragana": "きょうは てんきが よくないです。",
+      "romaji": "kyou wa tenki ga yokunai desu.",
+      "vi": "Hôm nay thời tiết không đẹp.",
+      "acceptedJp": [
+        "今日は天気がよくないです",
+        "きょうはてんきがよくないです",
+        "今日は天気が良くないです"
+      ],
+      "acceptedVi": [
+        "Hôm nay thời tiết không đẹp",
+        "Hôm nay trời không đẹp"
+      ],
+      "blocksJp": [
+        "今日は",
+        "天気が",
+        "よくない",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Hôm nay",
+        "thời tiết",
+        "không đẹp",
+        "."
+      ],
+      "hints": {
+        "grammar": "いい phủ định thành よくないです",
+        "vocab": "天気 (thời tiết), いい (tốt/đẹp)",
+        "template": "今日は 天気が よくないです。"
+      },
+      "breakdown": [
+        {
+          "token": "今日は",
+          "reading": "きょうは",
+          "role": "Chủ đề",
+          "note": "Hôm nay"
+        },
+        {
+          "token": "天気が",
+          "reading": "てんきが",
+          "role": "Bổ ngữ",
+          "note": "Dùng が cho đặc điểm"
+        },
+        {
+          "token": "よくない",
+          "reading": "よくない",
+          "role": "Ngoại lệ いA",
+          "note": "いい → よくない"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Lịch sự",
+          "note": "Đuôi câu"
+        }
+      ],
+      "commonMistake": "Tuyệt đối KHÔNG nói いくない — ngoại lệ luôn là よくない."
+    },
+    {
+      "id": "s_l07_04",
+      "lesson": 7,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "なA です",
+      "kanjiIds": [
+        "028"
+      ],
+      "jp": "図書館は静かです。",
+      "jpWithRuby": "<ruby>図書館<rt>としょかん</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かです。",
+      "hiragana": "としょかんは しずかです。",
+      "romaji": "toshokan wa shizuka desu.",
+      "vi": "Thư viện yên tĩnh.",
+      "acceptedJp": [
+        "図書館は静かです",
+        "としょかんはしずかです"
+      ],
+      "acceptedVi": [
+        "Thư viện yên tĩnh",
+        "Thư viện rất yên tĩnh"
+      ],
+      "blocksJp": [
+        "図書館は",
+        "静か",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Thư viện",
+        "yên tĩnh",
+        "."
+      ],
+      "hints": {
+        "grammar": "N は [なA bỏ な] です",
+        "vocab": "図書館 (thư viện), 静か(な) (yên tĩnh)",
+        "template": "[Nơi] は [なA] です。"
+      },
+      "breakdown": [
+        {
+          "token": "図書館は",
+          "reading": "としょかんは",
+          "role": "Chủ đề",
+          "note": "Thư viện"
+        },
+        {
+          "token": "静か",
+          "reading": "しずか",
+          "role": "Tính từ đuôi な",
+          "note": "Bỏ な trước です"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Lịch sự",
+          "note": "Đuôi câu"
+        }
+      ],
+      "commonMistake": "Không để chữ な trước です (không viết 静かなです)."
+    },
+    {
+      "id": "s_l07_05",
+      "lesson": 7,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "なA ではありません",
+      "kanjiIds": [
+        "038",
+        "039"
+      ],
+      "jp": "この教室はきれいではありません。",
+      "jpWithRuby": "この<ruby>教室<rt>きょうしつ</rt></ruby>はきれいではありません。",
+      "hiragana": "このきょうしつは きれいではありません。",
+      "romaji": "kono kyoushitsu wa kirei dewa arimasen.",
+      "vi": "Lớp học này không sạch/đẹp.",
+      "acceptedJp": [
+        "この教室はきれいではありません",
+        "このきょうしつはきれいではありません",
+        "この教室はきれいじゃありません"
+      ],
+      "acceptedVi": [
+        "Lớp học này không sạch",
+        "Lớp học này không đẹp"
+      ],
+      "blocksJp": [
+        "この",
+        "教室は",
+        "きれい",
+        "ではありません",
+        "。"
+      ],
+      "blocksVi": [
+        "Lớp học này",
+        "không sạch/đẹp",
+        "."
+      ],
+      "hints": {
+        "grammar": "きれい là tính từ đuôi な (ngoại lệ!)",
+        "vocab": "教室 (lớp học), きれい(な) (sạch/đẹp)",
+        "template": "この教室は きれいではありません。"
+      },
+      "breakdown": [
+        {
+          "token": "この",
+          "reading": "この",
+          "role": "Chỉ định",
+          "note": "Này"
+        },
+        {
+          "token": "教室は",
+          "reading": "きょうしつは",
+          "role": "Chủ đề",
+          "note": "Lớp học"
+        },
+        {
+          "token": "きれい",
+          "reading": "きれい",
+          "role": "Tính từ đuôi な",
+          "note": "Dù kết thúc bằng い nhưng là なA"
+        },
+        {
+          "token": "ではありません",
+          "reading": "ではありません",
+          "role": "Phủ định",
+          "note": "Dạng của なA"
+        }
+      ],
+      "commonMistake": "きれい kết thúc bằng い nhưng LÀ tính từ đuôi な, không nói きれくない."
+    },
+    {
+      "id": "s_l07_06",
+      "lesson": 7,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "いA + N",
+      "kanjiIds": [
+        "014"
+      ],
+      "jp": "これはおもしろい本です。",
+      "jpWithRuby": "これはおもしろい<ruby>本<rt>ほん</rt></ruby>です。",
+      "hiragana": "これは おもしろい ほんです。",
+      "romaji": "kore wa omoshiroi hon desu.",
+      "vi": "Đây là quyển sách thú vị.",
+      "acceptedJp": [
+        "これはおもしろい本です",
+        "これはおもしろいほんです"
+      ],
+      "acceptedVi": [
+        "Đây là quyển sách thú vị",
+        "Đây là cuốn sách hay"
+      ],
+      "blocksJp": [
+        "これは",
+        "おもしろい",
+        "本",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Đây là",
+        "quyển sách",
+        "thú vị",
+        "."
+      ],
+      "hints": {
+        "grammar": "[いA] + N です",
+        "vocab": "おもしろい (thú vị/hay), 本 (sách)",
+        "template": "これは [いA] [Danh từ] です。"
+      },
+      "breakdown": [
+        {
+          "token": "これは",
+          "reading": "これは",
+          "role": "Chủ đề",
+          "note": "Đây"
+        },
+        {
+          "token": "おもしろい",
+          "reading": "おもしろい",
+          "role": "いA bổ nghĩa",
+          "note": "Đặt trực tiếp trước N"
+        },
+        {
+          "token": "本",
+          "reading": "ほん",
+          "role": "Danh từ",
+          "note": "Sách"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Lịch sự"
+        }
+      ],
+      "commonMistake": "Tính từ đuôi い đứng trước danh từ giữ nguyên い."
+    },
+    {
+      "id": "s_l07_07",
+      "lesson": 7,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab"
+      ],
+      "grammarPattern": "なA + な + N",
+      "kanjiIds": [],
+      "jp": "ここは便利な町です。",
+      "jpWithRuby": "ここは<ruby>便利<rt>べんり</rt></ruby>な<ruby>町<rt>まち</rt></ruby>です。",
+      "hiragana": "ここは べんりな まちです。",
+      "romaji": "koko wa benri na machi desu.",
+      "vi": "Đây là thị trấn/khu phố tiện lợi.",
+      "acceptedJp": [
+        "ここは便利な町です",
+        "ここはべんりなまちです"
+      ],
+      "acceptedVi": [
+        "Đây là thị trấn tiện lợi",
+        "Nơi này là khu phố tiện lợi"
+      ],
+      "blocksJp": [
+        "ここは",
+        "便利な",
+        "町",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Đây là",
+        "khu phố",
+        "tiện lợi",
+        "."
+      ],
+      "hints": {
+        "grammar": "[なA] + な + N です",
+        "vocab": "便利(な) (tiện lợi), 町 (thị trấn)",
+        "template": "ここは [なA] な [N] です。"
+      },
+      "breakdown": [
+        {
+          "token": "ここは",
+          "reading": "ここは",
+          "role": "Chủ đề",
+          "note": "Nơi này"
+        },
+        {
+          "token": "便利な",
+          "reading": "べんりな",
+          "role": "なA bổ nghĩa",
+          "note": "Giữ な trước danh từ"
+        },
+        {
+          "token": "町",
+          "reading": "まち",
+          "role": "Danh từ",
+          "note": "Thị trấn/khu phố"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Lịch sự"
+        }
+      ],
+      "commonMistake": "Đứng trước danh từ, なA bắt buộc phải có な."
+    },
+    {
+      "id": "s_l07_08",
+      "lesson": 7,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "とても / あまり",
+      "kanjiIds": [
+        "051",
+        "013"
+      ],
+      "jp": "今日はあまり寒くないです。",
+      "jpWithRuby": "<ruby>今日<rt>きょう</rt></ruby>はあまり<ruby>寒<rt>さむ</rt></ruby>くないです。",
+      "hiragana": "きょうは あまり さむくないです。",
+      "romaji": "kyou wa amari samukunai desu.",
+      "vi": "Hôm nay trời không lạnh lắm.",
+      "acceptedJp": [
+        "今日はあまり寒くないです",
+        "きょうはあまりさむくないです"
+      ],
+      "acceptedVi": [
+        "Hôm nay trời không lạnh lắm",
+        "Hôm nay không lạnh lắm"
+      ],
+      "blocksJp": [
+        "今日は",
+        "あまり",
+        "寒くない",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Hôm nay",
+        "không lạnh lắm",
+        "."
+      ],
+      "hints": {
+        "grammar": "あまり + phủ định (không ~ lắm)",
+        "vocab": "あまり (không ~ lắm), 寒い (lạnh)",
+        "template": "今日は あまり [いA くない] です。"
+      },
+      "breakdown": [
+        {
+          "token": "今日は",
+          "reading": "きょうは",
+          "role": "Chủ đề",
+          "note": "Hôm nay"
+        },
+        {
+          "token": "あまり",
+          "reading": "あまり",
+          "role": "Phó từ",
+          "note": "Đi với phủ định"
+        },
+        {
+          "token": "寒くない",
+          "reading": "さむくない",
+          "role": "Phủ định いA",
+          "note": "Không lạnh"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Lịch sự",
+          "note": "Đuôi câu"
+        }
+      ],
+      "commonMistake": "あまり luôn phải đi cùng thể phủ định."
+    },
+    {
+      "id": "s_l07_09",
+      "lesson": 7,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "どうですか",
+      "kanjiIds": [
+        "013",
+        "014",
+        "021"
+      ],
+      "jp": "日本の生活はどうですか。",
+      "jpWithRuby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>はどうですか。",
+      "hiragana": "にほんの せいかつは どうですか。",
+      "romaji": "nihon no seikatsu wa dou desu ka.",
+      "vi": "Cuộc sống ở Nhật thế nào?",
+      "acceptedJp": [
+        "日本の生活はどうですか",
+        "にほんのせいかつはどうですか"
+      ],
+      "acceptedVi": [
+        "Cuộc sống ở Nhật thế nào?",
+        "Cuộc sống Nhật Bản ra sao?"
+      ],
+      "blocksJp": [
+        "日本の",
+        "生活は",
+        "どう",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Cuộc sống ở Nhật",
+        "thế nào",
+        "?"
+      ],
+      "hints": {
+        "grammar": "N は どうですか (hỏi cảm nhận)",
+        "vocab": "生活 (cuộc sống), どう (thế nào)",
+        "template": "[N] は どうですか。"
+      },
+      "breakdown": [
+        {
+          "token": "日本の",
+          "reading": "にほんの",
+          "role": "Bổ nghĩa",
+          "note": "Ở Nhật"
+        },
+        {
+          "token": "生活は",
+          "reading": "せいかつは",
+          "role": "Chủ đề",
+          "note": "Cuộc sống"
+        },
+        {
+          "token": "どう",
+          "reading": "どう",
+          "role": "Từ hỏi",
+          "note": "Thế nào"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "Trả lời bằng tính từ: とても楽しいです."
+    },
+    {
+      "id": "s_l07_10",
+      "lesson": 7,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "S が、S (nhưng)",
+      "kanjiIds": [
+        "027",
+        "028"
+      ],
+      "jp": "この辞書は高いですが、とてもいいです。",
+      "jpWithRuby": "この<ruby>辞書<rt>じしょ</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いですが、とてもいいです。",
+      "hiragana": "このじしょは たかいですが、とても いいです。",
+      "romaji": "kono jisho wa takai desu ga, totemo ii desu.",
+      "vi": "Quyển từ điển này đắt nhưng rất tốt.",
+      "acceptedJp": [
+        "この辞書は高いですが、とてもいいです",
+        "このじしょはたかいですがとてもいいです"
+      ],
+      "acceptedVi": [
+        "Quyển từ điển này đắt nhưng rất tốt",
+        "Từ điển này mắc nhưng rất hay"
+      ],
+      "blocksJp": [
+        "この辞書は",
+        "高いですが、",
+        "とても",
+        "いいです",
+        "。"
+      ],
+      "blocksVi": [
+        "Từ điển này",
+        "đắt nhưng",
+        "rất tốt",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Câu 1] が、[Câu 2] (nhưng)",
+        "vocab": "高い (đắt), とても (rất), いい (tốt)",
+        "template": "[A] ですが、[B] です。"
+      },
+      "breakdown": [
+        {
+          "token": "この辞書は",
+          "reading": "このじしょは",
+          "role": "Chủ đề",
+          "note": "Từ điển này"
+        },
+        {
+          "token": "高いですが、",
+          "reading": "たかいですが、",
+          "role": "Vế 1 + liên từ",
+          "note": "が = nhưng"
+        },
+        {
+          "token": "とても",
+          "reading": "とても",
+          "role": "Phó từ",
+          "note": "Đi với khẳng định"
+        },
+        {
+          "token": "いいです",
+          "reading": "いいです",
+          "role": "Vế 2",
+          "note": "Tốt"
+        }
+      ],
+      "commonMistake": "とても đi với khẳng định; あまり đi với phủ định."
+    },
+    {
+      "id": "s_l07_11",
+      "lesson": 7,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "とても + なA",
+      "kanjiIds": [
+        "018",
+        "015"
+      ],
+      "jp": "山田さんはとても親切な人です。",
+      "jpWithRuby": "<ruby>山田<rt>やまだ</rt></ruby>さんはとても<ruby>親切<rt>しんせつ</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>です。",
+      "hiragana": "やまださんは とても しんせつな ひとです。",
+      "romaji": "yamada-san wa totemo shinsetsu na hito desu.",
+      "vi": "Anh/chị Yamada là người rất thân thiện.",
+      "acceptedJp": [
+        "山田さんはとても親切な人です",
+        "やまださんはとてもしんせつなひとです"
+      ],
+      "acceptedVi": [
+        "Anh Yamada là người rất thân thiện",
+        "Chị Yamada là người rất tốt bụng",
+        "Anh/chị Yamada là người rất thân thiện"
+      ],
+      "blocksJp": [
+        "山田さんは",
+        "とても",
+        "親切な",
+        "人",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Anh/chị Yamada",
+        "là người",
+        "rất thân thiện",
+        "."
+      ],
+      "hints": {
+        "grammar": "とても + なA な N です",
+        "vocab": "親切(な) (thân thiện/tốt bụng), 人 (người)",
+        "template": "[Tên] さんは とても 親切な 人です。"
+      },
+      "breakdown": [
+        {
+          "token": "山田さんは",
+          "reading": "やまださんは",
+          "role": "Chủ đề",
+          "note": "Người được tả"
+        },
+        {
+          "token": "とても",
+          "reading": "とても",
+          "role": "Phó từ",
+          "note": "Rất"
+        },
+        {
+          "token": "親切な",
+          "reading": "しんせつな",
+          "role": "なA bổ nghĩa",
+          "note": "Giữ な trước 人"
+        },
+        {
+          "token": "人",
+          "reading": "ひと",
+          "role": "Danh từ",
+          "note": "Kanji 015"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Lịch sự",
+          "note": "Đuôi câu"
+        }
+      ],
+      "commonMistake": "Đừng quên chữ な giữa 親切 và 人."
+    },
+    {
+      "id": "s_l07_12",
+      "lesson": 7,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "どんな N ですか",
+      "kanjiIds": [
+        "022",
+        "023"
+      ],
+      "jp": "さくら学校はどんな学校ですか。",
+      "jpWithRuby": "さくら<ruby>学校<rt>がっこう</rt></ruby>はどんな<ruby>学校<rt>がっこう</rt></ruby>ですか。",
+      "hiragana": "さくらがっこうは どんな がっこうですか。",
+      "romaji": "sakura gakkou wa donna gakkou desu ka.",
+      "vi": "Trường Sakura là ngôi trường như thế nào?",
+      "acceptedJp": [
+        "さくら学校はどんな学校ですか",
+        "さくらがっこうはどんながっこうですか"
+      ],
+      "acceptedVi": [
+        "Trường Sakura là ngôi trường như thế nào?",
+        "Trường Sakura là trường thế nào?"
+      ],
+      "blocksJp": [
+        "さくら学校は",
+        "どんな",
+        "学校",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Trường Sakura",
+        "là trường",
+        "như thế nào",
+        "?"
+      ],
+      "hints": {
+        "grammar": "N は どんな N ですか",
+        "vocab": "どんな (như thế nào + danh từ), 学校 (trường học)",
+        "template": "[A] は どんな [B] ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "さくら学校は",
+          "reading": "さくらがっこうは",
+          "role": "Chủ đề",
+          "note": "Trường Sakura"
+        },
+        {
+          "token": "どんな",
+          "reading": "どんな",
+          "role": "Từ hỏi tính chất",
+          "note": "Đi trước danh từ"
+        },
+        {
+          "token": "学校",
+          "reading": "がっこう",
+          "role": "Danh từ",
+          "note": "学(022)+校(023)"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "どう đứng một mình; どんな luôn đứng TRƯỚC danh từ."
+    }
+  ]
+}

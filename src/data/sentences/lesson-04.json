@@ -1,0 +1,768 @@
+{
+  "id": "lesson-04",
+  "lesson": 4,
+  "title": "Bài 4 (第4課): Động từ 1 — Khẳng định & Phủ định phi quá khứ",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l04_01",
+      "lesson": 4,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N を V ます",
+      "kanjiIds": [
+        "014"
+      ],
+      "jp": "私は本を読みます。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+      "hiragana": "わたしは ほんを よみます。",
+      "romaji": "watashi wa hon o yomimasu.",
+      "vi": "Tôi đọc sách.",
+      "acceptedJp": [
+        "私は本を読みます",
+        "わたしはほんをよみます",
+        "本を読みます"
+      ],
+      "acceptedVi": [
+        "Tôi đọc sách",
+        "Mình đọc sách"
+      ],
+      "blocksJp": [
+        "私は",
+        "本を",
+        "読みます",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "đọc",
+        "sách",
+        "."
+      ],
+      "hints": {
+        "grammar": "N を V ます (tân ngữ trực tiếp)",
+        "vocab": "本 (sách), 読みます (đọc)",
+        "template": "[Chủ ngữ] は [Tân ngữ] を [Động từ] ます。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Chủ ngữ"
+        },
+        {
+          "token": "本を",
+          "reading": "ほんを",
+          "role": "Tân ngữ",
+          "note": "を đọc là o"
+        },
+        {
+          "token": "読みます",
+          "reading": "よみます",
+          "role": "Động từ",
+          "note": "Khẳng định lịch sự"
+        }
+      ],
+      "commonMistake": "Trợ từ を đánh dấu đối tượng bị tác động trực tiếp."
+    },
+    {
+      "id": "s_l04_02",
+      "lesson": 4,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N を V ます",
+      "kanjiIds": [
+        "047",
+        "042"
+      ],
+      "jp": "毎朝水を飲みます。",
+      "jpWithRuby": "<ruby>毎朝<rt>まいあさ</rt></ruby><ruby>水<rt>みず</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。",
+      "hiragana": "まいあさ みずを のみます。",
+      "romaji": "maiasa mizu o nomimasu.",
+      "vi": "Mỗi sáng tôi uống nước.",
+      "acceptedJp": [
+        "毎朝水を飲みます",
+        "まいあさみずをのみます"
+      ],
+      "acceptedVi": [
+        "Mỗi sáng tôi uống nước",
+        "Sáng nào tôi cũng uống nước"
+      ],
+      "blocksJp": [
+        "毎朝",
+        "水を",
+        "飲みます",
+        "。"
+      ],
+      "blocksVi": [
+        "Mỗi sáng",
+        "tôi",
+        "uống nước",
+        "."
+      ],
+      "hints": {
+        "grammar": "Thời gian lặp lại + N を V ます",
+        "vocab": "毎朝 (mỗi sáng), 水 (nước), 飲みます (uống)",
+        "template": "毎朝 [Đồ uống] を 飲みます。"
+      },
+      "breakdown": [
+        {
+          "token": "毎朝",
+          "reading": "まいあさ",
+          "role": "Thời gian",
+          "note": "Không cần trợ từ に"
+        },
+        {
+          "token": "水を",
+          "reading": "みずを",
+          "role": "Tân ngữ",
+          "note": "Kanji 042"
+        },
+        {
+          "token": "飲みます",
+          "reading": "のみます",
+          "role": "Động từ",
+          "note": "Uống"
+        }
+      ],
+      "commonMistake": "Không đặt trợ từ に sau 毎朝, 毎日, 毎晩."
+    },
+    {
+      "id": "s_l04_03",
+      "lesson": 4,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N を V ません",
+      "kanjiIds": [
+        "048"
+      ],
+      "jp": "私は昼ごはんを食べません。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べません。",
+      "hiragana": "わたしは ひるごはんを たべません。",
+      "romaji": "watashi wa hirugohan o tabemasen.",
+      "vi": "Tôi không ăn cơm trưa.",
+      "acceptedJp": [
+        "私は昼ごはんを食べません",
+        "わたしはひるごはんをたべません",
+        "昼ごはんを食べません"
+      ],
+      "acceptedVi": [
+        "Tôi không ăn cơm trưa",
+        "Mình không ăn trưa"
+      ],
+      "blocksJp": [
+        "私は",
+        "昼ごはんを",
+        "食べません",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "không ăn",
+        "cơm trưa",
+        "."
+      ],
+      "hints": {
+        "grammar": "N を V ません (phủ định)",
+        "vocab": "昼ごはん (cơm trưa), 食べます (ăn)",
+        "template": "私は [Đồ ăn] を 食べません。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Người nói"
+        },
+        {
+          "token": "昼ごはんを",
+          "reading": "ひるごはんを",
+          "role": "Tân ngữ",
+          "note": "Chứa 昼(048)"
+        },
+        {
+          "token": "食べません",
+          "reading": "たべません",
+          "role": "Động từ phủ định",
+          "note": "Đổi ます → ません"
+        }
+      ],
+      "commonMistake": "Nhớ đổi đuôi ます sang ません để phủ định."
+    },
+    {
+      "id": "s_l04_04",
+      "lesson": 4,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Địa điểm で V ます",
+      "kanjiIds": [
+        "028"
+      ],
+      "jp": "図書館で勉強します。",
+      "jpWithRuby": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+      "hiragana": "としょかんで べんきょうします。",
+      "romaji": "toshokan de benkyou shimasu.",
+      "vi": "Tôi học bài ở thư viện.",
+      "acceptedJp": [
+        "図書館で勉強します",
+        "としょかんでべんきょうします"
+      ],
+      "acceptedVi": [
+        "Tôi học bài ở thư viện",
+        "Tôi học ở thư viện"
+      ],
+      "blocksJp": [
+        "図書館で",
+        "勉強します",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi học bài",
+        "ở thư viện",
+        "."
+      ],
+      "hints": {
+        "grammar": "Địa điểm で V ます (nơi diễn ra hành động)",
+        "vocab": "図書館 (thư viện), 勉強します (học)",
+        "template": "[Địa điểm] で [Động từ] ます。"
+      },
+      "breakdown": [
+        {
+          "token": "図書館で",
+          "reading": "としょかんで",
+          "role": "Địa điểm hành động",
+          "note": "Dùng で cho nơi xảy ra hành động"
+        },
+        {
+          "token": "勉強します",
+          "reading": "べんきょうします",
+          "role": "Động từ",
+          "note": "Học tập"
+        }
+      ],
+      "commonMistake": "Không dùng に thay で khi nói nơi làm hành động (勉強します)."
+    },
+    {
+      "id": "s_l04_05",
+      "lesson": 4,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "何を V ますか",
+      "kanjiIds": [
+        "047",
+        "019"
+      ],
+      "jp": "朝、何を食べますか。",
+      "jpWithRuby": "<ruby>朝<rt>あさ</rt></ruby>、<ruby>何<rt>なに</rt></ruby>を<ruby>食<rt>た</rt></ruby>べますか。",
+      "hiragana": "あさ、なにを たべますか。",
+      "romaji": "asa, nani o tabemasu ka.",
+      "vi": "Buổi sáng bạn ăn gì?",
+      "acceptedJp": [
+        "朝、何を食べますか",
+        "あさなにをたべますか",
+        "朝何を食べますか"
+      ],
+      "acceptedVi": [
+        "Buổi sáng bạn ăn gì?",
+        "Sáng bạn ăn gì?"
+      ],
+      "blocksJp": [
+        "朝、",
+        "何を",
+        "食べますか",
+        "。"
+      ],
+      "blocksVi": [
+        "Buổi sáng,",
+        "bạn ăn",
+        "gì",
+        "?"
+      ],
+      "hints": {
+        "grammar": "何を V ますか",
+        "vocab": "朝 (buổi sáng), 何 (gì), 食べます (ăn)",
+        "template": "朝、何を 食べますか。"
+      },
+      "breakdown": [
+        {
+          "token": "朝、",
+          "reading": "あさ、",
+          "role": "Thời gian",
+          "note": "Kanji 047"
+        },
+        {
+          "token": "何を",
+          "reading": "なにを",
+          "role": "Từ hỏi",
+          "note": "Trước を đọc là なに"
+        },
+        {
+          "token": "食べますか",
+          "reading": "たべますか",
+          "role": "Động từ nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "何 trước を luôn đọc là なに (nani), không đọc là なん."
+    },
+    {
+      "id": "s_l04_06",
+      "lesson": 4,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "V ませんか (rủ rê)",
+      "kanjiIds": [
+        "048"
+      ],
+      "jp": "一緒に昼ごはんを食べませんか。",
+      "jpWithRuby": "<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べませんか。",
+      "hiragana": "いっしょに ひるごはんを たべませんか。",
+      "romaji": "issho ni hirugohan o tabemasen ka.",
+      "vi": "Cùng ăn cơm trưa nhé?",
+      "acceptedJp": [
+        "一緒に昼ごはんを食べませんか",
+        "いっしょにひるごはんをたべませんか"
+      ],
+      "acceptedVi": [
+        "Cùng ăn cơm trưa nhé?",
+        "Bạn có muốn ăn trưa cùng không?",
+        "Đi ăn trưa cùng nhau nhé?"
+      ],
+      "blocksJp": [
+        "一緒に",
+        "昼ごはんを",
+        "食べませんか",
+        "。"
+      ],
+      "blocksVi": [
+        "Cùng nhau",
+        "ăn cơm trưa",
+        "nhé?"
+      ],
+      "hints": {
+        "grammar": "V ませんか (lời mời lịch sự)",
+        "vocab": "一緒に (cùng nhau), 昼ごはん (cơm trưa)",
+        "template": "一緒に [N] を [V] ませんか。"
+      },
+      "breakdown": [
+        {
+          "token": "一緒に",
+          "reading": "いっしょに",
+          "role": "Phó từ",
+          "note": "Cùng nhau"
+        },
+        {
+          "token": "昼ごはんを",
+          "reading": "ひるごはんを",
+          "role": "Tân ngữ",
+          "note": "Cơm trưa"
+        },
+        {
+          "token": "食べませんか",
+          "reading": "たべませんか",
+          "role": "Rủ rê",
+          "note": "Dùng phủ định nghi vấn để mời"
+        }
+      ],
+      "commonMistake": "V ませんか là lời rủ rê lịch sự, KHÔNG phải hỏi tại sao không ăn."
+    },
+    {
+      "id": "s_l04_07",
+      "lesson": 4,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab"
+      ],
+      "grammarPattern": "V ましょう",
+      "kanjiIds": [],
+      "jp": "はい、食べましょう。",
+      "jpWithRuby": "はい、<ruby>食<rt>た</rt></ruby>べましょう。",
+      "hiragana": "はい、たべましょう。",
+      "romaji": "hai, tabemashou.",
+      "vi": "Vâng, cùng ăn nào.",
+      "acceptedJp": [
+        "はい、食べましょう",
+        "はいたべましょう"
+      ],
+      "acceptedVi": [
+        "Vâng, cùng ăn nào",
+        "Vâng, ăn cùng nhé"
+      ],
+      "blocksJp": [
+        "はい、",
+        "食べましょう",
+        "。"
+      ],
+      "blocksVi": [
+        "Vâng,",
+        "cùng ăn nào",
+        "."
+      ],
+      "hints": {
+        "grammar": "V ましょう (đáp lời mời / đề xuất)",
+        "vocab": "はい (vâng), 食べましょう (cùng ăn nhé)",
+        "template": "はい、[V] ましょう。"
+      },
+      "breakdown": [
+        {
+          "token": "はい、",
+          "reading": "はい、",
+          "role": "Đồng ý",
+          "note": "Nhận lời mời"
+        },
+        {
+          "token": "食べましょう",
+          "reading": "たべましょう",
+          "role": "Đề xuất",
+          "note": "Đổi ます → ましょう"
+        }
+      ],
+      "commonMistake": "Khi đồng ý lời rủ V ませんか, dùng V ましょう."
+    },
+    {
+      "id": "s_l04_08",
+      "lesson": 4,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N を V ます",
+      "kanjiIds": [
+        "029",
+        "030",
+        "028"
+      ],
+      "jp": "私は手紙を書きます。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きます。",
+      "hiragana": "わたしは てがみを かきます。",
+      "romaji": "watashi wa tegami o kakimasu.",
+      "vi": "Tôi viết thư.",
+      "acceptedJp": [
+        "私は手紙を書きます",
+        "わたしはてがみをかきます",
+        "手紙を書きます"
+      ],
+      "acceptedVi": [
+        "Tôi viết thư",
+        "Mình viết thư"
+      ],
+      "blocksJp": [
+        "私は",
+        "手紙を",
+        "書きます",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "viết",
+        "thư",
+        "."
+      ],
+      "hints": {
+        "grammar": "N を V ます",
+        "vocab": "手紙 (thư), 書きます (viết)",
+        "template": "[Chủ ngữ] は 手紙を 書きます。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Người nói"
+        },
+        {
+          "token": "手紙を",
+          "reading": "てがみを",
+          "role": "Tân ngữ",
+          "note": "手(029)+紙(030)"
+        },
+        {
+          "token": "書きます",
+          "reading": "かきます",
+          "role": "Động từ",
+          "note": "Kanji 028"
+        }
+      ],
+      "commonMistake": "手紙 nghĩa là 'thư', KHÔNG phải 'giấy vệ sinh'."
+    },
+    {
+      "id": "s_l04_09",
+      "lesson": 4,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "何もしません",
+      "kanjiIds": [
+        "013",
+        "046",
+        "019"
+      ],
+      "jp": "日曜日、何もしません。",
+      "jpWithRuby": "<ruby>日曜日<rt>にちようび</rt></ruby>、<ruby>何<rt>なに</rt></ruby>もしません。",
+      "hiragana": "にちようび、なにも しません。",
+      "romaji": "nichiyoubi, nani mo shimasen.",
+      "vi": "Chủ nhật tôi không làm gì cả.",
+      "acceptedJp": [
+        "日曜日、何もしません",
+        "にちようびなにもしません",
+        "日曜日は何もしません"
+      ],
+      "acceptedVi": [
+        "Chủ nhật tôi không làm gì cả",
+        "Chủ nhật không làm gì hết"
+      ],
+      "blocksJp": [
+        "日曜日、",
+        "何も",
+        "しません",
+        "。"
+      ],
+      "blocksVi": [
+        "Chủ nhật,",
+        "không làm",
+        "gì cả",
+        "."
+      ],
+      "hints": {
+        "grammar": "何も + V ません (phủ định toàn phần)",
+        "vocab": "日曜日 (chủ nhật), 何も (không gì cả)",
+        "template": "[Ngày] は 何も しません。"
+      },
+      "breakdown": [
+        {
+          "token": "日曜日、",
+          "reading": "にちようび、",
+          "role": "Thời gian",
+          "note": "日(013)+曜(046)+日(013)"
+        },
+        {
+          "token": "何も",
+          "reading": "なにも",
+          "role": "Phủ định toàn phần",
+          "note": "Đi với đuôi phủ định"
+        },
+        {
+          "token": "しません",
+          "reading": "しません",
+          "role": "Động từ phủ định",
+          "note": "Không làm"
+        }
+      ],
+      "commonMistake": "何も luôn phải đi cùng động từ phủ định (ません)."
+    },
+    {
+      "id": "s_l04_10",
+      "lesson": 4,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Địa điểm で N を V ます",
+      "kanjiIds": [
+        "038",
+        "039",
+        "034"
+      ],
+      "jp": "教室で会話を勉強します。",
+      "jpWithRuby": "<ruby>教室<rt>きょうしつ</rt></ruby>で<ruby>会話<rt>かいわ</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+      "hiragana": "きょうしつで かいわを べんきょうします。",
+      "romaji": "kyoushitsu de kaiwa o benkyou shimasu.",
+      "vi": "Tôi học hội thoại ở lớp học.",
+      "acceptedJp": [
+        "教室で会話を勉強します",
+        "きょうしつでかいわをべんきょうします"
+      ],
+      "acceptedVi": [
+        "Tôi học hội thoại ở lớp học",
+        "Tôi luyện hội thoại trong lớp học"
+      ],
+      "blocksJp": [
+        "教室で",
+        "会話を",
+        "勉強します",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi học",
+        "hội thoại",
+        "ở lớp học",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Địa điểm] で [Tân ngữ] を [Động từ] ます",
+        "vocab": "教室 (lớp học), 会話 (hội thoại)",
+        "template": "[Nơi] で [N] を 勉強します。"
+      },
+      "breakdown": [
+        {
+          "token": "教室で",
+          "reading": "きょうしつで",
+          "role": "Địa điểm",
+          "note": "Dùng で"
+        },
+        {
+          "token": "会話を",
+          "reading": "かいわを",
+          "role": "Tân ngữ",
+          "note": "Chứa 会(034)"
+        },
+        {
+          "token": "勉強します",
+          "reading": "べんきょうします",
+          "role": "Động từ",
+          "note": "Học"
+        }
+      ],
+      "commonMistake": "Thứ tự tự nhiên: Thời gian → Địa điểm で → Tân ngữ を → Động từ."
+    },
+    {
+      "id": "s_l04_11",
+      "lesson": 4,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Công cụ で",
+      "kanjiIds": [
+        "013",
+        "014"
+      ],
+      "jp": "日本語で話します。",
+      "jpWithRuby": "<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>話<rt>はな</rt></ruby>します。",
+      "hiragana": "にほんごで はなします。",
+      "romaji": "nihongo de hanashimasu.",
+      "vi": "Tôi nói chuyện bằng tiếng Nhật.",
+      "acceptedJp": [
+        "日本語で話します",
+        "にほんごではなします"
+      ],
+      "acceptedVi": [
+        "Tôi nói bằng tiếng Nhật",
+        "Tôi nói chuyện bằng tiếng Nhật"
+      ],
+      "blocksJp": [
+        "日本語で",
+        "話します",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi nói chuyện",
+        "bằng tiếng Nhật",
+        "."
+      ],
+      "hints": {
+        "grammar": "Ngôn ngữ / phương tiện で V ます",
+        "vocab": "日本語 (tiếng Nhật), 話します (nói)",
+        "template": "[Ngôn ngữ] で 話します。"
+      },
+      "breakdown": [
+        {
+          "token": "日本語で",
+          "reading": "にほんごで",
+          "role": "Phương tiện/ngôn ngữ",
+          "note": "で chỉ phương tiện"
+        },
+        {
+          "token": "話します",
+          "reading": "はなします",
+          "role": "Động từ",
+          "note": "Nói"
+        }
+      ],
+      "commonMistake": "Dùng で cho phương tiện/ngôn ngữ (không dùng を hay に)."
+    },
+    {
+      "id": "s_l04_12",
+      "lesson": 4,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Động từ nhóm する",
+      "kanjiIds": [
+        "049",
+        "026"
+      ],
+      "jp": "毎晩計画します。",
+      "jpWithRuby": "<ruby>毎晩<rt>まいばん</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>します。",
+      "hiragana": "まいばん けいかくします。",
+      "romaji": "maiban keikaku shimasu.",
+      "vi": "Mỗi tối tôi lập kế hoạch.",
+      "acceptedJp": [
+        "毎晩計画します",
+        "まいばんけいかくします"
+      ],
+      "acceptedVi": [
+        "Mỗi tối tôi lập kế hoạch",
+        "Tối nào tôi cũng lập kế hoạch"
+      ],
+      "blocksJp": [
+        "毎晩",
+        "計画します",
+        "。"
+      ],
+      "blocksVi": [
+        "Mỗi tối",
+        "tôi lập kế hoạch",
+        "."
+      ],
+      "hints": {
+        "grammar": "Thời gian lặp lại + N します",
+        "vocab": "毎晩 (mỗi tối), 計画します (lập kế hoạch)",
+        "template": "毎晩 [Hành động]."
+      },
+      "breakdown": [
+        {
+          "token": "毎晩",
+          "reading": "まいばん",
+          "role": "Thời gian",
+          "note": "Chứa 晩(049)"
+        },
+        {
+          "token": "計画します",
+          "reading": "けいかくします",
+          "role": "Động từ",
+          "note": "Chứa 計(026)"
+        }
+      ],
+      "commonMistake": "計画 là danh từ + します; không chèn thêm を cũng đúng."
+    }
+  ]
+}

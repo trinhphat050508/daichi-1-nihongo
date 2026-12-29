@@ -1,0 +1,89 @@
+[
+  {
+    "id": "g11-01",
+    "lesson": 11,
+    "code": "11.1",
+    "title": "Miêu tả đặc điểm bộ phận (N1 は N2 が A)",
+    "formula": "N1 は N2 が A",
+    "explanation": "N1 là chủ đề lớn (đi với は); cụm 'N2 が A' làm vị ngữ mô tả đặc điểm bộ phận hoặc thuộc tính của N1.",
+    "examples": [
+      {
+        "ruby": "<ruby>東<rt>とう</rt></ruby><ruby>京<rt>きょう</rt></ruby>は <ruby>人<rt>ひと</rt></ruby>が <ruby>多<rt>おお</rt></ruby>いです。",
+        "vi": "Tokyo đông người."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g11-02",
+    "lesson": 11,
+    "code": "11.2",
+    "title": "Câu so sánh hơn (N1 は N2 より A)",
+    "formula": "N1 は N2 より A",
+    "explanation": "より nghĩa là 'hơn', gắn ngay sau đối tượng làm mốc so sánh N2. Tính từ giữ nguyên không đổi đuôi.",
+    "examples": [
+      {
+        "ruby": "ソウルは <ruby>東<rt>とう</rt></ruby><ruby>京<rt>きょう</rt></ruby>より <ruby>寒<rt>さむ</rt></ruby>いです。",
+        "vi": "Seoul lạnh hơn Tokyo."
+      }
+    ],
+    "note": "Có thể thêm phó từ ずっと trước tính từ để nhấn mạnh 'hơn hẳn'."
+  },
+  {
+    "id": "g11-03",
+    "lesson": 11,
+    "code": "11.3",
+    "title": "So sánh lựa chọn giữa 2 đối tượng (どちら / ～のほうが)",
+    "formula": "N1 と N2 と どちらが A か → N の ほうが A",
+    "explanation": "どちら hỏi 'bên nào hơn' (dùng cho vật, người, nơi chốn, thời gian). Trả lời chọn 1 bên dùng N のほうが; cả hai như nhau dùng どちらも.",
+    "examples": [
+      {
+        "ruby": "A：<ruby>肉<rt>にく</rt></ruby>と <ruby>魚<rt>さかな</rt></ruby>と どちらが <ruby>好<rt>す</rt></ruby>きですか。",
+        "vi": "A: Giữa thịt và cá bạn thích cái nào hơn?"
+      },
+      {
+        "ruby": "B：<ruby>魚<rt>さかな</rt></ruby>の ほうが <ruby>好<rt>す</rt></ruby>きです。／ どちらも <ruby>好<rt>す</rt></ruby>きです。",
+        "vi": "B: Tôi thích cá hơn. / Tôi cái nào cũng thích."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g11-04",
+    "lesson": 11,
+    "code": "11.4",
+    "title": "Câu so sánh nhất (N1 で N2 が いちばん A)",
+    "formula": "N1 (phạm vi) で N2 が いちばん A",
+    "explanation": "Phạm vi so sánh (từ 3 đối tượng trở lên) đánh dấu bằng で. Từ để hỏi tùy loại: vật (なに), người (だれ), địa điểm (どこ), thời gian (いつ).",
+    "examples": [
+      {
+        "ruby": "スポーツで サッカーが いちばん <ruby>好<rt>す</rt></ruby>きです。",
+        "vi": "Trong các môn thể thao tôi thích bóng đá nhất."
+      },
+      {
+        "ruby": "<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>で だれが いちばん <ruby>背<rt>せ</rt></ruby>が <ruby>高<rt>たか</rt></ruby>いですか。",
+        "vi": "Trong gia đình bạn ai cao nhất?"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g11-05",
+    "lesson": 11,
+    "code": "11.5",
+    "title": "Nối nhiều tính từ / danh từ trong cùng 1 câu",
+    "formula": "いA(bỏ い)くて ／ なA で ／ N で",
+    "explanation": "Nối từ 2 tính từ hoặc danh từ cùng chiều: いA đổi い → くて (ngoại lệ: いい → よくて); なA và N đổi です → で.",
+    "examples": [
+      {
+        "ruby": "わたしの <ruby>部<rt>へ</rt></ruby><ruby>屋<rt>や</rt></ruby>は <ruby>新<rt>あたら</rt></ruby>しくて、<ruby>静<rt>しず</rt></ruby>かです。",
+        "vi": "Phòng tôi vừa mới vừa yên tĩnh."
+      },
+      {
+        "ruby": "きれいで、<ruby>静<rt>しず</rt></ruby>かです。／ 2<ruby>階<rt>かい</rt></ruby>で、<ruby>静<rt>しず</rt></ruby>かです。",
+        "vi": "Vừa sạch vừa yên tĩnh. / Ở tầng 2 và yên tĩnh."
+      }
+    ],
+    "note": "Nếu hai vế trái nghĩa (như 'đắt nhưng ngon'), không dùng くて/で mà dùng ～が、～."
+  }
+]

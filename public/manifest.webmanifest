@@ -1,0 +1,20 @@
+{
+  "name": "Daichi 1 — Học tiếng Nhật sơ cấp",
+  "short_name": "Daichi 1",
+  "description": "Web app học tiếng Nhật sơ cấp theo giáo trình Daichi 1 (Bài 1–11) có Furigana, phát âm ja-JP và 5 trò chơi luyện tập.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0F766E",
+  "theme_color": "#0F766E",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

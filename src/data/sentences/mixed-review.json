@@ -1,0 +1,908 @@
+{
+  "id": "mixed-review",
+  "lesson": 0,
+  "title": "Tổng hợp liên bài (Bài 1–11 + Cụm Kanji + Xưng hô gia đình)",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_mix_01",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B5 + B6 + B10 (Thời gian + Di chuyển + Gặp gỡ)",
+      "kanjiIds": [
+        "052",
+        "054",
+        "025",
+        "022",
+        "023",
+        "020",
+        "021",
+        "034"
+      ],
+      "jp": "午後3時に学校で先生に会います。",
+      "jpWithRuby": "<ruby>午後<rt>ごご</rt></ruby><ruby>3時<rt>さんじ</rt></ruby>に<ruby>学校<rt>がっこう</rt></ruby>で<ruby>先生<rt>せんせい</rt></ruby>に<ruby>会<rt>あ</rt></ruby>います。",
+      "hiragana": "ごご さんじに がっこうで せんせいに あいます。",
+      "romaji": "gogo sanji ni gakkou de sensei ni aimasu.",
+      "vi": "3 giờ chiều tôi gặp giáo viên ở trường.",
+      "acceptedJp": [
+        "午後3時に学校で先生に会います",
+        "ごごさんじにがっこうでせんせいにあいます"
+      ],
+      "acceptedVi": [
+        "3 giờ chiều tôi gặp giáo viên ở trường",
+        "Chiều lúc 3 giờ tôi gặp thầy/cô ở trường"
+      ],
+      "blocksJp": [
+        "午後3時に",
+        "学校で",
+        "先生に",
+        "会います",
+        "。"
+      ],
+      "blocksVi": [
+        "3 giờ chiều",
+        "tôi gặp giáo viên",
+        "ở trường",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Giờ] に [Nơi] で [Người] に 会います",
+        "vocab": "午後 (chiều), 学校 (trường), 先生 (giáo viên), 会います (gặp)",
+        "template": "午後3時に 学校で 先生に 会います。"
+      },
+      "breakdown": [
+        {
+          "token": "午後3時に",
+          "reading": "ごごさんじに",
+          "role": "Thời gian (B5)",
+          "note": "Cần に"
+        },
+        {
+          "token": "学校で",
+          "reading": "がっこうで",
+          "role": "Địa điểm hành động (B4)",
+          "note": "Cần で"
+        },
+        {
+          "token": "先生に",
+          "reading": "せんせいに",
+          "role": "Đối tượng gặp (B10)",
+          "note": "Cần に"
+        },
+        {
+          "token": "会います",
+          "reading": "あいます",
+          "role": "Động từ",
+          "note": "Gặp"
+        }
+      ],
+      "commonMistake": "Chú ý hai chữ に khác chức năng: 3時に (mốc giờ) vs 先生に (người gặp)."
+    },
+    {
+      "id": "s_mix_02",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "family",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B9 + B10 (Xưng hô gia đình + Tặng quà)",
+      "kanjiIds": [
+        "013",
+        "018",
+        "016",
+        "029",
+        "030",
+        "028"
+      ],
+      "jp": "母の日に田中さんのお母さんに手紙を書きました。",
+      "jpWithRuby": "<ruby>母<rt>はは</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>田中<rt>たなか</rt></ruby>さんのお<ruby>母<rt>かあ</rt></ruby>さんに<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きました。",
+      "hiragana": "ははのひに たなかさんの おかあさんに てがみを かきました。",
+      "romaji": "haha no hi ni tanaka-san no okaasan ni tegami o kakimashita.",
+      "vi": "Vào Ngày của Mẹ tôi đã viết thư cho mẹ của anh/chị Tanaka.",
+      "acceptedJp": [
+        "母の日に田中さんのお母さんに手紙を書きました",
+        "ははのひにたなかさんのおかあさんにてがみをかきました"
+      ],
+      "acceptedVi": [
+        "Vào Ngày của Mẹ tôi đã viết thư cho mẹ của anh Tanaka",
+        "Ngày của Mẹ tôi viết thư cho mẹ chị Tanaka",
+        "Vào Ngày của Mẹ tôi đã viết thư cho mẹ của anh/chị Tanaka"
+      ],
+      "blocksJp": [
+        "母の日に",
+        "田中さんのお母さんに",
+        "手紙を",
+        "書きました",
+        "。"
+      ],
+      "blocksVi": [
+        "Vào Ngày của Mẹ",
+        "tôi đã viết thư",
+        "cho mẹ anh/chị Tanaka",
+        "."
+      ],
+      "hints": {
+        "grammar": "Phân biệt 母の日 vs お母さん + N に V ました",
+        "vocab": "母の日 (Ngày của Mẹ), お母さん (mẹ người khác), 手紙 (thư)",
+        "template": "母の日に [Tên] さんのお母さんに 手紙を 書きました。"
+      },
+      "breakdown": [
+        {
+          "token": "母の日に",
+          "reading": "ははのひに",
+          "role": "Ngày cụ thể",
+          "note": "Đọc ははのひ"
+        },
+        {
+          "token": "田中さんのお母さんに",
+          "reading": "たなかさんのおかあさんに",
+          "role": "Người nhận",
+          "note": "Mẹ người khác = お母さん"
+        },
+        {
+          "token": "手紙を",
+          "reading": "てがみを",
+          "role": "Tân ngữ",
+          "note": "Biến âm てがみ"
+        },
+        {
+          "token": "書きました",
+          "reading": "かきました",
+          "role": "Quá khứ",
+          "note": "Đã viết"
+        }
+      ],
+      "commonMistake": "Không nhầm giữa cách đọc 母 (はは trong 母の日) và お母さん (おかあさん)."
+    },
+    {
+      "id": "s_mix_03",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B8 + B7 + B9 (Tồn tại + Tính từ + Lý do)",
+      "kanjiIds": [
+        "028"
+      ],
+      "jp": "図書館は静かで広いですから、よく行きます。",
+      "jpWithRuby": "<ruby>図書館<rt>としょかん</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かで<ruby>広<rt>ひろ</rt></ruby>いですから、よく<ruby>行<rt>い</rt></ruby>きます。",
+      "hiragana": "としょかんは しずかで ひろいですから、よく いきます。",
+      "romaji": "toshokan wa shizuka de hiroi desu kara, yoku ikimasu.",
+      "vi": "Vì thư viện yên tĩnh và rộng rãi nên tôi hay đến đó.",
+      "acceptedJp": [
+        "図書館は静かで広いですから、よく行きます",
+        "としょかんはしずかでひろいですからよくいきます"
+      ],
+      "acceptedVi": [
+        "Vì thư viện yên tĩnh và rộng rãi nên tôi hay đến",
+        "Thư viện yên tĩnh và rộng nên tôi thường đi"
+      ],
+      "blocksJp": [
+        "図書館は",
+        "静かで",
+        "広いですから、",
+        "よく行きます",
+        "。"
+      ],
+      "blocksVi": [
+        "Vì thư viện",
+        "yên tĩnh và rộng rãi",
+        "nên tôi hay đến",
+        "."
+      ],
+      "hints": {
+        "grammar": "Nối なA で いA + から + よく V ます",
+        "vocab": "静か (yên tĩnh), 広い (rộng), よく (thường)",
+        "template": "図書館は 静かで 広いですから、よく 行きます。"
+      },
+      "breakdown": [
+        {
+          "token": "図書館は",
+          "reading": "としょかんは",
+          "role": "Chủ đề",
+          "note": "Thư viện"
+        },
+        {
+          "token": "静かで",
+          "reading": "しずかで",
+          "role": "Nối なA (B11)",
+          "note": "Bỏ な + で"
+        },
+        {
+          "token": "広いですから、",
+          "reading": "ひろいですから、",
+          "role": "Lý do (B9)",
+          "note": "Từ + から"
+        },
+        {
+          "token": "よく行きます",
+          "reading": "よくいきます",
+          "role": "Kết quả",
+          "note": "Thường đi"
+        }
+      ],
+      "commonMistake": "よく (thường xuyên) ≠ いい (tốt) — kiểm tra ngữ cảnh câu."
+    },
+    {
+      "id": "s_mix_04",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B1 + B6 + B11 (Giới thiệu + Nối câu)",
+      "kanjiIds": [
+        "024",
+        "013",
+        "014",
+        "022",
+        "023"
+      ],
+      "jp": "専門は日本語で、東京の学校で勉強します。",
+      "jpWithRuby": "<ruby>専門<rt>せんもん</rt></ruby>は<ruby>日本語<rt>にほんご</rt></ruby>で、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>学校<rt>がっこう</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+      "hiragana": "せんもんは にほんごで、とうきょうの がっこうで べんきょうします。",
+      "romaji": "senmon wa nihongo de, toukyou no gakkou de benkyou shimasu.",
+      "vi": "Chuyên môn của tôi là tiếng Nhật, và tôi học ở trường tại Tokyo.",
+      "acceptedJp": [
+        "専門は日本語で、東京の学校で勉強します",
+        "せんもんはにほんごでとうきょうのがっこうでべんきょうします"
+      ],
+      "acceptedVi": [
+        "Chuyên môn của tôi là tiếng Nhật và tôi học ở trường tại Tokyo",
+        "Chuyên ngành là tiếng Nhật, tôi học tại trường ở Tokyo"
+      ],
+      "blocksJp": [
+        "専門は",
+        "日本語で、",
+        "東京の学校で",
+        "勉強します",
+        "。"
+      ],
+      "blocksVi": [
+        "Chuyên môn là tiếng Nhật,",
+        "và tôi học ở trường",
+        "tại Tokyo",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 で、[Nơi] で V ます",
+        "vocab": "専門 (chuyên môn), 学校 (trường học), 勉強します (học)",
+        "template": "専門は 日本語で、東京の学校で 勉強します。"
+      },
+      "breakdown": [
+        {
+          "token": "専門は",
+          "reading": "せんもんは",
+          "role": "Chủ đề",
+          "note": "専門(024)"
+        },
+        {
+          "token": "日本語で、",
+          "reading": "にほんごで、",
+          "role": "Nối danh từ (B11)",
+          "note": "です → で"
+        },
+        {
+          "token": "東京の学校で",
+          "reading": "とうきょうのがっこうで",
+          "role": "Địa điểm (B4)",
+          "note": "Dùng で"
+        },
+        {
+          "token": "勉強します",
+          "reading": "べんきょうします",
+          "role": "Động từ",
+          "note": "Học"
+        }
+      ],
+      "commonMistake": "Chú ý hai chữ で: 日本語で (nối câu danh từ) vs 学校で (địa điểm hành động)."
+    },
+    {
+      "id": "s_mix_05",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B3 + B7 + B11 (Giá tiền + Nối tính từ)",
+      "kanjiIds": [
+        "025",
+        "026",
+        "032",
+        "033"
+      ],
+      "jp": "この時計は1万円ですが、とてもいいです。",
+      "jpWithRuby": "この<ruby>時計<rt>とけい</rt></ruby>は<ruby>1万<rt>いちまん</rt></ruby><ruby>円<rt>えん</rt></ruby>ですが、とてもいいです。",
+      "hiragana": "このとけいは いちまんえんですが、とても いいです。",
+      "romaji": "kono tokei wa ichiman en desu ga, totemo ii desu.",
+      "vi": "Chiếc đồng hồ này 10.000 Yên nhưng rất tốt.",
+      "acceptedJp": [
+        "この時計は1万円ですが、とてもいいです",
+        "このとけいはいちまんえんですがとてもいいです"
+      ],
+      "acceptedVi": [
+        "Chiếc đồng hồ này 10.000 Yên nhưng rất tốt",
+        "Đồng hồ này giá 1 vạn Yên nhưng rất tốt"
+      ],
+      "blocksJp": [
+        "この時計は",
+        "1万円ですが、",
+        "とても",
+        "いいです",
+        "。"
+      ],
+      "blocksVi": [
+        "Chiếc đồng hồ này",
+        "10.000 Yên nhưng",
+        "rất tốt",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 ですが、とても いA です",
+        "vocab": "時計 (đồng hồ), 1万円 (10.000 Yên), とてもいい (rất tốt)",
+        "template": "この時計は 1万円ですが、とてもいいです。"
+      },
+      "breakdown": [
+        {
+          "token": "この時計は",
+          "reading": "このとけいは",
+          "role": "Chủ đề",
+          "note": "Đồng hồ này"
+        },
+        {
+          "token": "1万円ですが、",
+          "reading": "いちまんえんですが、",
+          "role": "Giá tiền + nhưng",
+          "note": "が = nhưng"
+        },
+        {
+          "token": "とても",
+          "reading": "とても",
+          "role": "Phó từ",
+          "note": "Rất"
+        },
+        {
+          "token": "いいです",
+          "reading": "いいです",
+          "role": "Tính từ",
+          "note": "Tốt"
+        }
+      ],
+      "commonMistake": "1万円 (10.000 Yên) = 1 vạn Yên."
+    },
+    {
+      "id": "s_mix_06",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "family",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B9 + B10 (Gia đình tôi vs người khác)",
+      "kanjiIds": [
+        "022",
+        "021",
+        "023"
+      ],
+      "jp": "兄は大学生ですが、弟はまだ高校生です。",
+      "jpWithRuby": "<ruby>兄<rt>あに</rt></ruby>は<ruby>大学生<rt>だいがくせい</rt></ruby>ですが、<ruby>弟<rt>おとうと</rt></ruby>はまだ<ruby>高校生<rt>こうこうせい</rt></ruby>です。",
+      "hiragana": "あには だいがくせいですが、おとうとは まだ こうこうせいです。",
+      "romaji": "ani wa daigakusei desu ga, otouto wa mada koukousei desu.",
+      "vi": "Anh trai tôi là sinh viên đại học, còn em trai tôi vẫn là học sinh cấp 3.",
+      "acceptedJp": [
+        "兄は大学生ですが、弟はまだ高校生です",
+        "あにはだいがくせいですがおとうとはまだこうこうせいです"
+      ],
+      "acceptedVi": [
+        "Anh trai tôi là sinh viên đại học, còn em trai vẫn là học sinh cấp 3",
+        "Anh tôi là sinh viên nhưng em trai tôi vẫn đang học cấp 3"
+      ],
+      "blocksJp": [
+        "兄は",
+        "大学生ですが、",
+        "弟は",
+        "まだ高校生です",
+        "。"
+      ],
+      "blocksVi": [
+        "Anh trai tôi là sinh viên,",
+        "còn em trai",
+        "vẫn là học sinh cấp 3",
+        "."
+      ],
+      "hints": {
+        "grammar": "兄 (anh mình) / 弟 (em trai mình) + が (tương phản)",
+        "vocab": "兄 (anh tôi), 弟 (em trai tôi), まだ (vẫn)",
+        "template": "兄は [N1] ですが、弟は まだ [N2] です。"
+      },
+      "breakdown": [
+        {
+          "token": "兄は",
+          "reading": "あには",
+          "role": "Gia đình mình",
+          "note": "Không dùng お兄さん"
+        },
+        {
+          "token": "大学生ですが、",
+          "reading": "だいがくせいですが、",
+          "role": "Tương phản",
+          "note": "が = nhưng/còn"
+        },
+        {
+          "token": "弟は",
+          "reading": "おとうとは",
+          "role": "Gia đình mình",
+          "note": "Không dùng 弟さん"
+        },
+        {
+          "token": "まだ高校生です",
+          "reading": "まだこうこうせいです",
+          "role": "Trạng thái",
+          "note": "Vẫn còn là"
+        }
+      ],
+      "commonMistake": "Nói về anh em MÌNH với người ngoài: dùng 兄, 姉, 弟, 妹 (bỏ さん)."
+    },
+    {
+      "id": "s_mix_07",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B5 + B4 + B8 (Một ngày trọn vẹn)",
+      "kanjiIds": [
+        "013",
+        "016",
+        "034",
+        "039",
+        "026"
+      ],
+      "jp": "一日中、会議室で計画しました。",
+      "jpWithRuby": "<ruby>一日中<rt>いちにちじゅう</rt></ruby>、<ruby>会議室<rt>かいぎしつ</rt></ruby>で<ruby>計画<rt>けいかく</rt></ruby>しました。",
+      "hiragana": "いちにちじゅう、かいぎしつで けいかくしました。",
+      "romaji": "ichinichijuu, kaigishitsu de keikaku shimashita.",
+      "vi": "Suốt cả ngày tôi đã lập kế hoạch ở phòng họp.",
+      "acceptedJp": [
+        "一日中、会議室で計画しました",
+        "いちにちじゅうかいぎしつでけいかくしました"
+      ],
+      "acceptedVi": [
+        "Suốt cả ngày tôi đã lập kế hoạch ở phòng họp",
+        "Cả ngày tôi đã lên kế hoạch trong phòng họp"
+      ],
+      "blocksJp": [
+        "一日中、",
+        "会議室で",
+        "計画しました",
+        "。"
+      ],
+      "blocksVi": [
+        "Suốt cả ngày,",
+        "tôi đã lập kế hoạch",
+        "ở phòng họp",
+        "."
+      ],
+      "hints": {
+        "grammar": "一日中 + [Nơi] で + V ました",
+        "vocab": "一日中 (suốt cả ngày), 会議室 (phòng họp), 計画します (lập kế hoạch)",
+        "template": "一日中、会議室で 計画しました。"
+      },
+      "breakdown": [
+        {
+          "token": "一日中、",
+          "reading": "いちにちじゅう、",
+          "role": "Thời lượng",
+          "note": "Đọc じゅう"
+        },
+        {
+          "token": "会議室で",
+          "reading": "かいぎしつで",
+          "role": "Địa điểm",
+          "note": "Dùng で"
+        },
+        {
+          "token": "計画しました",
+          "reading": "けいかくしました",
+          "role": "Quá khứ",
+          "note": "Đã lập kế hoạch"
+        }
+      ],
+      "commonMistake": "Phân biệt 午前中 (ごぜんちゅう) vs 一日中 (いちにちじゅう)."
+    },
+    {
+      "id": "s_mix_08",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B6 + B10 + B8 (Mua sắm & Tặng quà)",
+      "kanjiIds": [
+        "051",
+        "017",
+        "045"
+      ],
+      "jp": "今度、友達に韓国のお土産をあげます。",
+      "jpWithRuby": "<ruby>今度<rt>こんど</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>に<ruby>韓国<rt>かんこく</rt></ruby>のお<ruby>土産<rt>みやげ</rt></ruby>をあげます。",
+      "hiragana": "こんど、ともだちに かんこくの おみやげを あげます。",
+      "romaji": "kondo, tomodachi ni kankoku no omiyage o agemasu.",
+      "vi": "Lần tới tôi sẽ tặng quà lưu niệm Hàn Quốc cho bạn.",
+      "acceptedJp": [
+        "今度、友達に韓国のお土産をあげます",
+        "こんどともだちにかんこくのおみやげをあげます"
+      ],
+      "acceptedVi": [
+        "Lần tới tôi sẽ tặng quà lưu niệm Hàn Quốc cho bạn",
+        "Lần sau mình tặng quà Hàn Quốc cho bạn"
+      ],
+      "blocksJp": [
+        "今度、",
+        "友達に",
+        "韓国のお土産を",
+        "あげます",
+        "。"
+      ],
+      "blocksVi": [
+        "Lần tới,",
+        "tôi sẽ tặng",
+        "quà lưu niệm Hàn Quốc",
+        "cho bạn",
+        "."
+      ],
+      "hints": {
+        "grammar": "今度 + [Người] に [N1] の [N2] を あげます",
+        "vocab": "今度 (lần tới), お土産 (quà lưu niệm)",
+        "template": "今度、友達に 韓国のお土産を あげます。"
+      },
+      "breakdown": [
+        {
+          "token": "今度、",
+          "reading": "こんど、",
+          "role": "Thời gian",
+          "note": "今(051)+度"
+        },
+        {
+          "token": "友達に",
+          "reading": "ともだちに",
+          "role": "Người nhận",
+          "note": "Dùng に"
+        },
+        {
+          "token": "韓国のお土産を",
+          "reading": "かんこくのおみやげを",
+          "role": "Vật tặng",
+          "note": "Quà Hàn Quốc"
+        },
+        {
+          "token": "あげます",
+          "reading": "あげます",
+          "role": "Động từ",
+          "note": "Tặng"
+        }
+      ],
+      "commonMistake": "Không có trợ từ に sau 今度."
+    },
+    {
+      "id": "s_mix_09",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B5 + B6 + B4 (Thời gian + Địa điểm + Đối tác)",
+      "kanjiIds": [
+        "045",
+        "046",
+        "013",
+        "048",
+        "034",
+        "035"
+      ],
+      "jp": "土曜日の昼、会社で会社員と会話しました。",
+      "jpWithRuby": "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>、<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>会社員<rt>かいしゃいん</rt></ruby>と<ruby>会話<rt>かいわ</rt></ruby>しました。",
+      "hiragana": "どようびの ひる、かいしゃで かいしゃいんと かいわしました。",
+      "romaji": "doyoubi no hiru, kaisha de kaishain to kaiwa shimashita.",
+      "vi": "Trưa thứ Bảy tôi đã trò chuyện với nhân viên công ty tại công ty.",
+      "acceptedJp": [
+        "土曜日の昼、会社で会社員と会話しました",
+        "どようびのひるかいしゃでかいしゃいんとかいわしました"
+      ],
+      "acceptedVi": [
+        "Trưa thứ Bảy tôi đã trò chuyện với nhân viên công ty tại công ty",
+        "Trưa thứ bảy tôi nói chuyện với nhân viên ở công ty"
+      ],
+      "blocksJp": [
+        "土曜日の昼、",
+        "会社で",
+        "会社員と",
+        "会話しました",
+        "。"
+      ],
+      "blocksVi": [
+        "Trưa thứ Bảy,",
+        "tôi đã trò chuyện",
+        "với nhân viên công ty",
+        "tại công ty",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Ngày] の [Buổi] + [Nơi] で [Người] と V ました",
+        "vocab": "土曜日 (thứ Bảy), 昼 (trưa), 会社員 (NV công ty), 会話 (hội thoại)",
+        "template": "土曜日の昼、会社で 会社員と 会話しました。"
+      },
+      "breakdown": [
+        {
+          "token": "土曜日の昼、",
+          "reading": "どようびのひる、",
+          "role": "Thời gian",
+          "note": "土(045)+曜(046)+日(013)+昼(048)"
+        },
+        {
+          "token": "会社で",
+          "reading": "かいしゃで",
+          "role": "Địa điểm",
+          "note": "Dùng で"
+        },
+        {
+          "token": "会社員と",
+          "reading": "かいしゃいんと",
+          "role": "Đối tác",
+          "note": "Dùng と"
+        },
+        {
+          "token": "会話しました",
+          "reading": "かいわしました",
+          "role": "Quá khứ",
+          "note": "Đã hội thoại"
+        }
+      ],
+      "commonMistake": "Chú ý chuỗi 会(034) đọc là かい trong cả 会社, 会社員, 会話."
+    },
+    {
+      "id": "s_mix_10",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B11 + B9 (So sánh + Lý do)",
+      "kanjiIds": [
+        "051",
+        "040",
+        "020"
+      ],
+      "jp": "今月は先月より忙しいですから、ちょっと大変です。",
+      "jpWithRuby": "<ruby>今月<rt>こんげつ</rt></ruby>は<ruby>先月<rt>せんげつ</rt></ruby>より<ruby>忙<rt>いそが</rt></ruby>しいですから、ちょっと<ruby>大変<rt>たいへん</rt></ruby>です。",
+      "hiragana": "こんげつは せんげつより いそがしいですから、ちょっと たいへんです。",
+      "romaji": "kongetsu wa sengetsu yori isogashii desu kara, chotto taihen desu.",
+      "vi": "Vì tháng này bận hơn tháng trước nên hơi vất vả.",
+      "acceptedJp": [
+        "今月は先月より忙しいですから、ちょっと大変です",
+        "こんげつはせんげつよりいそがしいですからちょっとたいへんです"
+      ],
+      "acceptedVi": [
+        "Vì tháng này bận hơn tháng trước nên hơi vất vả",
+        "Tháng này bận hơn tháng trước nên hơi cực"
+      ],
+      "blocksJp": [
+        "今月は",
+        "先月より",
+        "忙しいですから、",
+        "ちょっと大変です",
+        "。"
+      ],
+      "blocksVi": [
+        "Vì tháng này",
+        "bận hơn tháng trước",
+        "nên hơi vất vả",
+        "."
+      ],
+      "hints": {
+        "grammar": "[A] は [B] より いA から、ちょっと [なA] です",
+        "vocab": "今月 (tháng này), 先月 (tháng trước), 大変 (vất vả)",
+        "template": "今月は 先月より 忙しいですから、ちょっと大変です。"
+      },
+      "breakdown": [
+        {
+          "token": "今月は",
+          "reading": "こんげつは",
+          "role": "Chủ đề",
+          "note": "今(051)+月(040)"
+        },
+        {
+          "token": "先月より",
+          "reading": "せんげつより",
+          "role": "Mốc so sánh",
+          "note": "先(020)+月(040)"
+        },
+        {
+          "token": "忙しいですから、",
+          "reading": "いそがしいですから、",
+          "role": "Lý do",
+          "note": "Bận hơn + から"
+        },
+        {
+          "token": "ちょっと大変です",
+          "reading": "ちょっとたいへんです",
+          "role": "Kết quả",
+          "note": "Hơi vất vả"
+        }
+      ],
+      "commonMistake": "ちょっと hay dùng làm mềm ý khi than phiền (ちょっと大変です)."
+    },
+    {
+      "id": "s_mix_11",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B2 + B8 + B10 (Chỉ định + Tồn tại + Mượn)",
+      "kanjiIds": [
+        "030",
+        "036",
+        "037",
+        "051"
+      ],
+      "jp": "その用紙は受付にあります。今、借りますか。",
+      "jpWithRuby": "その<ruby>用紙<rt>ようし</rt></ruby>は<ruby>受付<rt>うけつけ</rt></ruby>にあります。<ruby>今<rt>いま</rt></ruby>、<ruby>借<rt>か</rt></ruby>りますか。",
+      "hiragana": "そのようしは うけつけに あります。いま、かりますか。",
+      "romaji": "sono youshi wa uketsuke ni arimasu. ima, karimasu ka.",
+      "vi": "Mẫu giấy tờ đó có ở quầy lễ tân. Bây giờ bạn mượn/lấy không?",
+      "acceptedJp": [
+        "その用紙は受付にあります。今、借りますか",
+        "そのようしはうけつけにありますいまかりますか"
+      ],
+      "acceptedVi": [
+        "Mẫu giấy tờ đó ở quầy lễ tân. Bây giờ bạn mượn không?",
+        "Mẫu giấy đó có ở lễ tân. Giờ bạn lấy không?"
+      ],
+      "blocksJp": [
+        "その用紙は",
+        "受付に",
+        "あります。",
+        "今、借りますか",
+        "。"
+      ],
+      "blocksVi": [
+        "Mẫu giấy đó",
+        "có ở quầy lễ tân.",
+        "Giờ bạn mượn không",
+        "?"
+      ],
+      "hints": {
+        "grammar": "その N は [Nơi] に あります",
+        "vocab": "用紙 (mẫu giấy tờ), 受付 (lễ tân)",
+        "template": "その用紙は 受付にあります。今、借りますか。"
+      },
+      "breakdown": [
+        {
+          "token": "その用紙は",
+          "reading": "そのようしは",
+          "role": "Chủ đề",
+          "note": "用+紙(030)"
+        },
+        {
+          "token": "受付に",
+          "reading": "うけつけに",
+          "role": "Vị trí",
+          "note": "受(036)+付(037)"
+        },
+        {
+          "token": "あります。",
+          "reading": "あります。",
+          "role": "Tồn tại",
+          "note": "Vật"
+        },
+        {
+          "token": "今、借りますか",
+          "reading": "いま、かりますか",
+          "role": "Hỏi",
+          "note": "今(051)"
+        }
+      ],
+      "commonMistake": "用紙 = mẫu giấy/tờ đơn (khác 紙 là giấy nói chung)."
+    },
+    {
+      "id": "s_mix_12",
+      "lesson": 0,
+      "difficulty": 3,
+      "tags": [
+        "mixed_review",
+        "kanji_compound",
+        "family",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "B1 + B11 (Gia đình + Nối tính từ)",
+      "kanjiIds": [
+        "035"
+      ],
+      "jp": "私の姉は社長で、とても親切です。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>姉<rt>あね</rt></ruby>は<ruby>社長<rt>しゃちょう</rt></ruby>で、とても<ruby>親切<rt>しんせつ</rt></ruby>です。",
+      "hiragana": "わたしの あねは しゃちょうで、とても しんせつです。",
+      "romaji": "watashi no ane wa shachou de, totemo shinsetsu desu.",
+      "vi": "Chị gái tôi là giám đốc và rất thân thiện.",
+      "acceptedJp": [
+        "私の姉は社長で、とても親切です",
+        "わたしのあねはしゃちょうでとてもしんせつです"
+      ],
+      "acceptedVi": [
+        "Chị gái tôi là giám đốc và rất thân thiện",
+        "Chị tôi là giám đốc và rất tốt bụng"
+      ],
+      "blocksJp": [
+        "私の姉は",
+        "社長で、",
+        "とても",
+        "親切です",
+        "。"
+      ],
+      "blocksVi": [
+        "Chị gái tôi",
+        "là giám đốc và",
+        "rất thân thiện",
+        "."
+      ],
+      "hints": {
+        "grammar": "姉 (chị mình) + N1 で、とても なA です",
+        "vocab": "姉 (chị tôi), 社長 (giám đốc), 親切 (thân thiện)",
+        "template": "私の姉は 社長で、とても親切です。"
+      },
+      "breakdown": [
+        {
+          "token": "私の姉は",
+          "reading": "わたしのあねは",
+          "role": "Gia đình mình",
+          "note": "Không dùng お姉さん"
+        },
+        {
+          "token": "社長で、",
+          "reading": "しゃちょうで、",
+          "role": "Nối danh từ",
+          "note": "社(035)+長"
+        },
+        {
+          "token": "とても",
+          "reading": "とても",
+          "role": "Phó từ",
+          "note": "Rất"
+        },
+        {
+          "token": "親切です",
+          "reading": "しんせつです",
+          "role": "Tính từ な",
+          "note": "Thân thiện"
+        }
+      ],
+      "commonMistake": "Chị gái mình nói với người ngoài luôn dùng 姉 (あね)."
+    }
+  ]
+}

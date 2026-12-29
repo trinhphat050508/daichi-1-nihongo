@@ -1,0 +1,1538 @@
+[
+  {
+    "id": "007",
+    "char": "七",
+    "strokes": 2,
+    "meaning": "bảy",
+    "kun": [
+      "なな",
+      "なな-つ",
+      "なの*"
+    ],
+    "on": [
+      "シチ"
+    ],
+    "words": [
+      {
+        "jp": "七",
+        "ruby": "<ruby>七<rt>なな</rt></ruby>",
+        "reading": "なな",
+        "vi": "số bảy"
+      },
+      {
+        "jp": "七つ",
+        "ruby": "<ruby>七<rt>なな</rt></ruby>つ",
+        "reading": "ななつ",
+        "vi": "bảy cái"
+      },
+      {
+        "jp": "七日",
+        "ruby": "<ruby>七日<rt>なのか</rt></ruby>",
+        "reading": "なのか",
+        "vi": "ngày mùng 7"
+      },
+      {
+        "jp": "七月",
+        "ruby": "<ruby>七<rt>しち</rt></ruby><ruby>月<rt>がつ</rt></ruby>",
+        "reading": "しちがつ",
+        "vi": "tháng 7"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "008",
+    "char": "八",
+    "strokes": 2,
+    "meaning": "tám",
+    "kun": [
+      "や",
+      "やっ-つ",
+      "よう*"
+    ],
+    "on": [
+      "ハチ"
+    ],
+    "words": [
+      {
+        "jp": "八",
+        "ruby": "<ruby>八<rt>はち</rt></ruby>",
+        "reading": "はち",
+        "vi": "số tám"
+      },
+      {
+        "jp": "八つ",
+        "ruby": "<ruby>八<rt>やっ</rt></ruby>つ",
+        "reading": "やっつ",
+        "vi": "tám cái"
+      },
+      {
+        "jp": "八日",
+        "ruby": "<ruby>八日<rt>ようか</rt></ruby>",
+        "reading": "ようか",
+        "vi": "ngày mùng 8"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "009",
+    "char": "九",
+    "strokes": 2,
+    "meaning": "chín",
+    "kun": [
+      "ここの-つ"
+    ],
+    "on": [
+      "キュウ",
+      "ク"
+    ],
+    "words": [
+      {
+        "jp": "九",
+        "ruby": "<ruby>九<rt>きゅう</rt></ruby>",
+        "reading": "きゅう",
+        "vi": "số chín"
+      },
+      {
+        "jp": "九つ",
+        "ruby": "<ruby>九<rt>ここの</rt></ruby>つ",
+        "reading": "ここのつ",
+        "vi": "chín cái"
+      },
+      {
+        "jp": "九月",
+        "ruby": "<ruby>九<rt>く</rt></ruby><ruby>月<rt>がつ</rt></ruby>",
+        "reading": "くがつ",
+        "vi": "tháng 9"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "010",
+    "char": "十",
+    "strokes": 2,
+    "meaning": "mười",
+    "kun": [
+      "とお"
+    ],
+    "on": [
+      "ジュウ",
+      "ジッ"
+    ],
+    "words": [
+      {
+        "jp": "十",
+        "ruby": "<ruby>十<rt>じゅう</rt></ruby>",
+        "reading": "じゅう",
+        "vi": "số mười"
+      },
+      {
+        "jp": "十",
+        "ruby": "<ruby>十<rt>とお</rt></ruby>",
+        "reading": "とお",
+        "vi": "mười cái (đếm vật)"
+      },
+      {
+        "jp": "十日",
+        "ruby": "<ruby>十日<rt>とおか</rt></ruby>",
+        "reading": "とおか",
+        "vi": "ngày mùng 10"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "011",
+    "char": "百",
+    "strokes": 6,
+    "meaning": "trăm",
+    "kun": [],
+    "on": [
+      "ヒャク"
+    ],
+    "words": [
+      {
+        "jp": "百",
+        "ruby": "<ruby>百<rt>ひゃく</rt></ruby>",
+        "reading": "ひゃく",
+        "vi": "một trăm (100)"
+      },
+      {
+        "jp": "三百",
+        "ruby": "<ruby>三<rt>さん</rt></ruby><ruby>百<rt>びゃく</rt></ruby>",
+        "reading": "さんびゃく",
+        "vi": "ba trăm (300)"
+      },
+      {
+        "jp": "百円",
+        "ruby": "<ruby>百<rt>ひゃく</rt></ruby><ruby>円<rt>えん</rt></ruby>",
+        "reading": "ひゃくえん",
+        "vi": "100 yên"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "012",
+    "char": "千",
+    "strokes": 3,
+    "meaning": "nghìn",
+    "kun": [
+      "(ち)"
+    ],
+    "on": [
+      "セン"
+    ],
+    "words": [
+      {
+        "jp": "千",
+        "ruby": "<ruby>千<rt>せん</rt></ruby>",
+        "reading": "せん",
+        "vi": "một nghìn (1.000)"
+      },
+      {
+        "jp": "三千",
+        "ruby": "<ruby>三<rt>さん</rt></ruby><ruby>千<rt>ぜん</rt></ruby>",
+        "reading": "さんぜん",
+        "vi": "ba nghìn (3.000)"
+      },
+      {
+        "jp": "千円",
+        "ruby": "<ruby>千<rt>せん</rt></ruby><ruby>円<rt>えん</rt></ruby>",
+        "reading": "せんえん",
+        "vi": "1.000 yên"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "013",
+    "char": "日",
+    "strokes": 4,
+    "meaning": "ngày, mặt trời, Nhật",
+    "kun": [
+      "ひ",
+      "か"
+    ],
+    "on": [
+      "ニチ",
+      "(ジツ)"
+    ],
+    "words": [
+      {
+        "jp": "日本人",
+        "ruby": "<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>人<rt>じん</rt></ruby>",
+        "reading": "にほんじん",
+        "vi": "người Nhật Bản"
+      },
+      {
+        "jp": "日曜日",
+        "ruby": "<ruby>日<rt>にち</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+        "reading": "にちようび",
+        "vi": "chủ nhật"
+      },
+      {
+        "jp": "母の日",
+        "ruby": "<ruby>母<rt>はは</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>",
+        "reading": "ははのひ",
+        "vi": "ngày của mẹ"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "014",
+    "char": "本",
+    "strokes": 5,
+    "meaning": "sách, gốc, cái (vật thon dài)",
+    "kun": [
+      "(もと)"
+    ],
+    "on": [
+      "ホン"
+    ],
+    "words": [
+      {
+        "jp": "本",
+        "ruby": "<ruby>本<rt>ほん</rt></ruby>",
+        "reading": "ほん",
+        "vi": "sách"
+      },
+      {
+        "jp": "～本",
+        "ruby": "～<ruby>本<rt>ほん</rt></ruby>",
+        "reading": "ほん",
+        "vi": "～chiếc, ～cái, ～chai (đếm vật thon dài)"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "015",
+    "char": "人",
+    "strokes": 2,
+    "meaning": "người",
+    "kun": [
+      "ひと"
+    ],
+    "on": [
+      "ジン",
+      "ニン"
+    ],
+    "words": [
+      {
+        "jp": "人",
+        "ruby": "<ruby>人<rt>ひと</rt></ruby>",
+        "reading": "ひと",
+        "vi": "người"
+      },
+      {
+        "jp": "中国人",
+        "ruby": "<ruby>中<rt>ちゅう</rt></ruby><ruby>国<rt>ごく</rt></ruby><ruby>人<rt>じん</rt></ruby>",
+        "reading": "ちゅうごくじん",
+        "vi": "người Trung Quốc"
+      },
+      {
+        "jp": "～人",
+        "ruby": "～<ruby>人<rt>にん</rt></ruby>",
+        "reading": "にん",
+        "vi": "～người"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "016",
+    "char": "中",
+    "strokes": 4,
+    "meaning": "trong, giữa, Trung",
+    "kun": [
+      "なか"
+    ],
+    "on": [
+      "チュウ"
+    ],
+    "words": [
+      {
+        "jp": "中国人",
+        "ruby": "<ruby>中<rt>ちゅう</rt></ruby><ruby>国<rt>ごく</rt></ruby><ruby>人<rt>じん</rt></ruby>",
+        "reading": "ちゅうごくじん",
+        "vi": "người Trung Quốc"
+      },
+      {
+        "jp": "中",
+        "ruby": "<ruby>中<rt>なか</rt></ruby>",
+        "reading": "なか",
+        "vi": "ở trong, trong"
+      },
+      {
+        "jp": "一日中",
+        "ruby": "<ruby>一<rt>いち</rt></ruby><ruby>日<rt>にち</rt></ruby><ruby>中<rt>じゅう</rt></ruby>",
+        "reading": "いちにちじゅう",
+        "vi": "suốt cả ngày"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "017",
+    "char": "国",
+    "strokes": 8,
+    "meaning": "đất nước, quốc gia",
+    "kun": [
+      "くに"
+    ],
+    "on": [
+      "コク"
+    ],
+    "words": [
+      {
+        "jp": "中国",
+        "ruby": "<ruby>中<rt>ちゅう</rt></ruby><ruby>国<rt>ごく</rt></ruby>",
+        "reading": "ちゅうごく",
+        "vi": "Trung Quốc"
+      },
+      {
+        "jp": "国",
+        "ruby": "<ruby>国<rt>くに</rt></ruby>",
+        "reading": "くに",
+        "vi": "quốc gia, đất nước"
+      },
+      {
+        "jp": "韓国",
+        "ruby": "<ruby>韓<rt>かん</rt></ruby><ruby>国<rt>こく</rt></ruby>",
+        "reading": "かんこく",
+        "vi": "Hàn Quốc"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "018",
+    "char": "田",
+    "strokes": 5,
+    "meaning": "ruộng, đồng ruộng",
+    "kun": [
+      "た"
+    ],
+    "on": [
+      "(デン)"
+    ],
+    "words": [
+      {
+        "jp": "田中",
+        "ruby": "<ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>",
+        "reading": "たなか",
+        "vi": "Tanaka"
+      },
+      {
+        "jp": "山田さん",
+        "ruby": "<ruby>山<rt>やま</rt></ruby><ruby>田<rt>だ</rt></ruby>さん",
+        "reading": "やまださん",
+        "vi": "anh/chị Yamada"
+      },
+      {
+        "jp": "田",
+        "ruby": "<ruby>田<rt>た</rt></ruby>",
+        "reading": "た",
+        "vi": "ruộng, đồng ruộng"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "019",
+    "char": "何",
+    "strokes": 7,
+    "meaning": "cái gì, mấy",
+    "kun": [
+      "なに",
+      "なん*"
+    ],
+    "on": [
+      "(カ)"
+    ],
+    "words": [
+      {
+        "jp": "何歳",
+        "ruby": "<ruby>何<rt>なん</rt></ruby><ruby>歳<rt>さい</rt></ruby>",
+        "reading": "なんさい",
+        "vi": "mấy tuổi?"
+      },
+      {
+        "jp": "何",
+        "ruby": "<ruby>何<rt>なん</rt></ruby>",
+        "reading": "なん",
+        "vi": "cái gì (trước だ/な/đơn vị đếm)"
+      },
+      {
+        "jp": "何",
+        "ruby": "<ruby>何<rt>なに</rt></ruby>",
+        "reading": "なに",
+        "vi": "cái gì"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "020",
+    "char": "先",
+    "strokes": 6,
+    "meaning": "trước, tiên sinh",
+    "kun": [
+      "さき"
+    ],
+    "on": [
+      "セン"
+    ],
+    "words": [
+      {
+        "jp": "先生",
+        "ruby": "<ruby>先<rt>せん</rt></ruby><ruby>生<rt>せい</rt></ruby>",
+        "reading": "せんせい",
+        "vi": "giáo viên, thầy/cô giáo"
+      },
+      {
+        "jp": "先に",
+        "ruby": "<ruby>先<rt>さき</rt></ruby>に",
+        "reading": "さきに",
+        "vi": "trước"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "021",
+    "char": "生",
+    "strokes": 5,
+    "meaning": "sống, sinh ra, học sinh",
+    "kun": [
+      "い-きます",
+      "う-まれます",
+      "(なま)"
+    ],
+    "on": [
+      "セイ",
+      "ショウ"
+    ],
+    "words": [
+      {
+        "jp": "学生",
+        "ruby": "<ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>",
+        "reading": "がくせい",
+        "vi": "sinh viên"
+      },
+      {
+        "jp": "誕生日",
+        "ruby": "<ruby>誕<rt>たん</rt></ruby><ruby>生<rt>じょう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+        "reading": "たんじょうび",
+        "vi": "sinh nhật"
+      },
+      {
+        "jp": "生きます",
+        "ruby": "<ruby>生<rt>い</rt></ruby>きます",
+        "reading": "いきます",
+        "vi": "sống"
+      },
+      {
+        "jp": "生まれます",
+        "ruby": "<ruby>生<rt>う</rt></ruby>まれます",
+        "reading": "うまれます",
+        "vi": "sinh ra"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "022",
+    "char": "学",
+    "strokes": 8,
+    "meaning": "học, trường học",
+    "kun": [
+      "(まな-びます)"
+    ],
+    "on": [
+      "ガク"
+    ],
+    "words": [
+      {
+        "jp": "学生",
+        "ruby": "<ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>",
+        "reading": "がくせい",
+        "vi": "sinh viên, học sinh"
+      },
+      {
+        "jp": "学校",
+        "ruby": "<ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>",
+        "reading": "がっこう",
+        "vi": "trường học"
+      },
+      {
+        "jp": "小学校",
+        "ruby": "<ruby>小<rt>しょう</rt></ruby><ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>",
+        "reading": "しょうがっこう",
+        "vi": "trường tiểu học, cấp 1"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "023",
+    "char": "校",
+    "strokes": 10,
+    "meaning": "trường học (Hiệu)",
+    "kun": [],
+    "on": [
+      "コウ"
+    ],
+    "words": [
+      {
+        "jp": "学校",
+        "ruby": "<ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>",
+        "reading": "がっこう",
+        "vi": "trường học"
+      },
+      {
+        "jp": "中学校",
+        "ruby": "<ruby>中<rt>ちゅう</rt></ruby><ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>",
+        "reading": "ちゅうがっこう",
+        "vi": "trường cấp hai"
+      },
+      {
+        "jp": "高校生",
+        "ruby": "<ruby>高<rt>こう</rt></ruby><ruby>校<rt>こう</rt></ruby><ruby>生<rt>せい</rt></ruby>",
+        "reading": "こうこうせい",
+        "vi": "học sinh cấp ba"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "024",
+    "char": "門",
+    "strokes": 8,
+    "meaning": "cổng, chuyên môn",
+    "kun": [
+      "(かど)"
+    ],
+    "on": [
+      "モン"
+    ],
+    "words": [
+      {
+        "jp": "専門",
+        "ruby": "<ruby>専<rt>せん</rt></ruby><ruby>門<rt>もん</rt></ruby>",
+        "reading": "せんもん",
+        "vi": "chuyên môn"
+      },
+      {
+        "jp": "門",
+        "ruby": "<ruby>門<rt>もん</rt></ruby>",
+        "reading": "もん",
+        "vi": "cổng"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "025",
+    "char": "時",
+    "strokes": 10,
+    "meaning": "giờ, thời gian",
+    "kun": [
+      "とき"
+    ],
+    "on": [
+      "ジ"
+    ],
+    "words": [
+      {
+        "jp": "時計",
+        "ruby": "<ruby>時計<rt>とけい</rt></ruby>",
+        "reading": "とけい",
+        "vi": "đồng hồ"
+      },
+      {
+        "jp": "何時",
+        "ruby": "<ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>",
+        "reading": "なんじ",
+        "vi": "mấy giờ?"
+      },
+      {
+        "jp": "時々",
+        "ruby": "<ruby>時<rt>とき</rt></ruby><ruby>々<rt>どき</rt></ruby>",
+        "reading": "ときどき",
+        "vi": "đôi lúc, đôi khi"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "026",
+    "char": "計",
+    "strokes": 9,
+    "meaning": "đo, tính toán, kế hoạch",
+    "kun": [
+      "はか-ります"
+    ],
+    "on": [
+      "ケイ"
+    ],
+    "words": [
+      {
+        "jp": "計ります",
+        "ruby": "<ruby>計<rt>はか</rt></ruby>ります",
+        "reading": "はかります",
+        "vi": "đo"
+      },
+      {
+        "jp": "計算します",
+        "ruby": "<ruby>計<rt>けい</rt></ruby><ruby>算<rt>さん</rt></ruby>します",
+        "reading": "けいさんします",
+        "vi": "tính toán"
+      },
+      {
+        "jp": "計画します",
+        "ruby": "<ruby>計<rt>けい</rt></ruby><ruby>画<rt>かく</rt></ruby>します",
+        "reading": "けいかくします",
+        "vi": "lập kế hoạch"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "027",
+    "char": "辞",
+    "strokes": 13,
+    "meaning": "từ điển, từ bỏ / nghỉ",
+    "kun": [
+      "や-めます"
+    ],
+    "on": [
+      "ジ"
+    ],
+    "words": [
+      {
+        "jp": "辞書",
+        "ruby": "<ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>",
+        "reading": "じしょ",
+        "vi": "từ điển"
+      },
+      {
+        "jp": "辞めます",
+        "ruby": "<ruby>辞<rt>や</rt></ruby>めます",
+        "reading": "やめます",
+        "vi": "nghỉ, bỏ"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "028",
+    "char": "書",
+    "strokes": 10,
+    "meaning": "viết, sách / tài liệu",
+    "kun": [
+      "か-きます"
+    ],
+    "on": [
+      "ショ"
+    ],
+    "words": [
+      {
+        "jp": "書きます",
+        "ruby": "<ruby>書<rt>か</rt></ruby>きます",
+        "reading": "かきます",
+        "vi": "viết"
+      },
+      {
+        "jp": "書類",
+        "ruby": "<ruby>書<rt>しょ</rt></ruby><ruby>類<rt>るい</rt></ruby>",
+        "reading": "しょるい",
+        "vi": "giấy tờ"
+      },
+      {
+        "jp": "図書館",
+        "ruby": "<ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby>",
+        "reading": "としょかん",
+        "vi": "thư viện"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "029",
+    "char": "手",
+    "strokes": 4,
+    "meaning": "tay",
+    "kun": [
+      "て"
+    ],
+    "on": [
+      "シュ"
+    ],
+    "words": [
+      {
+        "jp": "切手",
+        "ruby": "<ruby>切<rt>きっ</rt></ruby><ruby>手<rt>て</rt></ruby>",
+        "reading": "きって",
+        "vi": "tem"
+      },
+      {
+        "jp": "手",
+        "ruby": "<ruby>手<rt>て</rt></ruby>",
+        "reading": "て",
+        "vi": "tay"
+      },
+      {
+        "jp": "運転手",
+        "ruby": "<ruby>運<rt>うん</rt></ruby><ruby>転<rt>てん</rt></ruby><ruby>手<rt>しゅ</rt></ruby>",
+        "reading": "うんてんしゅ",
+        "vi": "tài xế"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "030",
+    "char": "紙",
+    "strokes": 10,
+    "meaning": "giấy",
+    "kun": [
+      "かみ"
+    ],
+    "on": [
+      "シ"
+    ],
+    "words": [
+      {
+        "jp": "紙",
+        "ruby": "<ruby>紙<rt>かみ</rt></ruby>",
+        "reading": "かみ",
+        "vi": "giấy"
+      },
+      {
+        "jp": "手紙",
+        "ruby": "<ruby>手<rt>て</rt></ruby><ruby>紙<rt>がみ</rt></ruby>",
+        "reading": "てがみ",
+        "vi": "thư"
+      },
+      {
+        "jp": "用紙",
+        "ruby": "<ruby>用<rt>よう</rt></ruby><ruby>紙<rt>し</rt></ruby>",
+        "reading": "ようし",
+        "vi": "mẫu giấy tờ"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "031",
+    "char": "糸",
+    "strokes": 6,
+    "meaning": "sợi chỉ",
+    "kun": [
+      "いと"
+    ],
+    "on": [
+      "(シ)"
+    ],
+    "words": [
+      {
+        "jp": "毛糸",
+        "ruby": "<ruby>毛<rt>け</rt></ruby><ruby>糸<rt>いと</rt></ruby>",
+        "reading": "けいと",
+        "vi": "len"
+      },
+      {
+        "jp": "糸",
+        "ruby": "<ruby>糸<rt>いと</rt></ruby>",
+        "reading": "いと",
+        "vi": "sợi chỉ"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "032",
+    "char": "万",
+    "strokes": 3,
+    "meaning": "vạn (10.000)",
+    "kun": [],
+    "on": [
+      "マン",
+      "(バン)"
+    ],
+    "words": [
+      {
+        "jp": "1万円",
+        "ruby": "1<ruby>万<rt>まん</rt></ruby><ruby>円<rt>えん</rt></ruby>",
+        "reading": "いちまんえん",
+        "vi": "10 nghìn Yên, 1 vạn Yên"
+      },
+      {
+        "jp": "万一",
+        "ruby": "<ruby>万<rt>まん</rt></ruby><ruby>一<rt>いち</rt></ruby>",
+        "reading": "まんいち",
+        "vi": "khẩn cấp, vạn bất đắc dĩ"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "033",
+    "char": "円",
+    "strokes": 4,
+    "meaning": "đồng Yên, hình tròn",
+    "kun": [],
+    "on": [
+      "エン"
+    ],
+    "words": [
+      {
+        "jp": "4万円",
+        "ruby": "4<ruby>万<rt>まん</rt></ruby><ruby>円<rt>えん</rt></ruby>",
+        "reading": "よんまんえん",
+        "vi": "40 nghìn Yên, 4 vạn Yên"
+      },
+      {
+        "jp": "円",
+        "ruby": "<ruby>円<rt>えん</rt></ruby>",
+        "reading": "えん",
+        "vi": "đồng Yên Nhật"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "034",
+    "char": "会",
+    "strokes": 6,
+    "meaning": "gặp gỡ, hội họp",
+    "kun": [
+      "あ-います"
+    ],
+    "on": [
+      "カイ"
+    ],
+    "words": [
+      {
+        "jp": "会います",
+        "ruby": "<ruby>会<rt>あ</rt></ruby>います",
+        "reading": "あいます",
+        "vi": "gặp gỡ"
+      },
+      {
+        "jp": "会議",
+        "ruby": "<ruby>会<rt>かい</rt></ruby><ruby>議<rt>ぎ</rt></ruby>",
+        "reading": "かいぎ",
+        "vi": "hội nghị, cuộc họp"
+      },
+      {
+        "jp": "会話",
+        "ruby": "<ruby>会<rt>かい</rt></ruby><ruby>話<rt>わ</rt></ruby>",
+        "reading": "かいわ",
+        "vi": "hội thoại"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "035",
+    "char": "社",
+    "strokes": 7,
+    "meaning": "công ty, xã hội",
+    "kun": [],
+    "on": [
+      "シャ"
+    ],
+    "words": [
+      {
+        "jp": "会社",
+        "ruby": "<ruby>会<rt>かい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>",
+        "reading": "かいしゃ",
+        "vi": "công ty"
+      },
+      {
+        "jp": "会社員",
+        "ruby": "<ruby>会<rt>かい</rt></ruby><ruby>社<rt>しゃ</rt></ruby><ruby>員<rt>いん</rt></ruby>",
+        "reading": "かいしゃいん",
+        "vi": "nhân viên công ty"
+      },
+      {
+        "jp": "社長",
+        "ruby": "<ruby>社<rt>しゃ</rt></ruby><ruby>長<rt>ちょう</rt></ruby>",
+        "reading": "しゃちょう",
+        "vi": "giám đốc"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "036",
+    "char": "受",
+    "strokes": 8,
+    "meaning": "nhận, tiếp nhận",
+    "kun": [
+      "う-けます",
+      "-かります"
+    ],
+    "on": [
+      "(ジュ)"
+    ],
+    "words": [
+      {
+        "jp": "受付",
+        "ruby": "<ruby>受<rt>うけ</rt></ruby><ruby>付<rt>つけ</rt></ruby>",
+        "reading": "うけつけ",
+        "vi": "lễ tân"
+      },
+      {
+        "jp": "受けます",
+        "ruby": "<ruby>受<rt>う</rt></ruby>けます",
+        "reading": "うけます",
+        "vi": "nhận, dự kỳ thi"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "037",
+    "char": "付",
+    "strokes": 5,
+    "meaning": "gắn vào, đính kèm",
+    "kun": [
+      "つ-けます",
+      "-きます"
+    ],
+    "on": [
+      "(フ)"
+    ],
+    "words": [
+      {
+        "jp": "受付",
+        "ruby": "<ruby>受<rt>うけ</rt></ruby><ruby>付<rt>つけ</rt></ruby>",
+        "reading": "うけつけ",
+        "vi": "lễ tân"
+      },
+      {
+        "jp": "付けます",
+        "ruby": "<ruby>付<rt>つ</rt></ruby>けます",
+        "reading": "つけます",
+        "vi": "bôi, nhỏ thuốc; đánh dấu, đính vào"
+      },
+      {
+        "jp": "付きます",
+        "ruby": "<ruby>付<rt>つ</rt></ruby>きます",
+        "reading": "つきます",
+        "vi": "bám vào, có, kèm theo"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "038",
+    "char": "教",
+    "strokes": 11,
+    "meaning": "dạy, giáo dục",
+    "kun": [
+      "おし-えます",
+      "(おそ-わります)"
+    ],
+    "on": [
+      "キョウ"
+    ],
+    "words": [
+      {
+        "jp": "教室",
+        "ruby": "<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>",
+        "reading": "きょうしつ",
+        "vi": "lớp học"
+      },
+      {
+        "jp": "教科書",
+        "ruby": "<ruby>教<rt>きょう</rt></ruby><ruby>科<rt>か</rt></ruby><ruby>書<rt>しょ</rt></ruby>",
+        "reading": "きょうかしょ",
+        "vi": "sách giáo khoa"
+      },
+      {
+        "jp": "教えます",
+        "ruby": "<ruby>教<rt>おし</rt></ruby>えます",
+        "reading": "おしえます",
+        "vi": "dạy"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "039",
+    "char": "室",
+    "strokes": 9,
+    "meaning": "phòng",
+    "kun": [],
+    "on": [
+      "シツ"
+    ],
+    "words": [
+      {
+        "jp": "教室",
+        "ruby": "<ruby>教<rt>きょう</rt></ruby><ruby>室<rt>しつ</rt></ruby>",
+        "reading": "きょうしつ",
+        "vi": "lớp học"
+      },
+      {
+        "jp": "会議室",
+        "ruby": "<ruby>会<rt>かい</rt></ruby><ruby>議<rt>ぎ</rt></ruby><ruby>室<rt>しつ</rt></ruby>",
+        "reading": "かいぎしつ",
+        "vi": "phòng họp, phòng hội nghị"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "040",
+    "char": "月",
+    "strokes": 4,
+    "meaning": "tháng, mặt trăng",
+    "kun": [
+      "つき"
+    ],
+    "on": [
+      "ゲツ",
+      "ガツ"
+    ],
+    "words": [
+      {
+        "jp": "月曜日",
+        "ruby": "<ruby>月<rt>げつ</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+        "reading": "げつようび",
+        "vi": "thứ hai"
+      },
+      {
+        "jp": "1か月",
+        "ruby": "1か<ruby>月<rt>げつ</rt></ruby>",
+        "reading": "いっかげつ",
+        "vi": "1 tháng"
+      },
+      {
+        "jp": "1月",
+        "ruby": "1<ruby>月<rt>がつ</rt></ruby>",
+        "reading": "いちがつ",
+        "vi": "tháng 1"
+      },
+      {
+        "jp": "月",
+        "ruby": "<ruby>月<rt>つき</rt></ruby>",
+        "reading": "つき",
+        "vi": "trăng"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "041",
+    "char": "火",
+    "strokes": 4,
+    "meaning": "lửa, thứ Ba",
+    "kun": [
+      "ひ"
+    ],
+    "on": [
+      "カ"
+    ],
+    "words": [
+      {
+        "jp": "火曜日",
+        "ruby": "<ruby>火<rt>か</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+        "reading": "かようび",
+        "vi": "thứ ba"
+      },
+      {
+        "jp": "火",
+        "ruby": "<ruby>火<rt>ひ</rt></ruby>",
+        "reading": "ひ",
+        "vi": "lửa"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "042",
+    "char": "水",
+    "strokes": 4,
+    "meaning": "nước, thứ Tư",
+    "kun": [
+      "みず"
+    ],
+    "on": [
+      "スイ"
+    ],
+    "words": [
+      {
+        "jp": "水曜日",
+        "ruby": "<ruby>水<rt>すい</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+        "reading": "すいようび",
+        "vi": "thứ tư"
+      },
+      {
+        "jp": "水",
+        "ruby": "<ruby>水<rt>みず</rt></ruby>",
+        "reading": "みず",
+        "vi": "nước"
+      },
+      {
+        "jp": "水泳",
+        "ruby": "<ruby>水<rt>すい</rt></ruby><ruby>泳<rt>えい</rt></ruby>",
+        "reading": "すいえい",
+        "vi": "bơi lội"
+      }
+    ],
+    "defaultStatus": "practiced"
+  },
+  {
+    "id": "043",
+    "char": "木",
+    "strokes": 4,
+    "meaning": "cây, gỗ, thứ Năm",
+    "kun": [
+      "き"
+    ],
+    "on": [
+      "モク",
+      "(ボク)"
+    ],
+    "words": [
+      {
+        "jp": "木曜日",
+        "ruby": "<ruby>木<rt>もく</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+        "reading": "もくようび",
+        "vi": "thứ năm"
+      },
+      {
+        "jp": "木",
+        "ruby": "<ruby>木<rt>き</rt></ruby>",
+        "reading": "き",
+        "vi": "cây"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "044",
+    "char": "金",
+    "strokes": 8,
+    "meaning": "tiền, vàng, thứ Sáu",
+    "kun": [
+      "かね"
+    ],
+    "on": [
+      "キン"
+    ],
+    "words": [
+      {
+        "jp": "金曜日",
+        "ruby": "<ruby>金<rt>きん</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+        "reading": "きんようび",
+        "vi": "thứ sáu"
+      },
+      {
+        "jp": "お金",
+        "ruby": "お<ruby>金<rt>かね</rt></ruby>",
+        "reading": "おかね",
+        "vi": "tiền"
+      },
+      {
+        "jp": "金",
+        "ruby": "<ruby>金<rt>きん</rt></ruby>",
+        "reading": "きん",
+        "vi": "vàng"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "045",
+    "char": "土",
+    "strokes": 3,
+    "meaning": "đất, thứ Bảy",
+    "kun": [
+      "つち"
+    ],
+    "on": [
+      "ド",
+      "(ト)"
+    ],
+    "words": [
+      {
+        "jp": "土曜日",
+        "ruby": "<ruby>土<rt>ど</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+        "reading": "どようび",
+        "vi": "thứ bảy"
+      },
+      {
+        "jp": "土",
+        "ruby": "<ruby>土<rt>つち</rt></ruby>",
+        "reading": "つち",
+        "vi": "đất"
+      },
+      {
+        "jp": "お土産",
+        "ruby": "お<ruby>土産<rt>みやげ</rt></ruby>",
+        "reading": "おみやげ",
+        "vi": "quà, quà lưu niệm"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "046",
+    "char": "曜",
+    "strokes": 18,
+    "meaning": "thứ trong tuần",
+    "kun": [],
+    "on": [
+      "ヨウ"
+    ],
+    "words": [
+      {
+        "jp": "日曜日",
+        "ruby": "<ruby>日<rt>にち</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+        "reading": "にちようび",
+        "vi": "chủ nhật"
+      },
+      {
+        "jp": "何曜日",
+        "ruby": "<ruby>何<rt>なん</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>",
+        "reading": "なんようび",
+        "vi": "thứ mấy?"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "047",
+    "char": "朝",
+    "strokes": 12,
+    "meaning": "buổi sáng",
+    "kun": [
+      "あさ"
+    ],
+    "on": [
+      "チョウ"
+    ],
+    "words": [
+      {
+        "jp": "朝",
+        "ruby": "<ruby>朝<rt>あさ</rt></ruby>",
+        "reading": "あさ",
+        "vi": "buổi sáng"
+      },
+      {
+        "jp": "毎朝",
+        "ruby": "<ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby>",
+        "reading": "まいあさ",
+        "vi": "mỗi sáng"
+      },
+      {
+        "jp": "朝食",
+        "ruby": "<ruby>朝<rt>ちょう</rt></ruby><ruby>食<rt>しょく</rt></ruby>",
+        "reading": "ちょうしょく",
+        "vi": "cơm sáng"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "048",
+    "char": "昼",
+    "strokes": 9,
+    "meaning": "buổi trưa",
+    "kun": [
+      "ひる"
+    ],
+    "on": [
+      "チュウ"
+    ],
+    "words": [
+      {
+        "jp": "昼",
+        "ruby": "<ruby>昼<rt>ひる</rt></ruby>",
+        "reading": "ひる",
+        "vi": "buổi trưa"
+      },
+      {
+        "jp": "昼ごはん",
+        "ruby": "<ruby>昼<rt>ひる</rt></ruby>ごはん",
+        "reading": "ひるごはん",
+        "vi": "cơm trưa"
+      },
+      {
+        "jp": "昼食",
+        "ruby": "<ruby>昼<rt>ちゅう</rt></ruby><ruby>食<rt>しょく</rt></ruby>",
+        "reading": "ちゅうしょく",
+        "vi": "cơm trưa"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "049",
+    "char": "晩",
+    "strokes": 12,
+    "meaning": "buổi tối",
+    "kun": [],
+    "on": [
+      "バン"
+    ],
+    "words": [
+      {
+        "jp": "毎晩",
+        "ruby": "<ruby>毎<rt>まい</rt></ruby><ruby>晩<rt>ばん</rt></ruby>",
+        "reading": "まいばん",
+        "vi": "mỗi tối"
+      },
+      {
+        "jp": "晩ごはん",
+        "ruby": "<ruby>晩<rt>ばん</rt></ruby>ごはん",
+        "reading": "ばんごはん",
+        "vi": "cơm tối"
+      },
+      {
+        "jp": "今晩",
+        "ruby": "<ruby>今<rt>こん</rt></ruby><ruby>晩<rt>ばん</rt></ruby>",
+        "reading": "こんばん",
+        "vi": "tối nay"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "050",
+    "char": "夜",
+    "strokes": 8,
+    "meaning": "đêm, buổi tối",
+    "kun": [
+      "よる",
+      "よ"
+    ],
+    "on": [
+      "ヤ"
+    ],
+    "words": [
+      {
+        "jp": "夜",
+        "ruby": "<ruby>夜<rt>よる</rt></ruby>",
+        "reading": "よる",
+        "vi": "đêm"
+      },
+      {
+        "jp": "夜中",
+        "ruby": "<ruby>夜<rt>よ</rt></ruby><ruby>中<rt>なか</rt></ruby>",
+        "reading": "よなか",
+        "vi": "nửa đêm"
+      },
+      {
+        "jp": "今夜",
+        "ruby": "<ruby>今<rt>こん</rt></ruby><ruby>夜<rt>や</rt></ruby>",
+        "reading": "こんや",
+        "vi": "đêm nay, tối nay"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "051",
+    "char": "今",
+    "strokes": 4,
+    "meaning": "bây giờ, hiện tại",
+    "kun": [
+      "いま"
+    ],
+    "on": [
+      "コン"
+    ],
+    "words": [
+      {
+        "jp": "今",
+        "ruby": "<ruby>今<rt>いま</rt></ruby>",
+        "reading": "いま",
+        "vi": "bây giờ"
+      },
+      {
+        "jp": "今月",
+        "ruby": "<ruby>今<rt>こん</rt></ruby><ruby>月<rt>げつ</rt></ruby>",
+        "reading": "こんげつ",
+        "vi": "tháng này"
+      },
+      {
+        "jp": "今度",
+        "ruby": "<ruby>今<rt>こん</rt></ruby><ruby>度<rt>ど</rt></ruby>",
+        "reading": "こんど",
+        "vi": "lần tới"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "052",
+    "char": "午",
+    "strokes": 4,
+    "meaning": "trưa (Ngọ)",
+    "kun": [],
+    "on": [
+      "ゴ"
+    ],
+    "words": [
+      {
+        "jp": "午前",
+        "ruby": "<ruby>午<rt>ご</rt></ruby><ruby>前<rt>ぜん</rt></ruby>",
+        "reading": "ごぜん",
+        "vi": "sáng, buổi sáng (a.m.)"
+      },
+      {
+        "jp": "午前中",
+        "ruby": "<ruby>午<rt>ご</rt></ruby><ruby>前<rt>ぜん</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>",
+        "reading": "ごぜんちゅう",
+        "vi": "cả buổi sáng"
+      },
+      {
+        "jp": "午後",
+        "ruby": "<ruby>午<rt>ご</rt></ruby><ruby>後<rt>ご</rt></ruby>",
+        "reading": "ごご",
+        "vi": "buổi chiều (p.m.)"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "053",
+    "char": "前",
+    "strokes": 9,
+    "meaning": "trước",
+    "kun": [
+      "まえ"
+    ],
+    "on": [
+      "(ゼン)"
+    ],
+    "words": [
+      {
+        "jp": "前",
+        "ruby": "<ruby>前<rt>まえ</rt></ruby>",
+        "reading": "まえ",
+        "vi": "trước"
+      },
+      {
+        "jp": "名前",
+        "ruby": "<ruby>名<rt>な</rt></ruby><ruby>前<rt>まえ</rt></ruby>",
+        "reading": "なまえ",
+        "vi": "tên"
+      },
+      {
+        "jp": "9時前に",
+        "ruby": "9<ruby>時<rt>じ</rt></ruby><ruby>前<rt>まえ</rt></ruby>に",
+        "reading": "くじまえに",
+        "vi": "trước 9 giờ"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  },
+  {
+    "id": "054",
+    "char": "後",
+    "strokes": 9,
+    "meaning": "sau, phía sau",
+    "kun": [
+      "(のち)",
+      "うし-ろ",
+      "あと"
+    ],
+    "on": [
+      "ゴ",
+      "(コウ)"
+    ],
+    "words": [
+      {
+        "jp": "午後",
+        "ruby": "<ruby>午<rt>ご</rt></ruby><ruby>後<rt>ご</rt></ruby>",
+        "reading": "ごご",
+        "vi": "buổi chiều"
+      },
+      {
+        "jp": "後ろ",
+        "ruby": "<ruby>後<rt>うし</rt></ruby>ろ",
+        "reading": "うしろ",
+        "vi": "phía sau"
+      },
+      {
+        "jp": "後で",
+        "ruby": "<ruby>後<rt>あと</rt></ruby>で",
+        "reading": "あとで",
+        "vi": "lát nữa, chốc nữa, sau"
+      }
+    ],
+    "defaultStatus": "needs_practice"
+  }
+]

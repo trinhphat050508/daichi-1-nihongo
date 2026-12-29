@@ -1,0 +1,802 @@
+{
+  "id": "lesson-05",
+  "lesson": 5,
+  "title": "Bài 5 (第5課): Động từ 2 — Thời gian & Thì quá khứ",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l05_01",
+      "lesson": 5,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "今 〜 時 〜 分です",
+      "kanjiIds": [
+        "051",
+        "052",
+        "053",
+        "025"
+      ],
+      "jp": "今午前9時です。",
+      "jpWithRuby": "<ruby>今<rt>いま</rt></ruby><ruby>午前<rt>ごぜん</rt></ruby><ruby>9時<rt>くじ</rt></ruby>です。",
+      "hiragana": "いま ごぜん くじです。",
+      "romaji": "ima gozen kuji desu.",
+      "vi": "Bây giờ là 9 giờ sáng.",
+      "acceptedJp": [
+        "今午前9時です",
+        "今午前九時です",
+        "いまごぜんくじです"
+      ],
+      "acceptedVi": [
+        "Bây giờ là 9 giờ sáng",
+        "Hiện giờ là 9 giờ sáng"
+      ],
+      "blocksJp": [
+        "今",
+        "午前",
+        "9時",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Bây giờ",
+        "là",
+        "9 giờ sáng",
+        "."
+      ],
+      "hints": {
+        "grammar": "今 + 午前/午後 + [Giờ] です",
+        "vocab": "今 (bây giờ), 午前 (buổi sáng), 9時 (9 giờ)",
+        "template": "今 午前 [Số] 時です。"
+      },
+      "breakdown": [
+        {
+          "token": "今",
+          "reading": "いま",
+          "role": "Thời gian",
+          "note": "Kanji 051"
+        },
+        {
+          "token": "午前",
+          "reading": "ごぜん",
+          "role": "Buổi",
+          "note": "Chứa 午(052)"
+        },
+        {
+          "token": "9時",
+          "reading": "くじ",
+          "role": "Giờ",
+          "note": "Đọc đặc biệt くじ"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "9 giờ luôn đọc là くじ (kuji), KHÔNG đọc là きゅうじ."
+    },
+    {
+      "id": "s_l05_02",
+      "lesson": 5,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "時間 に V ます",
+      "kanjiIds": [
+        "025"
+      ],
+      "jp": "私は7時に起きます。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>7時<rt>しちじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。",
+      "hiragana": "わたしは しちじに おきます。",
+      "romaji": "watashi wa shichiji ni okimasu.",
+      "vi": "Tôi thức dậy lúc 7 giờ.",
+      "acceptedJp": [
+        "私は7時に起きます",
+        "わたしはしちじにおきます",
+        "7時に起きます"
+      ],
+      "acceptedVi": [
+        "Tôi thức dậy lúc 7 giờ",
+        "Tôi dậy lúc 7 giờ"
+      ],
+      "blocksJp": [
+        "私は",
+        "7時に",
+        "起きます",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "thức dậy",
+        "lúc 7 giờ",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Mốc thời gian] に V ます",
+        "vocab": "7時 (7 giờ), 起きます (thức dậy)",
+        "template": "[Giờ] に [Động từ] ます。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Người nói"
+        },
+        {
+          "token": "7時に",
+          "reading": "しちじに",
+          "role": "Mốc thời gian",
+          "note": "Dùng に cho giờ cụ thể"
+        },
+        {
+          "token": "起きます",
+          "reading": "おきます",
+          "role": "Động từ",
+          "note": "Thức dậy"
+        }
+      ],
+      "commonMistake": "7 giờ đọc là しちじ (shichiji), KHÔNG đọc là ななじ."
+    },
+    {
+      "id": "s_l05_03",
+      "lesson": 5,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "〜 から 〜 まで",
+      "kanjiIds": [
+        "034",
+        "025"
+      ],
+      "jp": "会議は9時から11時までです。",
+      "jpWithRuby": "<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>9時<rt>くじ</rt></ruby>から<ruby>11時<rt>じゅういちじ</rt></ruby>までです。",
+      "hiragana": "かいぎは くじから じゅういちじまでです。",
+      "romaji": "kaigi wa kuji kara juuichiji made desu.",
+      "vi": "Cuộc họp từ 9 giờ đến 11 giờ.",
+      "acceptedJp": [
+        "会議は9時から11時までです",
+        "かいぎはくじからじゅういちじまでです"
+      ],
+      "acceptedVi": [
+        "Cuộc họp từ 9 giờ đến 11 giờ",
+        "Cuộc họp diễn ra từ 9h đến 11h"
+      ],
+      "blocksJp": [
+        "会議は",
+        "9時から",
+        "11時まで",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Cuộc họp",
+        "từ 9 giờ",
+        "đến 11 giờ",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Bắt đầu] から [Kết thúc] まで です",
+        "vocab": "会議 (cuộc họp), から (từ), まで (đến)",
+        "template": "[N] は [A] から [B] までです。"
+      },
+      "breakdown": [
+        {
+          "token": "会議は",
+          "reading": "かいぎは",
+          "role": "Chủ đề",
+          "note": "Chứa 会(034)"
+        },
+        {
+          "token": "9時から",
+          "reading": "くじから",
+          "role": "Bắt đầu",
+          "note": "から = từ"
+        },
+        {
+          "token": "11時まで",
+          "reading": "じゅういちじまで",
+          "role": "Kết thúc",
+          "note": "まで = đến"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "から và まで có thể đứng cùng nhau hoặc đứng riêng."
+    },
+    {
+      "id": "s_l05_04",
+      "lesson": 5,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "V ました (quá khứ khẳng định)",
+      "kanjiIds": [
+        "013"
+      ],
+      "jp": "昨日、勉強しました。",
+      "jpWithRuby": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>勉強<rt>べんきょう</rt></ruby>しました。",
+      "hiragana": "きのう、べんきょうしました。",
+      "romaji": "kinou, benkyou shimashita.",
+      "vi": "Hôm qua tôi đã học bài.",
+      "acceptedJp": [
+        "昨日、勉強しました",
+        "きのうべんきょうしました",
+        "昨日勉強しました"
+      ],
+      "acceptedVi": [
+        "Hôm qua tôi đã học bài",
+        "Hôm qua tôi đã học"
+      ],
+      "blocksJp": [
+        "昨日、",
+        "勉強しました",
+        "。"
+      ],
+      "blocksVi": [
+        "Hôm qua,",
+        "tôi đã học bài",
+        "."
+      ],
+      "hints": {
+        "grammar": "Quá khứ khẳng định: V ました",
+        "vocab": "昨日 (hôm qua), 勉強しました (đã học)",
+        "template": "昨日、[V] ました。"
+      },
+      "breakdown": [
+        {
+          "token": "昨日、",
+          "reading": "きのう、",
+          "role": "Thời gian quá khứ",
+          "note": "Không cần に"
+        },
+        {
+          "token": "勉強しました",
+          "reading": "べんきょうしました",
+          "role": "Quá khứ khẳng định",
+          "note": "ます → ました"
+        }
+      ],
+      "commonMistake": "Không gắn trợ từ に sau 昨日 (hôm qua)."
+    },
+    {
+      "id": "s_l05_05",
+      "lesson": 5,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "V ませんでした (quá khứ phủ định)",
+      "kanjiIds": [
+        "013",
+        "049"
+      ],
+      "jp": "昨日、晩ごはんを食べませんでした。",
+      "jpWithRuby": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>晩<rt>ばん</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べませんでした。",
+      "hiragana": "きのう、ばんごはんを たべませんでした。",
+      "romaji": "kinou, bangohan o tabemasen deshita.",
+      "vi": "Hôm qua tôi đã không ăn cơm tối.",
+      "acceptedJp": [
+        "昨日、晩ごはんを食べませんでした",
+        "きのうばんごはんをたべませんでした"
+      ],
+      "acceptedVi": [
+        "Hôm qua tôi đã không ăn cơm tối",
+        "Hôm qua tôi không ăn tối"
+      ],
+      "blocksJp": [
+        "昨日、",
+        "晩ごはんを",
+        "食べませんでした",
+        "。"
+      ],
+      "blocksVi": [
+        "Hôm qua,",
+        "tôi đã không ăn",
+        "cơm tối",
+        "."
+      ],
+      "hints": {
+        "grammar": "Quá khứ phủ định: V ませんでした",
+        "vocab": "晩ごはん (cơm tối), 食べませんでした (đã không ăn)",
+        "template": "昨日、[N] を [V] ませんでした。"
+      },
+      "breakdown": [
+        {
+          "token": "昨日、",
+          "reading": "きのう、",
+          "role": "Thời gian quá khứ",
+          "note": "Hôm qua"
+        },
+        {
+          "token": "晩ごはんを",
+          "reading": "ばんごはんを",
+          "role": "Tân ngữ",
+          "note": "Chứa 晩(049)"
+        },
+        {
+          "token": "食べませんでした",
+          "reading": "たべませんでした",
+          "role": "Quá khứ phủ định",
+          "note": "ません → ませんでした"
+        }
+      ],
+      "commonMistake": "Đừng quên でした ở cuối để chỉ thì quá khứ phủ định."
+    },
+    {
+      "id": "s_l05_06",
+      "lesson": 5,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "何曜日ですか",
+      "kanjiIds": [
+        "051",
+        "013",
+        "019",
+        "046"
+      ],
+      "jp": "今日は何曜日ですか。",
+      "jpWithRuby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>何曜日<rt>なんようび</rt></ruby>ですか。",
+      "hiragana": "きょうは なんようびですか。",
+      "romaji": "kyou wa nanyoubi desu ka.",
+      "vi": "Hôm nay là thứ mấy?",
+      "acceptedJp": [
+        "今日は何曜日ですか",
+        "きょうはなんようびですか"
+      ],
+      "acceptedVi": [
+        "Hôm nay là thứ mấy?",
+        "Hôm nay thứ mấy?"
+      ],
+      "blocksJp": [
+        "今日は",
+        "何曜日",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Hôm nay",
+        "là",
+        "thứ mấy",
+        "?"
+      ],
+      "hints": {
+        "grammar": "今日は 何曜日ですか",
+        "vocab": "今日 (hôm nay), 何曜日 (thứ mấy)",
+        "template": "今日は 何曜日ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "今日は",
+          "reading": "きょうは",
+          "role": "Chủ đề",
+          "note": "Hôm nay"
+        },
+        {
+          "token": "何曜日",
+          "reading": "なんようび",
+          "role": "Từ hỏi thứ",
+          "note": "何(019)+曜(046)+日(013)"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "何 trước 曜 luôn đọc là なん."
+    },
+    {
+      "id": "s_l05_07",
+      "lesson": 5,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Thứ trong tuần + です",
+      "kanjiIds": [
+        "051",
+        "013",
+        "040",
+        "046"
+      ],
+      "jp": "今日は月曜日です。",
+      "jpWithRuby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>月曜日<rt>げつようび</rt></ruby>です。",
+      "hiragana": "きょうは げつようびです。",
+      "romaji": "kyou wa getsuyoubi desu.",
+      "vi": "Hôm nay là thứ Hai.",
+      "acceptedJp": [
+        "今日は月曜日です",
+        "きょうはげつようびです"
+      ],
+      "acceptedVi": [
+        "Hôm nay là thứ Hai",
+        "Hôm nay là thứ hai"
+      ],
+      "blocksJp": [
+        "今日は",
+        "月曜日",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Hôm nay",
+        "là",
+        "thứ Hai",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Ngày] は [Thứ] です",
+        "vocab": "月曜日 (thứ Hai)",
+        "template": "今日は 月曜日です。"
+      },
+      "breakdown": [
+        {
+          "token": "今日は",
+          "reading": "きょうは",
+          "role": "Chủ đề",
+          "note": "Hôm nay"
+        },
+        {
+          "token": "月曜日",
+          "reading": "げつようび",
+          "role": "Thứ",
+          "note": "月(040)+曜(046)+日(013)"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Trong thứ trong tuần, 月 đọc là げつ (getsu), không phải がつ."
+    },
+    {
+      "id": "s_l05_08",
+      "lesson": 5,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "何時に V ますか",
+      "kanjiIds": [
+        "019",
+        "025"
+      ],
+      "jp": "何時に寝ますか。",
+      "jpWithRuby": "<ruby>何時<rt>なんじ</rt></ruby>に<ruby>寝<rt>ね</rt></ruby>ますか。",
+      "hiragana": "なんじに ねますか。",
+      "romaji": "nanji ni nemasu ka.",
+      "vi": "Bạn đi ngủ lúc mấy giờ?",
+      "acceptedJp": [
+        "何時に寝ますか",
+        "なんじにねますか"
+      ],
+      "acceptedVi": [
+        "Bạn ngủ lúc mấy giờ?",
+        "Bạn đi ngủ lúc mấy giờ?"
+      ],
+      "blocksJp": [
+        "何時に",
+        "寝ますか",
+        "。"
+      ],
+      "blocksVi": [
+        "Bạn đi ngủ",
+        "lúc mấy giờ",
+        "?"
+      ],
+      "hints": {
+        "grammar": "何時に V ますか",
+        "vocab": "何時 (mấy giờ), 寝ます (ngủ)",
+        "template": "何時に [Động từ] ますか。"
+      },
+      "breakdown": [
+        {
+          "token": "何時に",
+          "reading": "なんじに",
+          "role": "Từ hỏi giờ",
+          "note": "Cần trợ từ に sau 何時"
+        },
+        {
+          "token": "寝ますか",
+          "reading": "ねますか",
+          "role": "Động từ nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "Nhớ gắn に sau 何時 khi hỏi thời điểm xảy ra hành động."
+    },
+    {
+      "id": "s_l05_09",
+      "lesson": 5,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Thứ + に",
+      "kanjiIds": [
+        "042",
+        "046",
+        "013",
+        "044",
+        "014"
+      ],
+      "jp": "水曜日と金曜日に日本語を勉強します。",
+      "jpWithRuby": "<ruby>水曜日<rt>すいようび</rt></ruby>と<ruby>金曜日<rt>きんようび</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+      "hiragana": "すいようびと きんようびに にほんごを べんきょうします。",
+      "romaji": "suiyoubi to kinyoubi ni nihongo o benkyou shimasu.",
+      "vi": "Vào thứ Tư và thứ Sáu tôi học tiếng Nhật.",
+      "acceptedJp": [
+        "水曜日と金曜日に日本語を勉強します",
+        "すいようびときんようびににほんごをべんきょうします"
+      ],
+      "acceptedVi": [
+        "Vào thứ Tư và thứ Sáu tôi học tiếng Nhật",
+        "Thứ Tư và thứ Sáu tôi học tiếng Nhật"
+      ],
+      "blocksJp": [
+        "水曜日と",
+        "金曜日に",
+        "日本語を",
+        "勉強します",
+        "。"
+      ],
+      "blocksVi": [
+        "Thứ Tư và thứ Sáu",
+        "tôi học",
+        "tiếng Nhật",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 と N2 に V ます",
+        "vocab": "水曜日 (thứ Tư), 金曜日 (thứ Sáu)",
+        "template": "[Thứ 1] と [Thứ 2] に [N] を [V] ます。"
+      },
+      "breakdown": [
+        {
+          "token": "水曜日と",
+          "reading": "すいようびと",
+          "role": "Liệt kê",
+          "note": "と = và"
+        },
+        {
+          "token": "金曜日に",
+          "reading": "きんようびに",
+          "role": "Thời gian",
+          "note": "Gắn に cuối cụm thứ"
+        },
+        {
+          "token": "日本語を",
+          "reading": "にほんごを",
+          "role": "Tân ngữ",
+          "note": "Tiếng Nhật"
+        },
+        {
+          "token": "勉強します",
+          "reading": "べんきょうします",
+          "role": "Động từ",
+          "note": "Học"
+        }
+      ],
+      "commonMistake": "Không cần gắn に vào cả hai thứ — chỉ cần một chữ に ở cuối cụm."
+    },
+    {
+      "id": "s_l05_10",
+      "lesson": 5,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "午前中",
+      "kanjiIds": [
+        "052",
+        "053",
+        "016",
+        "028"
+      ],
+      "jp": "午前中、図書館で勉強しました。",
+      "jpWithRuby": "<ruby>午前中<rt>ごぜんちゅう</rt></ruby>、<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>しました。",
+      "hiragana": "ごぜんちゅう、としょかんで べんきょうしました。",
+      "romaji": "gozenchuu, toshokan de benkyou shimashita.",
+      "vi": "Cả buổi sáng tôi đã học ở thư viện.",
+      "acceptedJp": [
+        "午前中、図書館で勉強しました",
+        "ごぜんちゅうとしょかんでべんきょうしました"
+      ],
+      "acceptedVi": [
+        "Cả buổi sáng tôi đã học ở thư viện",
+        "Suốt buổi sáng tôi học ở thư viện"
+      ],
+      "blocksJp": [
+        "午前中、",
+        "図書館で",
+        "勉強しました",
+        "。"
+      ],
+      "blocksVi": [
+        "Cả buổi sáng,",
+        "tôi đã học",
+        "ở thư viện",
+        "."
+      ],
+      "hints": {
+        "grammar": "午前中 + Địa điểm で + V ました",
+        "vocab": "午前中 (cả buổi sáng), 図書館 (thư viện)",
+        "template": "午前中、[Nơi] で [V] ました。"
+      },
+      "breakdown": [
+        {
+          "token": "午前中、",
+          "reading": "ごぜんちゅう、",
+          "role": "Thời lượng",
+          "note": "午(052)+前(053)+中(016)"
+        },
+        {
+          "token": "図書館で",
+          "reading": "としょかんで",
+          "role": "Địa điểm",
+          "note": "Dùng で"
+        },
+        {
+          "token": "勉強しました",
+          "reading": "べんきょうしました",
+          "role": "Quá khứ",
+          "note": "Đã học"
+        }
+      ],
+      "commonMistake": "中 trong 午前中 đọc là ちゅう (chuu), nhưng trong 一日中 đọc là じゅう (juu)."
+    },
+    {
+      "id": "s_l05_11",
+      "lesson": 5,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "9時前に",
+      "kanjiIds": [
+        "025",
+        "053"
+      ],
+      "jp": "9時前に帰ります。",
+      "jpWithRuby": "<ruby>9時前<rt>くじまえ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ります。",
+      "hiragana": "くじまえに かえります。",
+      "romaji": "kuji mae ni kaerimasu.",
+      "vi": "Tôi về trước 9 giờ.",
+      "acceptedJp": [
+        "9時前に帰ります",
+        "くじまえにかえります"
+      ],
+      "acceptedVi": [
+        "Tôi về trước 9 giờ",
+        "Mình sẽ về trước 9 giờ"
+      ],
+      "blocksJp": [
+        "9時前に",
+        "帰ります",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi về",
+        "trước 9 giờ",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Giờ] 前に V ます",
+        "vocab": "9時前に (trước 9 giờ), 帰ります (về)",
+        "template": "[Giờ] 前に [V] ます。"
+      },
+      "breakdown": [
+        {
+          "token": "9時前に",
+          "reading": "くじまえに",
+          "role": "Thời gian",
+          "note": "前(053) = trước"
+        },
+        {
+          "token": "帰ります",
+          "reading": "かえります",
+          "role": "Động từ",
+          "note": "Về"
+        }
+      ],
+      "commonMistake": "Trước 9 giờ viết là 9時前に (có に sau 前)."
+    },
+    {
+      "id": "s_l05_12",
+      "lesson": 5,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "後で",
+      "kanjiIds": [
+        "054",
+        "026"
+      ],
+      "jp": "後で計算します。",
+      "jpWithRuby": "<ruby>後<rt>あと</rt></ruby>で<ruby>計算<rt>けいさん</rt></ruby>します。",
+      "hiragana": "あとで けいさんします。",
+      "romaji": "ato de keisan shimasu.",
+      "vi": "Lát nữa tôi sẽ tính toán.",
+      "acceptedJp": [
+        "後で計算します",
+        "あとでけいさんします"
+      ],
+      "acceptedVi": [
+        "Lát nữa tôi sẽ tính toán",
+        "Chốc nữa tôi tính",
+        "Sau tôi sẽ tính toán"
+      ],
+      "blocksJp": [
+        "後で",
+        "計算します",
+        "。"
+      ],
+      "blocksVi": [
+        "Lát nữa",
+        "tôi sẽ tính toán",
+        "."
+      ],
+      "hints": {
+        "grammar": "後で + V ます",
+        "vocab": "後で (lát nữa/sau), 計算します (tính toán)",
+        "template": "後で [V] ます。"
+      },
+      "breakdown": [
+        {
+          "token": "後で",
+          "reading": "あとで",
+          "role": "Thời gian",
+          "note": "後(054) + で"
+        },
+        {
+          "token": "計算します",
+          "reading": "けいさんします",
+          "role": "Động từ",
+          "note": "計(026) + 算"
+        }
+      ],
+      "commonMistake": "後で dùng trợ từ で, không dùng に."
+    }
+  ]
+}

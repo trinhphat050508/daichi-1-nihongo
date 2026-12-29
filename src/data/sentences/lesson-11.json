@@ -1,0 +1,821 @@
+{
+  "id": "lesson-11",
+  "lesson": 11,
+  "title": "Bài 11 (第11課): Câu so sánh & Nối tính từ / danh từ",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l11_01",
+      "lesson": 11,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 は N2 より A です",
+      "kanjiIds": [
+        "016",
+        "017",
+        "013",
+        "014"
+      ],
+      "jp": "中国は日本より大きいです。",
+      "jpWithRuby": "<ruby>中国<rt>ちゅうごく</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>より<ruby>大<rt>おお</rt></ruby>きいです。",
+      "hiragana": "ちゅうごくは にほんより おおきいです。",
+      "romaji": "chuugoku wa nihon yori ookii desu.",
+      "vi": "Trung Quốc lớn hơn Nhật Bản.",
+      "acceptedJp": [
+        "中国は日本より大きいです",
+        "ちゅうごくはにほんよりおおきいです"
+      ],
+      "acceptedVi": [
+        "Trung Quốc lớn hơn Nhật Bản",
+        "Trung Quốc to hơn Nhật"
+      ],
+      "blocksJp": [
+        "中国は",
+        "日本より",
+        "大きいです",
+        "。"
+      ],
+      "blocksVi": [
+        "Trung Quốc",
+        "lớn hơn",
+        "Nhật Bản",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 は N2 より [A] です (N1 hơn N2)",
+        "vocab": "中国 (Trung Quốc), 日本 (Nhật Bản), より (hơn)",
+        "template": "[N1] は [N2] より [Tính từ] です。"
+      },
+      "breakdown": [
+        {
+          "token": "中国は",
+          "reading": "ちゅうごくは",
+          "role": "Chủ đề (đối tượng hơn)",
+          "note": "Trung Quốc"
+        },
+        {
+          "token": "日本より",
+          "reading": "にほんより",
+          "role": "Mốc so sánh",
+          "note": "より = so với"
+        },
+        {
+          "token": "大きいです",
+          "reading": "おおきいです",
+          "role": "Tính từ",
+          "note": "Lớn"
+        }
+      ],
+      "commonMistake": "Đối tượng gắn より là vật thấp/nhỏ hơn (mốc so sánh)."
+    },
+    {
+      "id": "s_l11_02",
+      "lesson": 11,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 と N2 と どちらが A ですか",
+      "kanjiIds": [
+        "047",
+        "050"
+      ],
+      "jp": "朝と夜とどちらが涼しいですか。",
+      "jpWithRuby": "<ruby>朝<rt>あさ</rt></ruby>と<ruby>夜<rt>よる</rt></ruby>とどちらが<ruby>涼<rt>すず</rt></ruby>しいですか。",
+      "hiragana": "あさと よると どちらが すずしいですか。",
+      "romaji": "asa to yoru to dochira ga suzushii desu ka.",
+      "vi": "Buổi sáng và buổi tối cái nào mát hơn?",
+      "acceptedJp": [
+        "朝と夜とどちらが涼しいですか",
+        "あさとよるとどちらがすずしいですか"
+      ],
+      "acceptedVi": [
+        "Buổi sáng và buổi tối cái nào mát hơn?",
+        "Sáng với tối lúc nào mát hơn?"
+      ],
+      "blocksJp": [
+        "朝と",
+        "夜と",
+        "どちらが",
+        "涼しいですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Buổi sáng và buổi tối",
+        "lúc nào mát hơn",
+        "?"
+      ],
+      "hints": {
+        "grammar": "N1 と N2 と どちらが A ですか",
+        "vocab": "朝 (sáng), 夜 (đêm/tối), 涼しい (mát)",
+        "template": "[A] と [B] と どちらが [Tính từ] ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "朝と",
+          "reading": "あさと",
+          "role": "Lựa chọn 1",
+          "note": "朝(047)"
+        },
+        {
+          "token": "夜と",
+          "reading": "よると",
+          "role": "Lựa chọn 2",
+          "note": "夜(050)"
+        },
+        {
+          "token": "どちらが",
+          "reading": "どちらが",
+          "role": "Từ hỏi so sánh",
+          "note": "Dùng cho 2 đối tượng"
+        },
+        {
+          "token": "涼しいですか",
+          "reading": "すずしいですか",
+          "role": "Tính từ nghi vấn",
+          "note": "Mát"
+        }
+      ],
+      "commonMistake": "So sánh giữa 2 thứ luôn dùng どちらが (không dùng どれが)."
+    },
+    {
+      "id": "s_l11_03",
+      "lesson": 11,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 のほうが A です",
+      "kanjiIds": [
+        "050"
+      ],
+      "jp": "夜のほうが涼しいです。",
+      "jpWithRuby": "<ruby>夜<rt>よる</rt></ruby>のほうが<ruby>涼<rt>すず</rt></ruby>しいです。",
+      "hiragana": "よるのほうが すずしいです。",
+      "romaji": "yoru no hou ga suzushii desu.",
+      "vi": "Buổi tối mát hơn.",
+      "acceptedJp": [
+        "夜のほうが涼しいです",
+        "よるのほうがすずしいです",
+        "夜の方が涼しいです"
+      ],
+      "acceptedVi": [
+        "Buổi tối mát hơn",
+        "Đêm mát hơn"
+      ],
+      "blocksJp": [
+        "夜のほうが",
+        "涼しいです",
+        "。"
+      ],
+      "blocksVi": [
+        "Buổi tối",
+        "mát hơn",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Lựa chọn thắng] のほうが [A] です",
+        "vocab": "のほうが (~ hơn)",
+        "template": "[N] のほうが [Tính từ] です。"
+      },
+      "breakdown": [
+        {
+          "token": "夜のほうが",
+          "reading": "よるのほうが",
+          "role": "Bên hơn",
+          "note": "Trả lời cho どちらが"
+        },
+        {
+          "token": "涼しいです",
+          "reading": "すずしいです",
+          "role": "Tính từ",
+          "note": "Mát"
+        }
+      ],
+      "commonMistake": "Đừng quên chữ の trước ほうが khi nối danh từ."
+    },
+    {
+      "id": "s_l11_04",
+      "lesson": 11,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N の中で 何が 一番 A ですか",
+      "kanjiIds": [
+        "016",
+        "019",
+        "046",
+        "013"
+      ],
+      "jp": "一週間の中で何曜日が一番好きですか。",
+      "jpWithRuby": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>何曜日<rt>なんようび</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>好<rt>す</rt></ruby>きですか。",
+      "hiragana": "いっしゅうかんの なかで なんようびが いちばん すきですか。",
+      "romaji": "isshuukan no naka de nanyoubi ga ichiban suki desu ka.",
+      "vi": "Trong một tuần bạn thích thứ mấy nhất?",
+      "acceptedJp": [
+        "一週間の中で何曜日が一番好きですか",
+        "いっしゅうかんのなかでなんようびがいちばんすきですか"
+      ],
+      "acceptedVi": [
+        "Trong một tuần bạn thích thứ mấy nhất?",
+        "Trong tuần bạn thích thứ mấy nhất?"
+      ],
+      "blocksJp": [
+        "一週間の中で",
+        "何曜日が",
+        "一番",
+        "好きですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Trong một tuần",
+        "bạn thích",
+        "thứ mấy nhất",
+        "?"
+      ],
+      "hints": {
+        "grammar": "[Phạm vi] の中で [Từ hỏi] が 一番 [A] ですか",
+        "vocab": "一番 (nhất), 何曜日 (thứ mấy)",
+        "template": "[Phạm vi] の中で 何曜日が 一番 好きですか。"
+      },
+      "breakdown": [
+        {
+          "token": "一週間の中で",
+          "reading": "いっしゅうかんのなかで",
+          "role": "Phạm vi",
+          "note": "中(016) = trong"
+        },
+        {
+          "token": "何曜日が",
+          "reading": "なんようびが",
+          "role": "Từ hỏi",
+          "note": "Dùng が"
+        },
+        {
+          "token": "一番",
+          "reading": "いちばん",
+          "role": "So sánh nhất",
+          "note": "Nhất"
+        },
+        {
+          "token": "好きですか",
+          "reading": "すきですか",
+          "role": "Tính từ な",
+          "note": "Thích"
+        }
+      ],
+      "commonMistake": "So sánh từ 3 thứ trở lên dùng 一番 (không dùng のほうが)."
+    },
+    {
+      "id": "s_l11_05",
+      "lesson": 11,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "一番 + A",
+      "kanjiIds": [
+        "045",
+        "046",
+        "013"
+      ],
+      "jp": "土曜日が一番好きです。",
+      "jpWithRuby": "<ruby>土曜日<rt>どようび</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>好<rt>す</rt></ruby>きです。",
+      "hiragana": "どようびが いちばん すきです。",
+      "romaji": "doyoubi ga ichiban suki desu.",
+      "vi": "Tôi thích thứ Bảy nhất.",
+      "acceptedJp": [
+        "土曜日が一番好きです",
+        "どようびがいちばんすきです"
+      ],
+      "acceptedVi": [
+        "Tôi thích thứ Bảy nhất",
+        "Tôi thích thứ bảy nhất"
+      ],
+      "blocksJp": [
+        "土曜日が",
+        "一番",
+        "好きです",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi thích",
+        "thứ Bảy nhất",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Lựa chọn] が 一番 [A] です",
+        "vocab": "土曜日 (thứ Bảy), 一番 (nhất)",
+        "template": "[Thứ] が 一番 好きです。"
+      },
+      "breakdown": [
+        {
+          "token": "土曜日が",
+          "reading": "どようびが",
+          "role": "Chủ ngữ",
+          "note": "土(045)+曜(046)+日(013)"
+        },
+        {
+          "token": "一番",
+          "reading": "いちばん",
+          "role": "Nhất",
+          "note": "Đứng trước tính từ"
+        },
+        {
+          "token": "好きです",
+          "reading": "すきです",
+          "role": "Tính từ な",
+          "note": "Thích"
+        }
+      ],
+      "commonMistake": "Thứ Bảy đọc là どようび (doyoubi)."
+    },
+    {
+      "id": "s_l11_06",
+      "lesson": 11,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Nối いA: 〜 くて",
+      "kanjiIds": [
+        "025",
+        "026"
+      ],
+      "jp": "この時計は安くて便利です。",
+      "jpWithRuby": "この<ruby>時計<rt>とけい</rt></ruby>は<ruby>安<rt>やす</rt></ruby>くて<ruby>便利<rt>べんり</rt></ruby>です。",
+      "hiragana": "このとけいは やすくて べんりです。",
+      "romaji": "kono tokei wa yasukute benri desu.",
+      "vi": "Chiếc đồng hồ này rẻ và tiện lợi.",
+      "acceptedJp": [
+        "この時計は安くて便利です",
+        "このとけいはやすくてべんりです"
+      ],
+      "acceptedVi": [
+        "Chiếc đồng hồ này rẻ và tiện lợi",
+        "Đồng hồ này vừa rẻ vừa tiện"
+      ],
+      "blocksJp": [
+        "この時計は",
+        "安くて",
+        "便利です",
+        "。"
+      ],
+      "blocksVi": [
+        "Chiếc đồng hồ này",
+        "rẻ và tiện lợi",
+        "."
+      ],
+      "hints": {
+        "grammar": "Nối いA: bỏ い + くて",
+        "vocab": "安い (rẻ), 便利 (tiện lợi)",
+        "template": "この [Vật] は [いA bỏ い] くて [A2] です。"
+      },
+      "breakdown": [
+        {
+          "token": "この時計は",
+          "reading": "このとけいは",
+          "role": "Chủ đề",
+          "note": "Đồng hồ này"
+        },
+        {
+          "token": "安くて",
+          "reading": "やすくて",
+          "role": "Nối いA",
+          "note": "安い → 安くて"
+        },
+        {
+          "token": "便利です",
+          "reading": "べんりです",
+          "role": "Tính từ cuối",
+          "note": "Tiện lợi"
+        }
+      ],
+      "commonMistake": "Nối tính từ đuôi い luôn đổi い → くて (không dùng で)."
+    },
+    {
+      "id": "s_l11_07",
+      "lesson": 11,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Nối なA / N: 〜 で",
+      "kanjiIds": [
+        "028"
+      ],
+      "jp": "図書館は静かで広いです。",
+      "jpWithRuby": "<ruby>図書館<rt>としょかん</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かで<ruby>広<rt>ひろ</rt></ruby>いです。",
+      "hiragana": "としょかんは しずかで ひろいです。",
+      "romaji": "toshokan wa shizuka de hiroi desu.",
+      "vi": "Thư viện yên tĩnh và rộng rãi.",
+      "acceptedJp": [
+        "図書館は静かで広いです",
+        "としょかんはしずかでひろいです"
+      ],
+      "acceptedVi": [
+        "Thư viện yên tĩnh và rộng rãi",
+        "Thư viện vừa yên tĩnh vừa rộng"
+      ],
+      "blocksJp": [
+        "図書館は",
+        "静かで",
+        "広いです",
+        "。"
+      ],
+      "blocksVi": [
+        "Thư viện",
+        "yên tĩnh và rộng rãi",
+        "."
+      ],
+      "hints": {
+        "grammar": "Nối なA: bỏ な + で",
+        "vocab": "静か(な) (yên tĩnh), 広い (rộng)",
+        "template": "[Nơi] は [なA] で [A2] です。"
+      },
+      "breakdown": [
+        {
+          "token": "図書館は",
+          "reading": "としょかんは",
+          "role": "Chủ đề",
+          "note": "Thư viện"
+        },
+        {
+          "token": "静かで",
+          "reading": "しずかで",
+          "role": "Nối なA",
+          "note": "Thêm で sau gốc なA"
+        },
+        {
+          "token": "広いです",
+          "reading": "ひろいです",
+          "role": "Tính từ cuối",
+          "note": "Rộng"
+        }
+      ],
+      "commonMistake": "Nối tính từ đuôi な dùng で (không dùng くて)."
+    },
+    {
+      "id": "s_l11_08",
+      "lesson": 11,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Nối danh từ: N1 で、N2 です",
+      "kanjiIds": [
+        "018",
+        "016",
+        "013",
+        "014",
+        "015",
+        "022",
+        "021"
+      ],
+      "jp": "田中さんは日本人で、学生です。",
+      "jpWithRuby": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>日本人<rt>にほんじん</rt></ruby>で、<ruby>学生<rt>がくせい</rt></ruby>です。",
+      "hiragana": "たなかさんは にほんじんで、がくせいです。",
+      "romaji": "tanaka-san wa nihonjin de, gakusei desu.",
+      "vi": "Anh/chị Tanaka là người Nhật và là sinh viên.",
+      "acceptedJp": [
+        "田中さんは日本人で、学生です",
+        "たなかさんはにほんじんでがくせいです"
+      ],
+      "acceptedVi": [
+        "Anh Tanaka là người Nhật và là sinh viên",
+        "Chị Tanaka là người Nhật và là sinh viên",
+        "Anh/chị Tanaka là người Nhật và là sinh viên"
+      ],
+      "blocksJp": [
+        "田中さんは",
+        "日本人で、",
+        "学生です",
+        "。"
+      ],
+      "blocksVi": [
+        "Anh/chị Tanaka",
+        "là người Nhật và",
+        "là sinh viên",
+        "."
+      ],
+      "hints": {
+        "grammar": "Nối danh từ: N1 で、N2 です",
+        "vocab": "日本人 (người Nhật), 学生 (sinh viên)",
+        "template": "[Tên] さんは [N1] で、[N2] です。"
+      },
+      "breakdown": [
+        {
+          "token": "田中さんは",
+          "reading": "たなかさんは",
+          "role": "Chủ đề",
+          "note": "Anh/chị Tanaka"
+        },
+        {
+          "token": "日本人で、",
+          "reading": "にほんじんで、",
+          "role": "Nối danh từ",
+          "note": "です → で"
+        },
+        {
+          "token": "学生です",
+          "reading": "がくせいです",
+          "role": "Danh từ 2",
+          "note": "Sinh viên"
+        }
+      ],
+      "commonMistake": "Không dùng と để nối 2 câu danh từ — dùng で."
+    },
+    {
+      "id": "s_l11_09",
+      "lesson": 11,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "いい → よくて (nối)",
+      "kanjiIds": [
+        "038",
+        "028"
+      ],
+      "jp": "この教科書はよくてわかりやすいです。",
+      "jpWithRuby": "この<ruby>教科書<rt>きょうかしょ</rt></ruby>はよくてわかりやすいです。",
+      "hiragana": "このきょうかしょは よくて わかりやすいです。",
+      "romaji": "kono kyoukasho wa yokute wakariyasui desu.",
+      "vi": "Quyển sách giáo khoa này hay và dễ hiểu.",
+      "acceptedJp": [
+        "この教科書はよくてわかりやすいです",
+        "このきょうかしょはよくてわかりやすいです"
+      ],
+      "acceptedVi": [
+        "Quyển sách giáo khoa này hay và dễ hiểu",
+        "Sách giáo khoa này tốt và dễ hiểu"
+      ],
+      "blocksJp": [
+        "この教科書は",
+        "よくて",
+        "わかりやすいです",
+        "。"
+      ],
+      "blocksVi": [
+        "Quyển sách giáo khoa này",
+        "hay và dễ hiểu",
+        "."
+      ],
+      "hints": {
+        "grammar": "いい nối câu → よくて",
+        "vocab": "教科書 (SGK), いい (tốt/hay), わかりやすい (dễ hiểu)",
+        "template": "この教科書は よくて わかりやすいです。"
+      },
+      "breakdown": [
+        {
+          "token": "この教科書は",
+          "reading": "このきょうかしょは",
+          "role": "Chủ đề",
+          "note": "SGK"
+        },
+        {
+          "token": "よくて",
+          "reading": "よくて",
+          "role": "Ngoại lệ nối いA",
+          "note": "いい → よくて"
+        },
+        {
+          "token": "わかりやすいです",
+          "reading": "わかりやすいです",
+          "role": "Tính từ",
+          "note": "Dễ hiểu"
+        }
+      ],
+      "commonMistake": "いい khi chuyển sang thể て luôn là よくて (KHÔNG phải いくて)."
+    },
+    {
+      "id": "s_l11_10",
+      "lesson": 11,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 と N2 で どちらが",
+      "kanjiIds": [
+        "047",
+        "048"
+      ],
+      "jp": "朝食と昼食とどちらが好きですか。",
+      "jpWithRuby": "<ruby>朝食<rt>ちょうしょく</rt></ruby>と<ruby>昼食<rt>ちゅうしょく</rt></ruby>とどちらが<ruby>好<rt>す</rt></ruby>きですか。",
+      "hiragana": "ちょうしょくと ちゅうしょくと どちらが すきですか。",
+      "romaji": "choushoku to chuushoku to dochira ga suki desu ka.",
+      "vi": "Bữa sáng và bữa trưa bạn thích bữa nào hơn?",
+      "acceptedJp": [
+        "朝食と昼食とどちらが好きですか",
+        "ちょうしょくとちゅうしょくとどちらがすきですか"
+      ],
+      "acceptedVi": [
+        "Bữa sáng và bữa trưa bạn thích bữa nào hơn?",
+        "Cơm sáng và cơm trưa bạn thích cái nào hơn?"
+      ],
+      "blocksJp": [
+        "朝食と",
+        "昼食と",
+        "どちらが",
+        "好きですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Bữa sáng và bữa trưa",
+        "bạn thích cái nào hơn",
+        "?"
+      ],
+      "hints": {
+        "grammar": "朝食と 昼食と どちらが 好きですか",
+        "vocab": "朝食 (bữa sáng), 昼食 (bữa trưa)",
+        "template": "[A] と [B] と どちらが 好きですか。"
+      },
+      "breakdown": [
+        {
+          "token": "朝食と",
+          "reading": "ちょうしょくと",
+          "role": "Lựa chọn 1",
+          "note": "朝(047)+食"
+        },
+        {
+          "token": "昼食と",
+          "reading": "ちゅうしょくと",
+          "role": "Lựa chọn 2",
+          "note": "昼(048)+食"
+        },
+        {
+          "token": "どちらが",
+          "reading": "どちらが",
+          "role": "Từ hỏi so sánh",
+          "note": "2 lựa chọn"
+        },
+        {
+          "token": "好きですか",
+          "reading": "すきですか",
+          "role": "Tính từ な",
+          "note": "Thích"
+        }
+      ],
+      "commonMistake": "Chú ý cách đọc âm On: 朝食 (ちょうしょく) vs 昼食 (ちゅうしょく)."
+    },
+    {
+      "id": "s_l11_11",
+      "lesson": 11,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "So sánh phủ định (không ~ bằng)",
+      "kanjiIds": [
+        "043",
+        "046",
+        "013",
+        "041"
+      ],
+      "jp": "木曜日は火曜日ほど忙しくないです。",
+      "jpWithRuby": "<ruby>木曜日<rt>もくようび</rt></ruby>は<ruby>火曜日<rt>かようび</rt></ruby>ほど<ruby>忙<rt>いそが</rt></ruby>しくないです。",
+      "hiragana": "もくようびは かようびほど いそがしくないです。",
+      "romaji": "mokuyoubi wa kayoubi hodo isogashikunai desu.",
+      "vi": "Thứ Năm không bận bằng thứ Ba.",
+      "acceptedJp": [
+        "木曜日は火曜日ほど忙しくないです",
+        "もくようびはかようびほどいそがしくないです"
+      ],
+      "acceptedVi": [
+        "Thứ Năm không bận bằng thứ Ba",
+        "Thứ năm không bận như thứ ba"
+      ],
+      "blocksJp": [
+        "木曜日は",
+        "火曜日ほど",
+        "忙しくないです",
+        "。"
+      ],
+      "blocksVi": [
+        "Thứ Năm",
+        "không bận bằng",
+        "thứ Ba",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 は N2 ほど [Phủ định]",
+        "vocab": "木曜日 (thứ Năm), 火曜日 (thứ Ba), 忙しい (bận)",
+        "template": "[N1] は [N2] ほど [A phủ định]."
+      },
+      "breakdown": [
+        {
+          "token": "木曜日は",
+          "reading": "もくようびは",
+          "role": "Chủ đề",
+          "note": "木(043)"
+        },
+        {
+          "token": "火曜日ほど",
+          "reading": "かようびほど",
+          "role": "Mốc so sánh",
+          "note": "ほど đi với phủ định"
+        },
+        {
+          "token": "忙しくないです",
+          "reading": "いそがしくないです",
+          "role": "Phủ định いA",
+          "note": "Không bận"
+        }
+      ],
+      "commonMistake": "より đi với khẳng định; ほど đi với phủ định."
+    },
+    {
+      "id": "s_l11_12",
+      "lesson": 11,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "同じ",
+      "kanjiIds": [
+        "024",
+        "018",
+        "016"
+      ],
+      "jp": "私の専門と田中さんの専門は同じです。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>専門<rt>せんもん</rt></ruby>と<ruby>田中<rt>たなか</rt></ruby>さんの<ruby>専門<rt>せんもん</rt></ruby>は<ruby>同<rt>おな</rt></ruby>じです。",
+      "hiragana": "わたしの せんもんと たなかさんの せんもんは おなじです。",
+      "romaji": "watashi no senmon to tanaka-san no senmon wa onaji desu.",
+      "vi": "Chuyên môn của tôi và anh/chị Tanaka giống nhau.",
+      "acceptedJp": [
+        "私の専門と田中さんの専門は同じです",
+        "わたしのせんもんとたなかさんのせんもんはおなじです"
+      ],
+      "acceptedVi": [
+        "Chuyên môn của tôi và anh Tanaka giống nhau",
+        "Chuyên môn của tôi và chị Tanaka giống nhau",
+        "Chuyên môn của tôi và anh/chị Tanaka giống nhau"
+      ],
+      "blocksJp": [
+        "私の専門と",
+        "田中さんの専門は",
+        "同じです",
+        "。"
+      ],
+      "blocksVi": [
+        "Chuyên môn của tôi",
+        "và anh/chị Tanaka",
+        "giống nhau",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 と N2 は 同じです",
+        "vocab": "専門 (chuyên môn), 同じ (giống nhau)",
+        "template": "[A] と [B] は 同じです。"
+      },
+      "breakdown": [
+        {
+          "token": "私の専門と",
+          "reading": "わたしのせんもんと",
+          "role": "Đối tượng 1",
+          "note": "専門(024)"
+        },
+        {
+          "token": "田中さんの専門は",
+          "reading": "たなかさんのせんもんは",
+          "role": "Đối tượng 2",
+          "note": "Cùng chuyên môn"
+        },
+        {
+          "token": "同じです",
+          "reading": "おなじです",
+          "role": "Tính từ",
+          "note": "Giống nhau"
+        }
+      ],
+      "commonMistake": "同じ không đi với の/な trước danh từ (ngoại lệ: 同じ専門)."
+    }
+  ]
+}

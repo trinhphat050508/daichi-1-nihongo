@@ -1,0 +1,139 @@
+{
+  "version": "v1.0",
+  "rangeLabel": "Bài 1–11",
+  "source": "日本語初級① 大地 (ver.2018)",
+  "lessons": [
+    {
+      "id": 1,
+      "slug": "lesson-01",
+      "title": "Bài 1",
+      "jpTitle": "第1課",
+      "subtitle": "Câu danh từ — Giới thiệu bản thân",
+      "level": "N5",
+      "vocabCount": 47,
+      "keyVocabCount": 31,
+      "grammarCount": 5,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "slug": "lesson-02",
+      "title": "Bài 2",
+      "jpTitle": "第2課",
+      "subtitle": "Chỉ định từ これ・それ・あれ & Sở hữu",
+      "level": "N5",
+      "vocabCount": 51,
+      "keyVocabCount": 32,
+      "grammarCount": 7,
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "slug": "lesson-03",
+      "title": "Bài 3",
+      "jpTitle": "第3課",
+      "subtitle": "Địa điểm ここ・そこ・あそこ & Giá tiền",
+      "level": "N5",
+      "vocabCount": 66,
+      "keyVocabCount": 44,
+      "grammarCount": 4,
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "slug": "lesson-04",
+      "title": "Bài 4",
+      "jpTitle": "第4課",
+      "subtitle": "Động từ phi quá khứ & Trợ từ を・で",
+      "level": "N5",
+      "vocabCount": 56,
+      "keyVocabCount": 42,
+      "grammarCount": 4,
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "slug": "lesson-05",
+      "title": "Bài 5",
+      "jpTitle": "第5課",
+      "subtitle": "Thời gian, Thứ & Động từ quá khứ",
+      "level": "N5",
+      "vocabCount": 76,
+      "keyVocabCount": 53,
+      "grammarCount": 5,
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "slug": "lesson-06",
+      "title": "Bài 6",
+      "jpTitle": "第6課",
+      "subtitle": "Di chuyển 行きます・来ます・帰ります",
+      "level": "N5",
+      "vocabCount": 76,
+      "keyVocabCount": 51,
+      "grammarCount": 5,
+      "enabled": true
+    },
+    {
+      "id": 7,
+      "slug": "lesson-07",
+      "title": "Bài 7",
+      "jpTitle": "第7課",
+      "subtitle": "Tính từ いA & なA — Miêu tả tính chất",
+      "level": "N5",
+      "vocabCount": 64,
+      "keyVocabCount": 42,
+      "grammarCount": 4,
+      "enabled": true
+    },
+    {
+      "id": 8,
+      "slug": "lesson-08",
+      "title": "Bài 8",
+      "jpTitle": "第8課",
+      "subtitle": "Tồn tại あります・います & Vị trí",
+      "level": "N5",
+      "vocabCount": 69,
+      "keyVocabCount": 40,
+      "grammarCount": 5,
+      "enabled": true
+    },
+    {
+      "id": 9,
+      "slug": "lesson-09",
+      "title": "Bài 9",
+      "jpTitle": "第9課",
+      "subtitle": "Sở thích, Năng lực (が) & Lý do (から)",
+      "level": "N5",
+      "vocabCount": 80,
+      "keyVocabCount": 46,
+      "grammarCount": 4,
+      "enabled": true
+    },
+    {
+      "id": 10,
+      "slug": "lesson-10",
+      "title": "Bài 10",
+      "jpTitle": "第10課",
+      "subtitle": "Cho nhận, Công cụ & Đếm đồ vật",
+      "level": "N5",
+      "vocabCount": 65,
+      "keyVocabCount": 42,
+      "grammarCount": 4,
+      "enabled": true
+    },
+    {
+      "id": 11,
+      "slug": "lesson-11",
+      "title": "Bài 11",
+      "jpTitle": "第11課",
+      "subtitle": "Câu so sánh & Nối tính từ / danh từ",
+      "level": "N5",
+      "vocabCount": 64,
+      "keyVocabCount": 35,
+      "grammarCount": 5,
+      "enabled": true
+    }
+  ]
+}

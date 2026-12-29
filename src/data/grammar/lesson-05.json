@@ -1,0 +1,85 @@
+[
+  {
+    "id": "g05-01",
+    "lesson": 5,
+    "code": "5.1",
+    "title": "Hỏi đáp giờ và phút",
+    "formula": "<ruby>今<rt>いま</rt></ruby> ～<ruby>時<rt>じ</rt></ruby> ～<ruby>分<rt>ふん</rt></ruby>です。",
+    "explanation": "Dùng 何時 (なんじ: mấy giờ), 何分 (なんぷん: mấy phút). Chú ý biến âm ふん/ぷん: 1ぷん, 3ぷん, 4ぷん, 6ぷん, 8ぷん, 10ぷん.",
+    "examples": [
+      {
+        "ruby": "A：<ruby>今<rt>いま</rt></ruby> <ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>ですか。　B：8<ruby>時<rt>じ</rt></ruby>15<ruby>分<rt>ふん</rt></ruby>です。",
+        "vi": "A: Bây giờ là mấy giờ? B: 8 giờ 15 phút."
+      }
+    ],
+    "note": "4 giờ = よじ, 7 giờ = しちじ, 9 giờ = くじ."
+  },
+  {
+    "id": "g05-02",
+    "lesson": 5,
+    "code": "5.2",
+    "title": "Thời điểm xảy ra hành động (N に Vます)",
+    "formula": "N (thời gian) に Vます",
+    "explanation": "Trợ từ に đánh dấu mốc thời gian cụ thể có con số (giờ, ngày, tháng) mà hành động xảy ra.",
+    "examples": [
+      {
+        "ruby": "わたしは <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> 7<ruby>時<rt>じ</rt></ruby><ruby>半<rt>はん</rt></ruby>に <ruby>起<rt>お</rt></ruby>きます。",
+        "vi": "Mỗi sáng tôi thức dậy vào lúc 7 giờ rưỡi."
+      }
+    ],
+    "note": "Mở rộng: Gắn ごろ sau mốc thời gian nghĩa là 'vào khoảng' và không cần に sau ごろ (12時ごろ 寝ました)."
+  },
+  {
+    "id": "g05-03",
+    "lesson": 5,
+    "code": "5.3",
+    "title": "Khoảng thời gian / địa điểm (N1 から N2 まで)",
+    "formula": "N1 から N2 まで",
+    "explanation": "から chỉ điểm bắt đầu ('từ'), まで chỉ điểm kết thúc ('đến'). Dùng cho cả thời gian lẫn địa điểm và có thể đi thẳng với です.",
+    "examples": [
+      {
+        "ruby": "わたしは <ruby>月<rt>げつ</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>から <ruby>金<rt>きん</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>まで <ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>します。",
+        "vi": "Tôi học từ thứ Hai đến thứ Sáu."
+      },
+      {
+        "ruby": "<ruby>映<rt>えい</rt></ruby><ruby>画<rt>が</rt></ruby>は <ruby>何<rt>なん</rt></ruby><ruby>時<rt>じ</rt></ruby>からですか。",
+        "vi": "Bộ phim bắt đầu từ mấy giờ?"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g05-04",
+    "lesson": 5,
+    "code": "5.4",
+    "title": "Động từ quá khứ khẳng định (Vました)",
+    "formula": "Vました",
+    "explanation": "Đổi đuôi ます thành ました để diễn tả hành động đã xảy ra trong quá khứ.",
+    "examples": [
+      {
+        "ruby": "わたしは <ruby>昨<rt>きの</rt></ruby><ruby>日<rt>う</rt></ruby> カメラを <ruby>買<rt>か</rt></ruby>いました。",
+        "vi": "Hôm qua tôi đã mua máy ảnh."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g05-05",
+    "lesson": 5,
+    "code": "5.5",
+    "title": "Động từ quá khứ phủ định (Vませんでした)",
+    "formula": "Vませんでした",
+    "explanation": "Đổi ません thành ませんでした để diễn tả hành động đã không xảy ra trong quá khứ.",
+    "examples": [
+      {
+        "ruby": "わたしは <ruby>昨<rt>きの</rt></ruby><ruby>日<rt>う</rt></ruby> <ruby>新<rt>しん</rt></ruby><ruby>聞<rt>ぶん</rt></ruby>を <ruby>読<rt>よ</rt></ruby>みませんでした。",
+        "vi": "Hôm qua tôi đã không đọc báo."
+      },
+      {
+        "ruby": "12<ruby>時<rt>じ</rt></ruby>ごろ <ruby>寝<rt>ね</rt></ruby>ました。",
+        "vi": "Tôi đã ngủ vào khoảng 12 giờ."
+      }
+    ],
+    "note": ""
+  }
+]

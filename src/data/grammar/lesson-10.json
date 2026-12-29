@@ -1,0 +1,70 @@
+[
+  {
+    "id": "g10-01",
+    "lesson": 10,
+    "code": "10.1",
+    "title": "Hành động hướng ra ngoài: Tôi → Người khác (N に)",
+    "formula": "N1 (người nhận) に N2 (vật) を <ruby>貸<rt>か</rt></ruby>します / あげます / <ruby>教<rt>おし</rt></ruby>えます / <ruby>送<rt>おく</rt></ruby>ります",
+    "explanation": "Người tiếp nhận hành động (cho, tặng, cho mượn, dạy, gửi, gọi điện) được đánh dấu bằng trợ từ に (hỏi: だれに).",
+    "examples": [
+      {
+        "ruby": "わたしは <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に <ruby>傘<rt>かさ</rt></ruby>を <ruby>貸<rt>か</rt></ruby>しました。",
+        "vi": "Tôi đã cho bạn tôi mượn cái ô."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g10-02",
+    "lesson": 10,
+    "code": "10.2",
+    "title": "Hành động hướng vào mình: Người khác → Tôi (N に)",
+    "formula": "N1 (người đưa) に N2 (vật) を <ruby>借<rt>か</rt></ruby>ります / もらいます / <ruby>習<rt>なら</rt></ruby>います",
+    "explanation": "Người đưa/cung cấp hành động (mượn từ ai, nhận từ ai, học từ ai) cũng đánh dấu bằng trợ từ に (hỏi: だれに).",
+    "examples": [
+      {
+        "ruby": "わたしは マリーさんに <ruby>辞<rt>じ</rt></ruby><ruby>書<rt>しょ</rt></ruby>を <ruby>借<rt>か</rt></ruby>りました。",
+        "vi": "Tôi đã mượn quyển từ điển từ chị Marie."
+      }
+    ],
+    "note": "Chú ý cặp đối lập: 貸します (cho mượn) ↔ 借ります (mượn); あげます (tặng) ↔ もらいます (nhận); 教えます (dạy) ↔ 習います (học)."
+  },
+  {
+    "id": "g10-03",
+    "lesson": 10,
+    "code": "10.3",
+    "title": "Đếm số lượng đồ vật (ひとつ～とお / いくつ)",
+    "formula": "N を [số lượng + trợ từ đếm] V",
+    "explanation": "Bộ đếm chung 1–10: ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお (hỏi: いくつ). Số lượng đứng ngay trước động từ và không chen trợ từ vào giữa.",
+    "examples": [
+      {
+        "ruby": "りんごを 7つ <ruby>買<rt>か</rt></ruby>いました。",
+        "vi": "Tôi đã mua 7 quả táo."
+      },
+      {
+        "ruby": "りんごを いくつ <ruby>買<rt>か</rt></ruby>いましたか。",
+        "vi": "Bạn đã mua bao nhiêu quả táo?"
+      }
+    ],
+    "note": "Ngoài bộ đếm chung còn có ～台 (đếm máy móc, xe cộ) và ～枚 (đếm vật mỏng như giấy, tem, áo sơ mi)."
+  },
+  {
+    "id": "g10-04",
+    "lesson": 10,
+    "code": "10.4",
+    "title": "Công cụ, phương pháp (N で) & Gọi món / Lựa chọn (N にします)",
+    "formula": "N (công cụ) で V ／ N に します",
+    "explanation": "で chỉ công cụ, dụng cụ hoặc ngôn ngữ/phương pháp (hỏi: なんで). Mở rộng: N にします dùng khi quyết định chọn một thứ trong nhiều phương án (thường dùng khi gọi món ở nhà hàng).",
+    "examples": [
+      {
+        "ruby": "はしで すしを <ruby>食<rt>た</rt></ruby>べます。",
+        "vi": "Tôi ăn sushi bằng đũa."
+      },
+      {
+        "ruby": "コーヒーと ケーキに します。",
+        "vi": "Tôi chọn cà phê và bánh ngọt."
+      }
+    ],
+    "note": ""
+  }
+]

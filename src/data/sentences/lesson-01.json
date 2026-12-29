@@ -1,0 +1,844 @@
+{
+  "id": "lesson-01",
+  "lesson": 1,
+  "title": "Bài 1 (第1課): Câu danh từ — Khẳng định & Phủ định",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l01_01",
+      "lesson": 1,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 は N2 です",
+      "kanjiIds": [
+        "022",
+        "021"
+      ],
+      "jp": "私は学生です。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>です。",
+      "hiragana": "わたしは がくせいです。",
+      "romaji": "watashi wa gakusei desu.",
+      "vi": "Tôi là học sinh.",
+      "acceptedJp": [
+        "私は学生です",
+        "わたしはがくせいです",
+        "学生です"
+      ],
+      "acceptedVi": [
+        "Tôi là học sinh",
+        "Tôi là sinh viên",
+        "Mình là học sinh"
+      ],
+      "blocksJp": [
+        "私は",
+        "学生",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "là",
+        "học sinh",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 は N2 です",
+        "vocab": "私 (tôi), 学生 (học sinh/sinh viên)",
+        "template": "[Chủ ngữ] は [Danh từ] です。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "は đọc là wa khi làm trợ từ"
+        },
+        {
+          "token": "学生",
+          "reading": "がくせい",
+          "role": "Danh từ",
+          "note": "Ghép 学(022)+生(021)"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Lịch sự khẳng định"
+        }
+      ],
+      "commonMistake": "Trợ từ は phải đọc là 'wa', không đọc là 'ha'."
+    },
+    {
+      "id": "s_l01_02",
+      "lesson": 1,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 は N2 ではありません",
+      "kanjiIds": [
+        "020",
+        "021"
+      ],
+      "jp": "私は先生ではありません。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>先生<rt>せんせい</rt></ruby>ではありません。",
+      "hiragana": "わたしは せんせいではありません。",
+      "romaji": "watashi wa sensei dewa arimasen.",
+      "vi": "Tôi không phải là giáo viên.",
+      "acceptedJp": [
+        "私は先生ではありません",
+        "わたしはせんせいではありません",
+        "私は先生じゃありません",
+        "わたしはせんせいじゃありません"
+      ],
+      "acceptedVi": [
+        "Tôi không phải là giáo viên",
+        "Tôi không phải giáo viên"
+      ],
+      "blocksJp": [
+        "私は",
+        "先生",
+        "ではありません",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "không phải là",
+        "giáo viên",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 は N2 ではありません (じゃありません)",
+        "vocab": "先生 (giáo viên)",
+        "template": "[Chủ ngữ] は [Danh từ] ではありません。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Chủ ngữ người nói"
+        },
+        {
+          "token": "先生",
+          "reading": "せんせい",
+          "role": "Danh từ",
+          "note": "Không tự gọi mình là 先生 nhưng dùng phủ định được"
+        },
+        {
+          "token": "ではありません",
+          "reading": "ではありません",
+          "role": "Phủ định",
+          "note": "Dạng phủ định lịch sự của です"
+        }
+      ],
+      "commonMistake": "Chữ は trong ではありません cũng đọc là 'wa'."
+    },
+    {
+      "id": "s_l01_03",
+      "lesson": 1,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 は N2 です",
+      "kanjiIds": [
+        "018",
+        "034",
+        "035"
+      ],
+      "jp": "山田さんは会社員です。",
+      "jpWithRuby": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
+      "hiragana": "やまださんは かいしゃいんです。",
+      "romaji": "yamada-san wa kaishain desu.",
+      "vi": "Anh/chị Yamada là nhân viên công ty.",
+      "acceptedJp": [
+        "山田さんは会社員です",
+        "やまださんはかいしゃいんです"
+      ],
+      "acceptedVi": [
+        "Anh Yamada là nhân viên công ty",
+        "Chị Yamada là nhân viên công ty",
+        "Anh/chị Yamada là nhân viên công ty"
+      ],
+      "blocksJp": [
+        "山田さんは",
+        "会社員",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Anh/chị Yamada",
+        "là",
+        "nhân viên công ty",
+        "."
+      ],
+      "hints": {
+        "grammar": "Tên + さん は N です",
+        "vocab": "山田 (Yamada), 会社員 (nhân viên công ty)",
+        "template": "[Tên] さんは [Nghề nghiệp] です。"
+      },
+      "breakdown": [
+        {
+          "token": "山田さんは",
+          "reading": "やまださんは",
+          "role": "Chủ đề",
+          "note": "Gắn さん sau tên người khác"
+        },
+        {
+          "token": "会社員",
+          "reading": "かいしゃいん",
+          "role": "Danh từ",
+          "note": "Ghép 会(034)+社(035)+員"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định lịch sự"
+        }
+      ],
+      "commonMistake": "Không gắn さん vào tên chính mình."
+    },
+    {
+      "id": "s_l01_04",
+      "lesson": 1,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 は N2 ですか",
+      "kanjiIds": [
+        "018",
+        "016",
+        "013",
+        "014",
+        "015"
+      ],
+      "jp": "田中さんは日本人ですか。",
+      "jpWithRuby": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>日本人<rt>にほんじん</rt></ruby>ですか。",
+      "hiragana": "たなかさんは にほんじんですか。",
+      "romaji": "tanaka-san wa nihonjin desu ka.",
+      "vi": "Anh/chị Tanaka có phải là người Nhật không?",
+      "acceptedJp": [
+        "田中さんは日本人ですか",
+        "たなかさんはにほんじんですか"
+      ],
+      "acceptedVi": [
+        "Anh Tanaka có phải là người Nhật không?",
+        "Chị Tanaka là người Nhật phải không?",
+        "Anh/chị Tanaka có phải là người Nhật không?"
+      ],
+      "blocksJp": [
+        "田中さんは",
+        "日本人",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Anh/chị Tanaka",
+        "có phải là",
+        "người Nhật",
+        "không?"
+      ],
+      "hints": {
+        "grammar": "N1 は N2 ですか",
+        "vocab": "田中 (Tanaka), 日本人 (người Nhật Bản)",
+        "template": "[Chủ ngữ] は [Danh từ] ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "田中さんは",
+          "reading": "たなかさんは",
+          "role": "Chủ đề",
+          "note": "Họ Nhật phổ biến"
+        },
+        {
+          "token": "日本人",
+          "reading": "にほんじん",
+          "role": "Quốc tịch",
+          "note": "Nước + 人 (じん)"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Thêm か cuối câu để hỏi"
+        }
+      ],
+      "commonMistake": "Quốc tịch luôn đọc là じん, không đọc là にん."
+    },
+    {
+      "id": "s_l01_05",
+      "lesson": 1,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "はい / いいえ",
+      "kanjiIds": [
+        "013",
+        "014",
+        "015"
+      ],
+      "jp": "はい、日本人です。",
+      "jpWithRuby": "はい、<ruby>日本人<rt>にほんじん</rt></ruby>です。",
+      "hiragana": "はい、にほんじんです。",
+      "romaji": "hai, nihonjin desu.",
+      "vi": "Vâng, là người Nhật.",
+      "acceptedJp": [
+        "はい、日本人です",
+        "はい、にほんじんです",
+        "はい日本人です"
+      ],
+      "acceptedVi": [
+        "Vâng, là người Nhật",
+        "Vâng, đúng vậy, là người Nhật",
+        "Đúng rồi, là người Nhật"
+      ],
+      "blocksJp": [
+        "はい、",
+        "日本人",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Vâng,",
+        "là",
+        "người Nhật",
+        "."
+      ],
+      "hints": {
+        "grammar": "はい、N です。",
+        "vocab": "はい (vâng), 日本人 (người Nhật)",
+        "template": "はい、[Danh từ] です。"
+      },
+      "breakdown": [
+        {
+          "token": "はい、",
+          "reading": "はい、",
+          "role": "Khẳng định",
+          "note": "Trả lời có"
+        },
+        {
+          "token": "日本人",
+          "reading": "にほんじん",
+          "role": "Danh từ",
+          "note": "Lược chủ ngữ vì đã rõ"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Lịch sự"
+        }
+      ],
+      "commonMistake": "Khi đã rõ chủ ngữ, tiếng Nhật thường lược bỏ chủ ngữ."
+    },
+    {
+      "id": "s_l01_06",
+      "lesson": 1,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N も N です",
+      "kanjiIds": [
+        "016",
+        "017",
+        "015"
+      ],
+      "jp": "私も中国人です。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>も<ruby>中国人<rt>ちゅうごくじん</rt></ruby>です。",
+      "hiragana": "わたしも ちゅうごくじんです。",
+      "romaji": "watashi mo chuugokujin desu.",
+      "vi": "Tôi cũng là người Trung Quốc.",
+      "acceptedJp": [
+        "私も中国人です",
+        "わたしもちゅうごくじんです"
+      ],
+      "acceptedVi": [
+        "Tôi cũng là người Trung Quốc",
+        "Mình cũng là người Trung Quốc"
+      ],
+      "blocksJp": [
+        "私も",
+        "中国人",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "cũng là",
+        "người Trung Quốc",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 も N2 です (thay は bằng も)",
+        "vocab": "私 (tôi), 中国人 (người Trung Quốc)",
+        "template": "[Chủ ngữ] も [Danh từ] です。"
+      },
+      "breakdown": [
+        {
+          "token": "私も",
+          "reading": "わたしも",
+          "role": "Chủ đề",
+          "note": "も mang nghĩa 'cũng'"
+        },
+        {
+          "token": "中国人",
+          "reading": "ちゅうごくじん",
+          "role": "Quốc tịch",
+          "note": "中国 + 人"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Dùng も THAY CHO は, không viết はも."
+    },
+    {
+      "id": "s_l01_07",
+      "lesson": 1,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 の N2",
+      "kanjiIds": [
+        "022",
+        "021"
+      ],
+      "jp": "私はさくら大学の学生です。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>はさくら<ruby>大学<rt>だいがく</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>です。",
+      "hiragana": "わたしは さくらだいがくの がくせいです。",
+      "romaji": "watashi wa sakura daigaku no gakusei desu.",
+      "vi": "Tôi là sinh viên trường Đại học Sakura.",
+      "acceptedJp": [
+        "私はさくら大学の学生です",
+        "わたしはさくらだいがくのがくせいです"
+      ],
+      "acceptedVi": [
+        "Tôi là sinh viên trường Đại học Sakura",
+        "Tôi là sinh viên đại học Sakura"
+      ],
+      "blocksJp": [
+        "私は",
+        "さくら大学の",
+        "学生",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "là sinh viên",
+        "trường Đại học Sakura",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 の N2 (của / thuộc về)",
+        "vocab": "大学 (đại học), 学生 (sinh viên)",
+        "template": "[Chủ ngữ] は [N1] の [N2] です。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Người nói"
+        },
+        {
+          "token": "さくら大学の",
+          "reading": "さくらだいがくの",
+          "role": "Sở hữu/thuộc",
+          "note": "の nối danh từ lớn → nhỏ"
+        },
+        {
+          "token": "学生",
+          "reading": "がくせい",
+          "role": "Danh từ",
+          "note": "Sinh viên"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Danh từ lớn (trường) đứng TRƯỚC の, danh từ nhỏ (sinh viên) đứng SAU の."
+    },
+    {
+      "id": "s_l01_08",
+      "lesson": 1,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "お名前は？",
+      "kanjiIds": [
+        "053",
+        "019"
+      ],
+      "jp": "お名前は何ですか。",
+      "jpWithRuby": "お<ruby>名前<rt>なまえ</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか。",
+      "hiragana": "おなまえは なんですか。",
+      "romaji": "onamae wa nan desu ka.",
+      "vi": "Tên bạn là gì?",
+      "acceptedJp": [
+        "お名前は何ですか",
+        "おなまえはなんですか",
+        "お名前は？"
+      ],
+      "acceptedVi": [
+        "Tên bạn là gì?",
+        "Tên anh/chị là gì?",
+        "Bạn tên là gì?"
+      ],
+      "blocksJp": [
+        "お名前は",
+        "何",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Tên bạn",
+        "là",
+        "gì",
+        "?"
+      ],
+      "hints": {
+        "grammar": "お名前は 何ですか",
+        "vocab": "名前 (tên), 何 (gì)",
+        "template": "お名前は 何ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "お名前は",
+          "reading": "おなまえは",
+          "role": "Chủ đề",
+          "note": "Thêm お để lịch sự khi hỏi người khác"
+        },
+        {
+          "token": "何",
+          "reading": "なん",
+          "role": "Từ hỏi",
+          "note": "Đứng trước で đọc là なん"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi lịch sự"
+        }
+      ],
+      "commonMistake": "Trước です, 何 phải đọc là なん (nan), không đọc là なに (nani)."
+    },
+    {
+      "id": "s_l01_09",
+      "lesson": 1,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "何歳ですか",
+      "kanjiIds": [
+        "018",
+        "016",
+        "019"
+      ],
+      "jp": "田中さんは何歳ですか。",
+      "jpWithRuby": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>何歳<rt>なんさい</rt></ruby>ですか。",
+      "hiragana": "たなかさんは なんさいですか。",
+      "romaji": "tanaka-san wa nansai desu ka.",
+      "vi": "Anh/chị Tanaka bao nhiêu tuổi?",
+      "acceptedJp": [
+        "田中さんは何歳ですか",
+        "たなかさんはなんさいですか"
+      ],
+      "acceptedVi": [
+        "Anh Tanaka bao nhiêu tuổi?",
+        "Chị Tanaka bao nhiêu tuổi?",
+        "Anh/chị Tanaka mấy tuổi?"
+      ],
+      "blocksJp": [
+        "田中さんは",
+        "何歳",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Anh/chị Tanaka",
+        "bao nhiêu tuổi",
+        "?"
+      ],
+      "hints": {
+        "grammar": "何歳ですか (hỏi tuổi)",
+        "vocab": "何歳 (mấy tuổi / bao nhiêu tuổi)",
+        "template": "[Tên] さんは 何歳ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "田中さんは",
+          "reading": "たなかさんは",
+          "role": "Chủ đề",
+          "note": "Đối tượng được hỏi"
+        },
+        {
+          "token": "何歳",
+          "reading": "なんさい",
+          "role": "Từ hỏi tuổi",
+          "note": "Ghép 何(019)+歳"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Câu hỏi lịch sự"
+        }
+      ],
+      "commonMistake": "Hỏi tuổi người lớn tuổi hơn nên dùng おいくつですか."
+    },
+    {
+      "id": "s_l01_10",
+      "lesson": 1,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N は N ですか",
+      "kanjiIds": [
+        "017",
+        "015"
+      ],
+      "jp": "韓国人ですか。",
+      "jpWithRuby": "<ruby>韓国人<rt>かんこくじん</rt></ruby>ですか。",
+      "hiragana": "かんこくじんですか。",
+      "romaji": "kankokujin desu ka.",
+      "vi": "Có phải là người Hàn Quốc không?",
+      "acceptedJp": [
+        "韓国人ですか",
+        "かんこくじんですか"
+      ],
+      "acceptedVi": [
+        "Có phải là người Hàn Quốc không?",
+        "Là người Hàn Quốc phải không?"
+      ],
+      "blocksJp": [
+        "韓国人",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Có phải là",
+        "người Hàn Quốc",
+        "không?"
+      ],
+      "hints": {
+        "grammar": "N ですか",
+        "vocab": "韓国 (Hàn Quốc), 人 (người)",
+        "template": "[Danh từ] ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "韓国人",
+          "reading": "かんこくじん",
+          "role": "Quốc tịch",
+          "note": "韓国(017)+人(015)"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi xác nhận"
+        }
+      ],
+      "commonMistake": "Hàn Quốc đọc là かんこく (kankoku), không phải かんごく."
+    },
+    {
+      "id": "s_l01_11",
+      "lesson": 1,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 の N2",
+      "kanjiIds": [
+        "018",
+        "013",
+        "014",
+        "020",
+        "021"
+      ],
+      "jp": "山田さんは日本語の先生です。",
+      "jpWithRuby": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>です。",
+      "hiragana": "やまださんは にほんごの せんせいです。",
+      "romaji": "yamada-san wa nihongo no sensei desu.",
+      "vi": "Anh/chị Yamada là giáo viên tiếng Nhật.",
+      "acceptedJp": [
+        "山田さんは日本語の先生です",
+        "やまださんはにほんごのせんせいです"
+      ],
+      "acceptedVi": [
+        "Anh Yamada là giáo viên tiếng Nhật",
+        "Chị Yamada là giáo viên tiếng Nhật",
+        "Thầy/cô Yamada là giáo viên tiếng Nhật"
+      ],
+      "blocksJp": [
+        "山田さんは",
+        "日本語の",
+        "先生",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Thầy/cô Yamada",
+        "là giáo viên",
+        "tiếng Nhật",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 の N2 (môn học/ngôn ngữ)",
+        "vocab": "日本語 (tiếng Nhật), 先生 (giáo viên)",
+        "template": "[Tên] さんは [N1] の [N2] です。"
+      },
+      "breakdown": [
+        {
+          "token": "山田さんは",
+          "reading": "やまださんは",
+          "role": "Chủ đề",
+          "note": "Người được nói đến"
+        },
+        {
+          "token": "日本語の",
+          "reading": "にほんごの",
+          "role": "Bổ nghĩa",
+          "note": "Bổ nghĩa cho 先生"
+        },
+        {
+          "token": "先生",
+          "reading": "せんせい",
+          "role": "Danh từ",
+          "note": "Giáo viên"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Nước + 語 (ご) = ngôn ngữ; Nước + 人 (じん) = quốc tịch."
+    },
+    {
+      "id": "s_l01_12",
+      "lesson": 1,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 は N2 ではありません",
+      "kanjiIds": [
+        "023",
+        "021",
+        "022"
+      ],
+      "jp": "私は高校生ではありません。大学生です。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>高校生<rt>こうこうせい</rt></ruby>ではありません。<ruby>大学生<rt>だいがくせい</rt></ruby>です。",
+      "hiragana": "わたしは こうこうせいではありません。だいがくせいです。",
+      "romaji": "watashi wa koukousei dewa arimasen. daigakusei desu.",
+      "vi": "Tôi không phải là học sinh cấp 3. Tôi là sinh viên đại học.",
+      "acceptedJp": [
+        "私は高校生ではありません。大学生です",
+        "わたしはこうこうせいではありませんだいがくせいです",
+        "私は高校生じゃありません。大学生です"
+      ],
+      "acceptedVi": [
+        "Tôi không phải là học sinh cấp 3. Tôi là sinh viên đại học.",
+        "Tôi không phải học sinh cấp 3, tôi là sinh viên."
+      ],
+      "blocksJp": [
+        "私は",
+        "高校生",
+        "ではありません。",
+        "大学生",
+        "です。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "không phải học sinh cấp 3.",
+        "Là",
+        "sinh viên đại học."
+      ],
+      "hints": {
+        "grammar": "Phủ định N1 + Khẳng định N2",
+        "vocab": "高校生 (học sinh cấp 3), 大学生 (sinh viên)",
+        "template": "私は [N1] ではありません。[N2] です。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Chủ ngữ"
+        },
+        {
+          "token": "高校生",
+          "reading": "こうこうせい",
+          "role": "Danh từ",
+          "note": "Chứa 校(023)+生(021)"
+        },
+        {
+          "token": "ではありません。",
+          "reading": "ではありません。",
+          "role": "Phủ định",
+          "note": "Lịch sự"
+        },
+        {
+          "token": "大学生",
+          "reading": "だいがくせい",
+          "role": "Danh từ",
+          "note": "Chứa 学(022)+生(021)"
+        },
+        {
+          "token": "です。",
+          "reading": "です。",
+          "role": "Khẳng định",
+          "note": "Lịch sự"
+        }
+      ],
+      "commonMistake": "高校 (cấp 3) ≠ 大学 (đại học); câu 2 lược bỏ 私は cho tự nhiên."
+    }
+  ]
+}

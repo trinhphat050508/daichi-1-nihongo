@@ -1,0 +1,361 @@
+[
+  {
+    "id": "p-wa",
+    "particle": "は",
+    "reading": "wa",
+    "lessons": [
+      1,
+      8,
+      11
+    ],
+    "key": true,
+    "functions": [
+      "Đánh dấu chủ đề chính của câu (Bài 1, 8, 11)",
+      "Nhấn mạnh đối tượng được nói tới"
+    ],
+    "examples": [
+      {
+        "ruby": "わたし<strong>は</strong> <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。",
+        "vi": "Tôi là sinh viên."
+      },
+      {
+        "ruby": "<ruby>東<rt>とう</rt></ruby><ruby>京<rt>きょう</rt></ruby><strong>は</strong> <ruby>人<rt>ひと</rt></ruby>が <ruby>多<rt>おお</rt></ruby>いです。",
+        "vi": "Tokyo đông người."
+      }
+    ],
+    "tip": "Viết là は (ha) nhưng khi làm trợ từ luôn đọc là わ (wa)."
+  },
+  {
+    "id": "p-ga",
+    "particle": "が",
+    "reading": "ga",
+    "lessons": [
+      7,
+      8,
+      9,
+      11
+    ],
+    "key": true,
+    "functions": [
+      "Chủ ngữ của câu tồn tại あります / います (Bài 8)",
+      "Bổ ngữ của 好き / 嫌い / 上手 / 下手 / 分かります / あります (Bài 9)",
+      "Đặc điểm bộ phận và đối tượng so sánh (Bài 11)",
+      "Nối hai vế trái nghĩa 'nhưng' (Bài 7)"
+    ],
+    "examples": [
+      {
+        "ruby": "あそこに スーパー<strong>が</strong> あります。",
+        "vi": "Ở đằng kia có siêu thị."
+      },
+      {
+        "ruby": "わたしは <ruby>映<rt>えい</rt></ruby><ruby>画<rt>が</rt></ruby><strong>が</strong> <ruby>好<rt>す</rt></ruby>きです。",
+        "vi": "Tôi thích phim ảnh."
+      }
+    ],
+    "tip": "Cẩn thận: 好き・分かります dùng が, TUYỆT ĐỐI không dùng を!"
+  },
+  {
+    "id": "p-wo",
+    "particle": "を",
+    "reading": "o",
+    "lessons": [
+      4,
+      10
+    ],
+    "key": true,
+    "functions": [
+      "Đánh dấu tân ngữ trực tiếp chịu tác động của động từ (Bài 4, 10)"
+    ],
+    "examples": [
+      {
+        "ruby": "パン<strong>を</strong> <ruby>食<rt>た</rt></ruby>べます。",
+        "vi": "Tôi ăn bánh mì."
+      },
+      {
+        "ruby": "<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby>に <ruby>傘<rt>かさ</rt></ruby><strong>を</strong> <ruby>貸<rt>か</rt></ruby>しました。",
+        "vi": "Tôi đã cho bạn mượn ô."
+      }
+    ],
+    "tip": "Viết là を (wo) nhưng đọc nhẹ là お (o)."
+  },
+  {
+    "id": "p-de",
+    "particle": "で",
+    "reading": "de",
+    "lessons": [
+      4,
+      6,
+      10,
+      11
+    ],
+    "key": true,
+    "functions": [
+      "Nơi diễn ra hành động (Bài 4)",
+      "Phương tiện di chuyển (Bài 6 — trừ 歩いて)",
+      "Công cụ, dụng cụ thực hiện hành động (Bài 10)",
+      "Phạm vi trong câu so sánh nhất (Bài 11)"
+    ],
+    "examples": [
+      {
+        "ruby": "コンビニ<strong>で</strong> パンを <ruby>買<rt>か</rt></ruby>います。",
+        "vi": "Mua bánh mì ở cửa hàng tiện lợi."
+      },
+      {
+        "ruby": "バス<strong>で</strong> <ruby>行<rt>い</rt></ruby>きます。／ はし<strong>で</strong> <ruby>食<rt>た</rt></ruby>べます。",
+        "vi": "Đi bằng xe buýt. / Ăn bằng đũa."
+      }
+    ],
+    "tip": "Phân biệt: Có hành động diễn ra dùng で; chỉ tồn tại tĩnh (あります/います) dùng に."
+  },
+  {
+    "id": "p-ni",
+    "particle": "に",
+    "reading": "ni",
+    "lessons": [
+      5,
+      6,
+      8,
+      10
+    ],
+    "key": true,
+    "functions": [
+      "Mốc thời gian có con số cụ thể (Bài 5, 6)",
+      "Địa điểm tồn tại cùng あります / います (Bài 8)",
+      "Đối tượng tiếp nhận / đưa hành động cho-nhận (Bài 10)",
+      "Quyết định lựa chọn N にします (Bài 10)"
+    ],
+    "examples": [
+      {
+        "ruby": "7<ruby>時<rt>じ</rt></ruby><ruby>半<rt>はん</rt></ruby><strong>に</strong> <ruby>起<rt>お</rt></ruby>きます。",
+        "vi": "Thức dậy lúc 7 giờ rưỡi."
+      },
+      {
+        "ruby": "<ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby><strong>に</strong> <ruby>傘<rt>かさ</rt></ruby>を <ruby>貸<rt>か</rt></ruby>しました。",
+        "vi": "Cho bạn mượn ô."
+      }
+    ],
+    "tip": "KHÔNG dùng に với 今日, あした, 毎日, 去年, いつ."
+  },
+  {
+    "id": "p-he",
+    "particle": "へ",
+    "reading": "e",
+    "lessons": [
+      6
+    ],
+    "key": false,
+    "functions": [
+      "Chỉ hướng di chuyển đi kèm 行きます / 来ます / 帰ります (Bài 6)"
+    ],
+    "examples": [
+      {
+        "ruby": "<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><strong>へ</strong> <ruby>行<rt>い</rt></ruby>きます。",
+        "vi": "Tôi đi sang Nhật Bản."
+      }
+    ],
+    "tip": "Viết là へ (he) nhưng khi làm trợ từ luôn đọc là え (e)."
+  },
+  {
+    "id": "p-to",
+    "particle": "と",
+    "reading": "to",
+    "lessons": [
+      4,
+      6,
+      11
+    ],
+    "key": false,
+    "functions": [
+      "'Và' — liệt kê đầy đủ các danh từ (Bài 4)",
+      "'Cùng với' — người cùng làm hành động (Bài 6)",
+      "Nối hai đối tượng so sánh N1 と N2 と どちらが (Bài 11)"
+    ],
+    "examples": [
+      {
+        "ruby": "パン<strong>と</strong> <ruby>野<rt>や</rt></ruby><ruby>菜<rt>さい</rt></ruby>を <ruby>食<rt>た</rt></ruby>べます。",
+        "vi": "Ăn bánh mì và rau."
+      },
+      {
+        "ruby": "<ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さん<strong>と</strong> <ruby>行<rt>い</rt></ruby>きます。",
+        "vi": "Đi cùng anh Tanaka."
+      }
+    ],
+    "tip": "Đi một mình dùng 一人で, không dùng と."
+  },
+  {
+    "id": "p-ya",
+    "particle": "や",
+    "reading": "ya",
+    "lessons": [
+      8
+    ],
+    "key": false,
+    "functions": [
+      "Liệt kê tiêu biểu một vài danh từ (hàm ý còn những thứ khác nữa) (Bài 8)"
+    ],
+    "examples": [
+      {
+        "ruby": "<ruby>古<rt>ふる</rt></ruby>い <ruby>教<rt>きょう</rt></ruby><ruby>会<rt>かい</rt></ruby><strong>や</strong> きれいな <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>が あります。",
+        "vi": "Có nhà thờ cũ, công viên đẹp (và nhiều nơi khác)."
+      }
+    ],
+    "tip": "Khác với と (liệt kê hết toàn bộ)."
+  },
+  {
+    "id": "p-kara",
+    "particle": "から",
+    "reading": "kara",
+    "lessons": [
+      5,
+      9
+    ],
+    "key": true,
+    "functions": [
+      "Điểm bắt đầu 'từ' thời gian / địa điểm (Bài 5)",
+      "Nối mệnh đề lý do 'vì ... nên ...' (Bài 9)"
+    ],
+    "examples": [
+      {
+        "ruby": "9<ruby>時<rt>じ</rt></ruby><strong>から</strong> <ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>します。",
+        "vi": "Học từ 9 giờ."
+      },
+      {
+        "ruby": "<ruby>簡<rt>かん</rt></ruby><ruby>単<rt>たん</rt></ruby>です<strong>から</strong>、<ruby>分<rt>わ</rt></ruby>かります。",
+        "vi": "Vì đơn giản nên tôi hiểu."
+      }
+    ],
+    "tip": "Khi trả lời câu hỏi どうして, kết thúc câu bằng から."
+  },
+  {
+    "id": "p-made",
+    "particle": "まで",
+    "reading": "made",
+    "lessons": [
+      5
+    ],
+    "key": false,
+    "functions": [
+      "Điểm kết thúc 'đến' thời gian hoặc địa điểm (Bài 5)"
+    ],
+    "examples": [
+      {
+        "ruby": "<ruby>月<rt>げつ</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>から <ruby>金<rt>きん</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby><strong>まで</strong> <ruby>働<rt>はたら</rt></ruby>きます。",
+        "vi": "Làm việc từ thứ Hai đến thứ Sáu."
+      }
+    ],
+    "tip": "Thường đi cặp với から (N1 から N2 まで)."
+  },
+  {
+    "id": "p-yori",
+    "particle": "より",
+    "reading": "yori",
+    "lessons": [
+      11
+    ],
+    "key": false,
+    "functions": [
+      "'Hơn' — đặt sau đối tượng làm mốc trong câu so sánh hơn (Bài 11)"
+    ],
+    "examples": [
+      {
+        "ruby": "ソウルは <ruby>東<rt>とう</rt></ruby><ruby>京<rt>きょう</rt></ruby><strong>より</strong> <ruby>寒<rt>さむ</rt></ruby>いです。",
+        "vi": "Seoul lạnh hơn Tokyo."
+      }
+    ],
+    "tip": "N1 は N2 より A = N1 thì A hơn N2."
+  },
+  {
+    "id": "p-no",
+    "particle": "の",
+    "reading": "no",
+    "lessons": [
+      1,
+      2,
+      3,
+      8
+    ],
+    "key": true,
+    "functions": [
+      "Thuộc về tổ chức / trường học (Bài 1)",
+      "Sở hữu & Chủng loại nội dung (Bài 2)",
+      "Xuất xứ sản phẩm (Bài 3)",
+      "Chỉ vị trí tương đối N1 の 前/上/隣 (Bài 8)"
+    ],
+    "examples": [
+      {
+        "ruby": "わたし<strong>の</strong> <ruby>本<rt>ほん</rt></ruby>です。",
+        "vi": "Là quyển sách của tôi."
+      },
+      {
+        "ruby": "<ruby>駅<rt>えき</rt></ruby><strong>の</strong> <ruby>前<rt>まえ</rt></ruby>に <ruby>銀<rt>ぎん</rt></ruby><ruby>行<rt>こう</rt></ruby>が あります。",
+        "vi": "Trước nhà ga có ngân hàng."
+      }
+    ],
+    "tip": "Luôn dùng の để nối 2 danh từ lại với nhau."
+  },
+  {
+    "id": "p-mo",
+    "particle": "も",
+    "reading": "mo",
+    "lessons": [
+      1,
+      4,
+      6
+    ],
+    "key": false,
+    "functions": [
+      "'Cũng' — thay thế cho は khi có đặc điểm giống câu trước (Bài 1)",
+      "Kết hợp từ để hỏi + も + phủ định → phủ định hoàn toàn (Bài 4, 6)"
+    ],
+    "examples": [
+      {
+        "ruby": "キムさん<strong>も</strong> <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。",
+        "vi": "Kim cũng là sinh viên."
+      },
+      {
+        "ruby": "<ruby>何<rt>なに</rt></ruby><strong>も</strong> <ruby>食<rt>た</rt></ruby>べません。",
+        "vi": "Không ăn gì cả."
+      }
+    ],
+    "tip": "どこへも 行きませんでした (không đi đâu cả) — giữ nguyên へ trước も."
+  },
+  {
+    "id": "p-ne",
+    "particle": "ね",
+    "reading": "ne",
+    "lessons": [
+      7,
+      8
+    ],
+    "key": false,
+    "functions": [
+      "Đặt cuối câu bày tỏ sự đồng cảm hoặc xác nhận điều cả hai cùng biết (Bài 7, 8)"
+    ],
+    "examples": [
+      {
+        "ruby": "きれいな <ruby>写<rt>しゃ</rt></ruby><ruby>真<rt>しん</rt></ruby>です<strong>ね</strong>。",
+        "vi": "Bức ảnh đẹp quá nhỉ!"
+      }
+    ],
+    "tip": "Tương đương 'nhỉ / nhé / phải không' trong tiếng Việt."
+  },
+  {
+    "id": "p-yo",
+    "particle": "よ",
+    "reading": "yo",
+    "lessons": [
+      8
+    ],
+    "key": false,
+    "functions": [
+      "Đặt cuối câu truyền đạt thông tin mới mà người nghe chưa biết (Bài 8)"
+    ],
+    "examples": [
+      {
+        "ruby": "<ruby>花<rt>はな</rt></ruby><ruby>屋<rt>や</rt></ruby>の <ruby>隣<rt>となり</rt></ruby>に あります<strong>よ</strong>。",
+        "vi": "Ở ngay cạnh cửa hàng hoa đấy!"
+      }
+    ],
+    "tip": "Tương đương 'đấy / nhé / đó' khi thông báo thông tin hữu ích."
+  }
+]

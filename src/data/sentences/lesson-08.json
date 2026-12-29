@@ -1,0 +1,830 @@
+{
+  "id": "lesson-08",
+  "lesson": 8,
+  "title": "Bài 8 (第8課): Câu tồn tại — あります / います",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l08_01",
+      "lesson": 8,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N が あります (vật)",
+      "kanjiIds": [
+        "014"
+      ],
+      "jp": "机の上に本があります。",
+      "jpWithRuby": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>があります。",
+      "hiragana": "つくえの うえに ほんが あります。",
+      "romaji": "tsukue no ue ni hon ga arimasu.",
+      "vi": "Trên bàn có quyển sách.",
+      "acceptedJp": [
+        "机の上に本があります",
+        "つくえのうえにほんがあります"
+      ],
+      "acceptedVi": [
+        "Trên bàn có quyển sách",
+        "Ở trên bàn có sách"
+      ],
+      "blocksJp": [
+        "机の上に",
+        "本が",
+        "あります",
+        "。"
+      ],
+      "blocksVi": [
+        "Trên bàn",
+        "có",
+        "quyển sách",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Nơi] に [Vật] が あります",
+        "vocab": "机 (bàn), 上 (trên), 本 (sách)",
+        "template": "[Vị trí] に [Vật] が あります。"
+      },
+      "breakdown": [
+        {
+          "token": "机の上に",
+          "reading": "つくえのうえに",
+          "role": "Vị trí tồn tại",
+          "note": "Dùng trợ từ に"
+        },
+        {
+          "token": "本が",
+          "reading": "ほんが",
+          "role": "Chủ ngữ tồn tại",
+          "note": "Dùng trợ từ が"
+        },
+        {
+          "token": "あります",
+          "reading": "あります",
+          "role": "Tồn tại (vật)",
+          "note": "Dùng cho vật vô tri"
+        }
+      ],
+      "commonMistake": "Nơi tồn tại dùng に (không dùng で); vật tồn tại dùng が (không dùng を)."
+    },
+    {
+      "id": "s_l08_02",
+      "lesson": 8,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N が います (người/động vật)",
+      "kanjiIds": [
+        "038",
+        "039",
+        "020",
+        "021"
+      ],
+      "jp": "教室に先生がいます。",
+      "jpWithRuby": "<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>先生<rt>せんせい</rt></ruby>がいます。",
+      "hiragana": "きょうしつに せんせいが います。",
+      "romaji": "kyoushitsu ni sensei ga imasu.",
+      "vi": "Trong lớp học có giáo viên.",
+      "acceptedJp": [
+        "教室に先生がいます",
+        "きょうしつにせんせいがいます"
+      ],
+      "acceptedVi": [
+        "Trong lớp học có giáo viên",
+        "Ở lớp học có thầy/cô giáo"
+      ],
+      "blocksJp": [
+        "教室に",
+        "先生が",
+        "います",
+        "。"
+      ],
+      "blocksVi": [
+        "Trong lớp học",
+        "có",
+        "giáo viên",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Nơi] に [Người] が います",
+        "vocab": "教室 (lớp học), 先生 (giáo viên)",
+        "template": "[Nơi] に [Người] が います。"
+      },
+      "breakdown": [
+        {
+          "token": "教室に",
+          "reading": "きょうしつに",
+          "role": "Vị trí",
+          "note": "Dùng に"
+        },
+        {
+          "token": "先生が",
+          "reading": "せんせいが",
+          "role": "Người tồn tại",
+          "note": "Dùng が"
+        },
+        {
+          "token": "います",
+          "reading": "います",
+          "role": "Tồn tại (sống)",
+          "note": "Dùng cho người/động vật"
+        }
+      ],
+      "commonMistake": "Người và động vật dùng います (KHÔNG dùng あります)."
+    },
+    {
+      "id": "s_l08_03",
+      "lesson": 8,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Vị trí: 中",
+      "kanjiIds": [
+        "016",
+        "027",
+        "028"
+      ],
+      "jp": "かばんの中に辞書があります。",
+      "jpWithRuby": "かばんの<ruby>中<rt>なか</rt></ruby>に<ruby>辞書<rt>じしょ</rt></ruby>があります。",
+      "hiragana": "かばんの なかに じしょが あります。",
+      "romaji": "kaban no naka ni jisho ga arimasu.",
+      "vi": "Trong cặp có quyển từ điển.",
+      "acceptedJp": [
+        "かばんの中に辞書があります",
+        "かばんのなかにじしょがあります"
+      ],
+      "acceptedVi": [
+        "Trong cặp có quyển từ điển",
+        "Ở trong cặp có từ điển"
+      ],
+      "blocksJp": [
+        "かばんの中に",
+        "辞書が",
+        "あります",
+        "。"
+      ],
+      "blocksVi": [
+        "Trong cặp",
+        "có",
+        "từ điển",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Vật lớn] の 中に [Vật nhỏ] が あります",
+        "vocab": "かばん (cặp), 中 (trong), 辞書 (từ điển)",
+        "template": "かばんの中に [Vật] が あります。"
+      },
+      "breakdown": [
+        {
+          "token": "かばんの中に",
+          "reading": "かばんのなかに",
+          "role": "Vị trí",
+          "note": "中(016) = ở trong"
+        },
+        {
+          "token": "辞書が",
+          "reading": "じしょが",
+          "role": "Vật",
+          "note": "Từ điển"
+        },
+        {
+          "token": "あります",
+          "reading": "あります",
+          "role": "Tồn tại",
+          "note": "Vật vô tri"
+        }
+      ],
+      "commonMistake": "Nhớ chữ の giữa かばん và 中."
+    },
+    {
+      "id": "s_l08_04",
+      "lesson": 8,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Vị trí: 後ろ",
+      "kanjiIds": [
+        "022",
+        "023",
+        "054"
+      ],
+      "jp": "学校の後ろに公園があります。",
+      "jpWithRuby": "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>後<rt>うし</rt></ruby>ろに<ruby>公園<rt>こうえん</rt></ruby>があります。",
+      "hiragana": "がっこうの うしろに こうえんが あります。",
+      "romaji": "gakkou no ushiro ni kouen ga arimasu.",
+      "vi": "Phía sau trường học có công viên.",
+      "acceptedJp": [
+        "学校の後ろに公園があります",
+        "がっこうのうしろにこうえんがあります"
+      ],
+      "acceptedVi": [
+        "Phía sau trường học có công viên",
+        "Sau trường có công viên"
+      ],
+      "blocksJp": [
+        "学校の後ろに",
+        "公園が",
+        "あります",
+        "。"
+      ],
+      "blocksVi": [
+        "Phía sau trường học",
+        "có",
+        "công viên",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 の 後ろに N2 が あります",
+        "vocab": "学校 (trường), 後ろ (phía sau), 公園 (công viên)",
+        "template": "[N1] の 後ろに [N2] が あります。"
+      },
+      "breakdown": [
+        {
+          "token": "学校の後ろに",
+          "reading": "がっこうのうしろに",
+          "role": "Vị trí",
+          "note": "後(054)+ろ = phía sau"
+        },
+        {
+          "token": "公園が",
+          "reading": "こうえんが",
+          "role": "Chủ ngữ",
+          "note": "Công viên"
+        },
+        {
+          "token": "あります",
+          "reading": "あります",
+          "role": "Tồn tại",
+          "note": "Vật"
+        }
+      ],
+      "commonMistake": "Ở đây 後ろ đọc là うしろ (ushiro), không phải あと."
+    },
+    {
+      "id": "s_l08_05",
+      "lesson": 8,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Vị trí: 前",
+      "kanjiIds": [
+        "036",
+        "037",
+        "053",
+        "015"
+      ],
+      "jp": "受付の前に人がいます。",
+      "jpWithRuby": "<ruby>受付<rt>うけつけ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>人<rt>ひと</rt></ruby>がいます。",
+      "hiragana": "うけつけの まえに ひとが います。",
+      "romaji": "uketsuke no mae ni hito ga imasu.",
+      "vi": "Trước quầy lễ tân có người.",
+      "acceptedJp": [
+        "受付の前に人がいます",
+        "うけつけのまえにひとがいます"
+      ],
+      "acceptedVi": [
+        "Trước quầy lễ tân có người",
+        "Ở trước quầy lễ tân có người"
+      ],
+      "blocksJp": [
+        "受付の前に",
+        "人が",
+        "います",
+        "。"
+      ],
+      "blocksVi": [
+        "Trước quầy lễ tân",
+        "có",
+        "người",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 の 前に [Người] が います",
+        "vocab": "受付 (lễ tân), 前 (trước), 人 (người)",
+        "template": "[Nơi] の 前に [Người] が います。"
+      },
+      "breakdown": [
+        {
+          "token": "受付の前に",
+          "reading": "うけつけのまえに",
+          "role": "Vị trí",
+          "note": "前(053) = phía trước"
+        },
+        {
+          "token": "人が",
+          "reading": "ひとが",
+          "role": "Chủ ngữ",
+          "note": "Người"
+        },
+        {
+          "token": "います",
+          "reading": "います",
+          "role": "Tồn tại",
+          "note": "Dùng cho người"
+        }
+      ],
+      "commonMistake": "Người đứng trước quầy nên dùng います."
+    },
+    {
+      "id": "s_l08_06",
+      "lesson": 8,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N は [Nơi] に あります",
+      "kanjiIds": [
+        "044"
+      ],
+      "jp": "お金はここにあります。",
+      "jpWithRuby": "お<ruby>金<rt>かね</rt></ruby>はここにあります。",
+      "hiragana": "おかねは ここに あります。",
+      "romaji": "okane wa koko ni arimasu.",
+      "vi": "Tiền ở đây.",
+      "acceptedJp": [
+        "お金はここにあります",
+        "おかねはここにあります"
+      ],
+      "acceptedVi": [
+        "Tiền ở đây",
+        "Tiền đang ở chỗ này"
+      ],
+      "blocksJp": [
+        "お金は",
+        "ここに",
+        "あります",
+        "。"
+      ],
+      "blocksVi": [
+        "Tiền",
+        "ở đây",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Vật] は [Vị trí] に あります",
+        "vocab": "お金 (tiền), ここ (ở đây)",
+        "template": "[Vật] は [Nơi] に あります。"
+      },
+      "breakdown": [
+        {
+          "token": "お金は",
+          "reading": "おかねは",
+          "role": "Chủ đề",
+          "note": "お + 金(044)"
+        },
+        {
+          "token": "ここに",
+          "reading": "ここに",
+          "role": "Vị trí",
+          "note": "Chỗ này"
+        },
+        {
+          "token": "あります",
+          "reading": "あります",
+          "role": "Tồn tại",
+          "note": "Vật"
+        }
+      ],
+      "commonMistake": "Khi vật đã làm chủ đề, dùng は ở trước và vị trí に phía sau."
+    },
+    {
+      "id": "s_l08_07",
+      "lesson": 8,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "だれが いますか",
+      "kanjiIds": [
+        "034",
+        "039"
+      ],
+      "jp": "会議室にだれがいますか。",
+      "jpWithRuby": "<ruby>会議室<rt>かいぎしつ</rt></ruby>にだれがいますか。",
+      "hiragana": "かいぎしつに だれが いますか。",
+      "romaji": "kaigishitsu ni dare ga imasu ka.",
+      "vi": "Trong phòng họp có ai vậy?",
+      "acceptedJp": [
+        "会議室にだれがいますか",
+        "かいぎしつにだれがいますか",
+        "会議室に誰がいますか"
+      ],
+      "acceptedVi": [
+        "Trong phòng họp có ai?",
+        "Trong phòng họp có ai vậy?"
+      ],
+      "blocksJp": [
+        "会議室に",
+        "だれが",
+        "いますか",
+        "。"
+      ],
+      "blocksVi": [
+        "Trong phòng họp",
+        "có ai",
+        "?"
+      ],
+      "hints": {
+        "grammar": "[Nơi] に だれが いますか",
+        "vocab": "会議室 (phòng họp), だれ (ai)",
+        "template": "[Nơi] に だれが いますか。"
+      },
+      "breakdown": [
+        {
+          "token": "会議室に",
+          "reading": "かいぎしつに",
+          "role": "Vị trí",
+          "note": "Dùng に"
+        },
+        {
+          "token": "だれが",
+          "reading": "だれが",
+          "role": "Từ hỏi người",
+          "note": "Dùng が"
+        },
+        {
+          "token": "いますか",
+          "reading": "いますか",
+          "role": "Nghi vấn",
+          "note": "Tồn tại người"
+        }
+      ],
+      "commonMistake": "Không dùng だれは — từ hỏi làm chủ ngữ dùng が."
+    },
+    {
+      "id": "s_l08_08",
+      "lesson": 8,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "何も ありません",
+      "kanjiIds": [
+        "016",
+        "019"
+      ],
+      "jp": "かばんの中に何もありません。",
+      "jpWithRuby": "かばんの<ruby>中<rt>なか</rt></ruby>に<ruby>何<rt>なに</rt></ruby>もありません。",
+      "hiragana": "かばんの なかに なにも ありません。",
+      "romaji": "kaban no naka ni nani mo arimasen.",
+      "vi": "Trong cặp không có gì cả.",
+      "acceptedJp": [
+        "かばんの中に何もありません",
+        "かばんのなかになにもありません"
+      ],
+      "acceptedVi": [
+        "Trong cặp không có gì cả",
+        "Ở trong cặp không có gì"
+      ],
+      "blocksJp": [
+        "かばんの中に",
+        "何も",
+        "ありません",
+        "。"
+      ],
+      "blocksVi": [
+        "Trong cặp",
+        "không có",
+        "gì cả",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Nơi] に 何も ありません",
+        "vocab": "かばん (cặp), 何も (không gì cả)",
+        "template": "[Nơi] に 何も ありません。"
+      },
+      "breakdown": [
+        {
+          "token": "かばんの中に",
+          "reading": "かばんのなかに",
+          "role": "Vị trí",
+          "note": "Trong cặp"
+        },
+        {
+          "token": "何も",
+          "reading": "なにも",
+          "role": "Phủ định toàn phần",
+          "note": "Đi với ありません"
+        },
+        {
+          "token": "ありません",
+          "reading": "ありません",
+          "role": "Phủ định",
+          "note": "Không có"
+        }
+      ],
+      "commonMistake": "Phủ định của あります là ありません (KHÔNG phải ありない)."
+    },
+    {
+      "id": "s_l08_09",
+      "lesson": 8,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "family",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "家族 / 子供",
+      "kanjiIds": [
+        "018",
+        "016"
+      ],
+      "jp": "田中さんは子供がいます。",
+      "jpWithRuby": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>子供<rt>こども</rt></ruby>がいます。",
+      "hiragana": "たなかさんは こどもが います。",
+      "romaji": "tanaka-san wa kodomo ga imasu.",
+      "vi": "Anh/chị Tanaka có con.",
+      "acceptedJp": [
+        "田中さんは子供がいます",
+        "たなかさんはこどもがいます"
+      ],
+      "acceptedVi": [
+        "Anh Tanaka có con",
+        "Chị Tanaka có con",
+        "Anh/chị Tanaka có con"
+      ],
+      "blocksJp": [
+        "田中さんは",
+        "子供が",
+        "います",
+        "。"
+      ],
+      "blocksVi": [
+        "Anh/chị Tanaka",
+        "có con",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Người] は [Người thân] が います",
+        "vocab": "子供 (con)",
+        "template": "[Tên] さんは 子供が います。"
+      },
+      "breakdown": [
+        {
+          "token": "田中さんは",
+          "reading": "たなかさんは",
+          "role": "Chủ đề",
+          "note": "Anh/chị Tanaka"
+        },
+        {
+          "token": "子供が",
+          "reading": "こどもが",
+          "role": "Tân ngữ tồn tại",
+          "note": "Dùng が"
+        },
+        {
+          "token": "います",
+          "reading": "います",
+          "role": "Tồn tại",
+          "note": "Con là người nên dùng います"
+        }
+      ],
+      "commonMistake": "Có con / có anh chị em dùng います (sống), KHÔNG dùng あります."
+    },
+    {
+      "id": "s_l08_10",
+      "lesson": 8,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 や N2 など",
+      "kanjiIds": [
+        "014",
+        "027",
+        "028"
+      ],
+      "jp": "机の上に本や辞書などがあります。",
+      "jpWithRuby": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>や<ruby>辞書<rt>じしょ</rt></ruby>などがあります。",
+      "hiragana": "つくえの うえに ほんや じしょなどが あります。",
+      "romaji": "tsukue no ue ni hon ya jisho nado ga arimasu.",
+      "vi": "Trên bàn có sách, từ điển v.v.",
+      "acceptedJp": [
+        "机の上に本や辞書などがあります",
+        "つくえのうえにほんやじしょなどがあります"
+      ],
+      "acceptedVi": [
+        "Trên bàn có sách, từ điển v.v.",
+        "Trên bàn có những thứ như sách và từ điển"
+      ],
+      "blocksJp": [
+        "机の上に",
+        "本や",
+        "辞書などが",
+        "あります",
+        "。"
+      ],
+      "blocksVi": [
+        "Trên bàn",
+        "có",
+        "sách, từ điển v.v.",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 や N2 など (liệt kê không hết)",
+        "vocab": "本 (sách), 辞書 (từ điển), など (vân vân)",
+        "template": "[Nơi] に [N1] や [N2] などがあります。"
+      },
+      "breakdown": [
+        {
+          "token": "机の上に",
+          "reading": "つくえのうえに",
+          "role": "Vị trí",
+          "note": "Trên bàn"
+        },
+        {
+          "token": "本や",
+          "reading": "ほんや",
+          "role": "Liệt kê",
+          "note": "や = và (chỉ vài ví dụ)"
+        },
+        {
+          "token": "辞書などが",
+          "reading": "じしょなどが",
+          "role": "Kết thúc liệt kê",
+          "note": "など = v.v."
+        },
+        {
+          "token": "あります",
+          "reading": "あります",
+          "role": "Tồn tại",
+          "note": "Vật"
+        }
+      ],
+      "commonMistake": "と liệt kê ĐỦ hết; や…など liệt kê một vài thứ tiêu biểu."
+    },
+    {
+      "id": "s_l08_11",
+      "lesson": 8,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Số lượng + あります / います",
+      "kanjiIds": [
+        "034",
+        "035",
+        "013",
+        "014",
+        "015"
+      ],
+      "jp": "会社に日本人が3人います。",
+      "jpWithRuby": "<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>日本人<rt>にほんじん</rt></ruby>が<ruby>3人<rt>さんにん</rt></ruby>います。",
+      "hiragana": "かいしゃに にほんじんが さんにん います。",
+      "romaji": "kaisha ni nihonjin ga sannin imasu.",
+      "vi": "Ở công ty có 3 người Nhật.",
+      "acceptedJp": [
+        "会社に日本人が3人います",
+        "会社に日本人が三人います",
+        "かいしゃににほんじんがさんにんいます"
+      ],
+      "acceptedVi": [
+        "Ở công ty có 3 người Nhật",
+        "Công ty có 3 người Nhật"
+      ],
+      "blocksJp": [
+        "会社に",
+        "日本人が",
+        "3人",
+        "います",
+        "。"
+      ],
+      "blocksVi": [
+        "Ở công ty",
+        "có",
+        "3 người Nhật",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Nơi] に [Người] が [Số] 人います",
+        "vocab": "会社 (công ty), 日本人 (người Nhật), 3人 (3 người)",
+        "template": "会社に 日本人が 3人 います。"
+      },
+      "breakdown": [
+        {
+          "token": "会社に",
+          "reading": "かいしゃに",
+          "role": "Vị trí",
+          "note": "Công ty"
+        },
+        {
+          "token": "日本人が",
+          "reading": "にほんじんが",
+          "role": "Người",
+          "note": "Đọc じん"
+        },
+        {
+          "token": "3人",
+          "reading": "さんにん",
+          "role": "Số lượng",
+          "note": "Đếm người đọc にん"
+        },
+        {
+          "token": "います",
+          "reading": "います",
+          "role": "Tồn tại",
+          "note": "Người"
+        }
+      ],
+      "commonMistake": "Phân biệt: 日本人 (にほんじん - quốc tịch) vs 3人 (さんにん - đếm số người)."
+    },
+    {
+      "id": "s_l08_12",
+      "lesson": 8,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "木",
+      "kanjiIds": [
+        "053",
+        "043"
+      ],
+      "jp": "家の前に大きな木があります。",
+      "jpWithRuby": "<ruby>家<rt>いえ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>木<rt>き</rt></ruby>があります。",
+      "hiragana": "いえの まえに おおきな きが あります。",
+      "romaji": "ie no mae ni ookina ki ga arimasu.",
+      "vi": "Trước nhà có một cái cây lớn.",
+      "acceptedJp": [
+        "家の前に大きな木があります",
+        "いえのまえにおおきなきがあります"
+      ],
+      "acceptedVi": [
+        "Trước nhà có cái cây lớn",
+        "Trước nhà có một cây to"
+      ],
+      "blocksJp": [
+        "家の前に",
+        "大きな",
+        "木が",
+        "あります",
+        "。"
+      ],
+      "blocksVi": [
+        "Trước nhà",
+        "có",
+        "cái cây lớn",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 の 前に 大きな N2 が あります",
+        "vocab": "家 (nhà), 大きな (to/lớn), 木 (cây)",
+        "template": "家の前に 大きな 木が あります。"
+      },
+      "breakdown": [
+        {
+          "token": "家の前に",
+          "reading": "いえのまえに",
+          "role": "Vị trí",
+          "note": "Trước nhà"
+        },
+        {
+          "token": "大きな",
+          "reading": "おおきな",
+          "role": "Định từ",
+          "note": "Đi trước danh từ"
+        },
+        {
+          "token": "木が",
+          "reading": "きが",
+          "role": "Chủ ngữ",
+          "note": "Kanji 043"
+        },
+        {
+          "token": "あります",
+          "reading": "あります",
+          "role": "Tồn tại",
+          "note": "Cây dùng あります"
+        }
+      ],
+      "commonMistake": "Cây cối (木) được xem là không tự di chuyển nên dùng あります."
+    }
+  ]
+}

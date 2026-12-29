@@ -1,0 +1,820 @@
+{
+  "id": "lesson-06",
+  "lesson": 6,
+  "title": "Bài 6 (第6課): Động từ 3 — Di chuyển (行きます / 来ます / 帰ります)",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l06_01",
+      "lesson": 6,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Địa điểm へ 行きます",
+      "kanjiIds": [
+        "013",
+        "025",
+        "022",
+        "023"
+      ],
+      "jp": "毎日8時に学校へ行きます。",
+      "jpWithRuby": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>8時<rt>はちじ</rt></ruby>に<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+      "hiragana": "まいにち はちじに がっこうへ いきます。",
+      "romaji": "mainichi hachiji ni gakkou e ikimasu.",
+      "vi": "Mỗi ngày tôi đi đến trường lúc 8 giờ.",
+      "acceptedJp": [
+        "毎日8時に学校へ行きます",
+        "まいにちはちじにがっこうへいきます",
+        "毎日8時に学校に行きます"
+      ],
+      "acceptedVi": [
+        "Mỗi ngày tôi đi đến trường lúc 8 giờ",
+        "Hằng ngày tôi đến trường lúc 8 giờ"
+      ],
+      "blocksJp": [
+        "毎日",
+        "8時に",
+        "学校へ",
+        "行きます",
+        "。"
+      ],
+      "blocksVi": [
+        "Mỗi ngày",
+        "tôi đi đến trường",
+        "lúc 8 giờ",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Giờ] に [Địa điểm] へ 行きます",
+        "vocab": "毎日 (mỗi ngày), 学校 (trường học), 行きます (đi)",
+        "template": "毎日 [Giờ] に [Nơi] へ 行きます。"
+      },
+      "breakdown": [
+        {
+          "token": "毎日",
+          "reading": "まいにち",
+          "role": "Thời gian lặp lại",
+          "note": "Không cần に"
+        },
+        {
+          "token": "8時に",
+          "reading": "はちじに",
+          "role": "Mốc giờ",
+          "note": "Cần に"
+        },
+        {
+          "token": "学校へ",
+          "reading": "がっこうへ",
+          "role": "Hướng",
+          "note": "へ đọc là e"
+        },
+        {
+          "token": "行きます",
+          "reading": "いきます",
+          "role": "Động từ di chuyển",
+          "note": "Đi"
+        }
+      ],
+      "commonMistake": "Trợ từ へ đọc là 'e', không đọc là 'he'."
+    },
+    {
+      "id": "s_l06_02",
+      "lesson": 6,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Phương tiện で 行きます",
+      "kanjiIds": [
+        "034",
+        "035"
+      ],
+      "jp": "電車で会社へ行きます。",
+      "jpWithRuby": "<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>会社<rt>かいしゃ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+      "hiragana": "でんしゃで かいしゃへ いきます。",
+      "romaji": "densha de kaisha e ikimasu.",
+      "vi": "Tôi đi đến công ty bằng tàu điện.",
+      "acceptedJp": [
+        "電車で会社へ行きます",
+        "でんしゃでかいしゃへいきます",
+        "電車で会社に行きます"
+      ],
+      "acceptedVi": [
+        "Tôi đi đến công ty bằng tàu điện",
+        "Tôi đi làm bằng tàu điện"
+      ],
+      "blocksJp": [
+        "電車で",
+        "会社へ",
+        "行きます",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi đi đến công ty",
+        "bằng tàu điện",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Phương tiện] で [Nơi] へ 行きます",
+        "vocab": "電車 (tàu điện), 会社 (công ty)",
+        "template": "[Phương tiện] で [Địa điểm] へ 行きます。"
+      },
+      "breakdown": [
+        {
+          "token": "電車で",
+          "reading": "でんしゃで",
+          "role": "Phương tiện",
+          "note": "で = bằng"
+        },
+        {
+          "token": "会社へ",
+          "reading": "かいしゃへ",
+          "role": "Hướng",
+          "note": "会(034)+社(035)"
+        },
+        {
+          "token": "行きます",
+          "reading": "いきます",
+          "role": "Động từ",
+          "note": "Đi"
+        }
+      ],
+      "commonMistake": "Đi bộ dùng 歩いて (あるいて), KHÔNG gắn で sau 歩いて."
+    },
+    {
+      "id": "s_l06_03",
+      "lesson": 6,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Người と 行きます",
+      "kanjiIds": [
+        "028"
+      ],
+      "jp": "友達と図書館へ行きます。",
+      "jpWithRuby": "<ruby>友達<rt>ともだち</rt></ruby>と<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+      "hiragana": "ともだちと としょかんへ いきます。",
+      "romaji": "tomodachi to toshokan e ikimasu.",
+      "vi": "Tôi đi đến thư viện cùng với bạn.",
+      "acceptedJp": [
+        "友達と図書館へ行きます",
+        "ともだちととしょかんへいきます",
+        "友達と図書館に行きます"
+      ],
+      "acceptedVi": [
+        "Tôi đi đến thư viện cùng bạn",
+        "Tôi đi thư viện với bạn"
+      ],
+      "blocksJp": [
+        "友達と",
+        "図書館へ",
+        "行きます",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi đi đến thư viện",
+        "cùng bạn",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Người] と [Nơi] へ 行きます",
+        "vocab": "友達 (bạn), 図書館 (thư viện)",
+        "template": "[Người] と [Nơi] へ 行きます。"
+      },
+      "breakdown": [
+        {
+          "token": "友達と",
+          "reading": "ともだちと",
+          "role": "Người đồng hành",
+          "note": "と = cùng với"
+        },
+        {
+          "token": "図書館へ",
+          "reading": "としょかんへ",
+          "role": "Hướng",
+          "note": "Chứa 書(028)"
+        },
+        {
+          "token": "行きます",
+          "reading": "いきます",
+          "role": "Động từ",
+          "note": "Đi"
+        }
+      ],
+      "commonMistake": "Đi một mình thì nói 一人で (ひとりで), không có と."
+    },
+    {
+      "id": "s_l06_04",
+      "lesson": 6,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "どこへも 行きません",
+      "kanjiIds": [
+        "013",
+        "046"
+      ],
+      "jp": "日曜日、どこへも行きません。",
+      "jpWithRuby": "<ruby>日曜日<rt>にちようび</rt></ruby>、どこへも<ruby>行<rt>い</rt></ruby>きません。",
+      "hiragana": "にちようび、どこへも いきません。",
+      "romaji": "nichiyoubi, doko e mo ikimasen.",
+      "vi": "Chủ nhật tôi không đi đâu cả.",
+      "acceptedJp": [
+        "日曜日、どこへも行きません",
+        "にちようびどこへもいきません",
+        "日曜日はどこも行きません"
+      ],
+      "acceptedVi": [
+        "Chủ nhật tôi không đi đâu cả",
+        "Chủ nhật mình chẳng đi đâu hết"
+      ],
+      "blocksJp": [
+        "日曜日、",
+        "どこへも",
+        "行きません",
+        "。"
+      ],
+      "blocksVi": [
+        "Chủ nhật,",
+        "tôi không đi đâu cả",
+        "."
+      ],
+      "hints": {
+        "grammar": "どこへも + V ません",
+        "vocab": "日曜日 (chủ nhật), どこへも (không đâu cả)",
+        "template": "[Ngày]、どこへも 行きません。"
+      },
+      "breakdown": [
+        {
+          "token": "日曜日、",
+          "reading": "にちようび、",
+          "role": "Thời gian",
+          "note": "Chủ nhật"
+        },
+        {
+          "token": "どこへも",
+          "reading": "どこへも",
+          "role": "Phủ định toàn phần",
+          "note": "へ có thể lược bỏ"
+        },
+        {
+          "token": "行きません",
+          "reading": "いきません",
+          "role": "Phủ định",
+          "note": "Không đi"
+        }
+      ],
+      "commonMistake": "どこへも phải đi với đuôi phủ định (ません / ませんでした)."
+    },
+    {
+      "id": "s_l06_05",
+      "lesson": 6,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "いつ 〜 ましたか",
+      "kanjiIds": [
+        "013",
+        "014"
+      ],
+      "jp": "いつ日本へ来ましたか。",
+      "jpWithRuby": "いつ<ruby>日本<rt>にほん</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ましたか。",
+      "hiragana": "いつ にほんへ きましたか。",
+      "romaji": "itsu nihon e kimashita ka.",
+      "vi": "Bạn đã đến Nhật khi nào?",
+      "acceptedJp": [
+        "いつ日本へ来ましたか",
+        "いつにほんへきましたか",
+        "いつ日本に来ましたか"
+      ],
+      "acceptedVi": [
+        "Bạn đã đến Nhật khi nào?",
+        "Bạn sang Nhật lúc nào vậy?"
+      ],
+      "blocksJp": [
+        "いつ",
+        "日本へ",
+        "来ましたか",
+        "。"
+      ],
+      "blocksVi": [
+        "Bạn đã đến Nhật",
+        "khi nào",
+        "?"
+      ],
+      "hints": {
+        "grammar": "いつ [Địa điểm] へ 来ましたか",
+        "vocab": "いつ (khi nào), 日本 (Nhật Bản), 来ました (đã đến)",
+        "template": "いつ 日本へ 来ましたか。"
+      },
+      "breakdown": [
+        {
+          "token": "いつ",
+          "reading": "いつ",
+          "role": "Từ hỏi thời gian",
+          "note": "Không gắn に sau いつ"
+        },
+        {
+          "token": "日本へ",
+          "reading": "にほんへ",
+          "role": "Hướng",
+          "note": "日(013)+本(014)"
+        },
+        {
+          "token": "来ましたか",
+          "reading": "きましたか",
+          "role": "Quá khứ nghi vấn",
+          "note": "Đã đến"
+        }
+      ],
+      "commonMistake": "KHÔNG bao giờ viết いつに."
+    },
+    {
+      "id": "s_l06_06",
+      "lesson": 6,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "帰ります",
+      "kanjiIds": [
+        "052",
+        "054",
+        "025"
+      ],
+      "jp": "午後5時に家へ帰ります。",
+      "jpWithRuby": "<ruby>午後<rt>ごご</rt></ruby><ruby>5時<rt>ごじ</rt></ruby>に<ruby>家<rt>うち</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>ります。",
+      "hiragana": "ごご ごじに うちへ かえります。",
+      "romaji": "gogo goji ni uchi e kaerimasu.",
+      "vi": "Tôi về nhà lúc 5 giờ chiều.",
+      "acceptedJp": [
+        "午後5時に家へ帰ります",
+        "ごごごじにうちへかえります",
+        "午後5時に家に帰ります"
+      ],
+      "acceptedVi": [
+        "Tôi về nhà lúc 5 giờ chiều",
+        "5 giờ chiều tôi về nhà"
+      ],
+      "blocksJp": [
+        "午後5時に",
+        "家へ",
+        "帰ります",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi về nhà",
+        "lúc 5 giờ chiều",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Giờ] に 家へ 帰ります",
+        "vocab": "午後 (buổi chiều), 家 (nhà), 帰ります (về)",
+        "template": "午後5時に 家へ 帰ります。"
+      },
+      "breakdown": [
+        {
+          "token": "午後5時に",
+          "reading": "ごごごじに",
+          "role": "Thời gian",
+          "note": "午(052)+後(054)"
+        },
+        {
+          "token": "家へ",
+          "reading": "うちへ",
+          "role": "Hướng",
+          "note": "Về nhà"
+        },
+        {
+          "token": "帰ります",
+          "reading": "かえります",
+          "role": "Động từ",
+          "note": "Quay về"
+        }
+      ],
+      "commonMistake": "Về nhà/về nước luôn dùng 帰ります (không dùng 行きます)."
+    },
+    {
+      "id": "s_l06_07",
+      "lesson": 6,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "誕生日",
+      "kanjiIds": [
+        "020",
+        "040",
+        "021",
+        "013",
+        "016",
+        "017"
+      ],
+      "jp": "先月、誕生日に中国へ行きました。",
+      "jpWithRuby": "<ruby>先月<rt>せんげつ</rt></ruby>、<ruby>誕生日<rt>たんじょうび</rt></ruby>に<ruby>中国<rt>ちゅうごく</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+      "hiragana": "せんげつ、たんじょうびに ちゅうごくへ いきました。",
+      "romaji": "sengetsu, tanjoubi ni chuugoku e ikimashita.",
+      "vi": "Tháng trước, vào ngày sinh nhật tôi đã đi Trung Quốc.",
+      "acceptedJp": [
+        "先月、誕生日に中国へ行きました",
+        "せんげつたんじょうびにちゅうごくへいきました"
+      ],
+      "acceptedVi": [
+        "Tháng trước, vào sinh nhật tôi đã đi Trung Quốc",
+        "Tháng trước, ngày sinh nhật tôi đã đi Trung Quốc"
+      ],
+      "blocksJp": [
+        "先月、",
+        "誕生日に",
+        "中国へ",
+        "行きました",
+        "。"
+      ],
+      "blocksVi": [
+        "Tháng trước,",
+        "vào sinh nhật",
+        "tôi đã đi Trung Quốc",
+        "."
+      ],
+      "hints": {
+        "grammar": "先月 + 誕生日に + [Nơi] へ 行きました",
+        "vocab": "先月 (tháng trước), 誕生日 (sinh nhật), 中国 (Trung Quốc)",
+        "template": "先月、誕生日に [Nước] へ 行きました。"
+      },
+      "breakdown": [
+        {
+          "token": "先月、",
+          "reading": "せんげつ、",
+          "role": "Thời gian tương đối",
+          "note": "Không cần に"
+        },
+        {
+          "token": "誕生日に",
+          "reading": "たんじょうびに",
+          "role": "Ngày cụ thể",
+          "note": "Cần に"
+        },
+        {
+          "token": "中国へ",
+          "reading": "ちゅうごくへ",
+          "role": "Hướng",
+          "note": "中(016)+国(017)"
+        },
+        {
+          "token": "行きました",
+          "reading": "いきました",
+          "role": "Quá khứ",
+          "note": "Đã đi"
+        }
+      ],
+      "commonMistake": "先月 (tháng trước) không có に, nhưng 誕生日 (ngày cụ thể) có に."
+    },
+    {
+      "id": "s_l06_08",
+      "lesson": 6,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "今月",
+      "kanjiIds": [
+        "051",
+        "040",
+        "017"
+      ],
+      "jp": "今月、韓国へ行きます。",
+      "jpWithRuby": "<ruby>今月<rt>こんげつ</rt></ruby>、<ruby>韓国<rt>かんこく</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+      "hiragana": "こんげつ、かんこくへ いきます。",
+      "romaji": "kongetsu, kankoku e ikimasu.",
+      "vi": "Tháng này tôi đi Hàn Quốc.",
+      "acceptedJp": [
+        "今月、韓国へ行きます",
+        "こんげつかんこくへいきます"
+      ],
+      "acceptedVi": [
+        "Tháng này tôi đi Hàn Quốc",
+        "Tháng này mình sẽ đi Hàn Quốc"
+      ],
+      "blocksJp": [
+        "今月、",
+        "韓国へ",
+        "行きます",
+        "。"
+      ],
+      "blocksVi": [
+        "Tháng này",
+        "tôi đi Hàn Quốc",
+        "."
+      ],
+      "hints": {
+        "grammar": "今月 + [Nơi] へ 行きます",
+        "vocab": "今月 (tháng này), 韓国 (Hàn Quốc)",
+        "template": "今月、[Nước] へ 行きます。"
+      },
+      "breakdown": [
+        {
+          "token": "今月、",
+          "reading": "こんげつ、",
+          "role": "Thời gian",
+          "note": "今(051)+月(040)"
+        },
+        {
+          "token": "韓国へ",
+          "reading": "かんこくへ",
+          "role": "Hướng",
+          "note": "Chứa 国(017)"
+        },
+        {
+          "token": "行きます",
+          "reading": "いきます",
+          "role": "Động từ",
+          "note": "Đi"
+        }
+      ],
+      "commonMistake": "今月 đọc là こんげつ (kongetsu), không phải こんがつ."
+    },
+    {
+      "id": "s_l06_09",
+      "lesson": 6,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "何で 行きますか",
+      "kanjiIds": [
+        "019",
+        "022",
+        "023"
+      ],
+      "jp": "何で学校へ行きますか。",
+      "jpWithRuby": "<ruby>何<rt>なん</rt></ruby>で<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。",
+      "hiragana": "なんで がっこうへ いきますか。",
+      "romaji": "nan de gakkou e ikimasu ka.",
+      "vi": "Bạn đi đến trường bằng gì?",
+      "acceptedJp": [
+        "何で学校へ行きますか",
+        "なんでがっこうへいきますか"
+      ],
+      "acceptedVi": [
+        "Bạn đi đến trường bằng gì?",
+        "Bạn đi học bằng phương tiện gì?"
+      ],
+      "blocksJp": [
+        "何で",
+        "学校へ",
+        "行きますか",
+        "。"
+      ],
+      "blocksVi": [
+        "Bạn đi đến trường",
+        "bằng gì",
+        "?"
+      ],
+      "hints": {
+        "grammar": "何で [Nơi] へ 行きますか",
+        "vocab": "何で (bằng gì), 学校 (trường học)",
+        "template": "何で [Địa điểm] へ 行きますか。"
+      },
+      "breakdown": [
+        {
+          "token": "何で",
+          "reading": "なんで",
+          "role": "Từ hỏi phương tiện",
+          "note": "何 trước で đọc là なん"
+        },
+        {
+          "token": "学校へ",
+          "reading": "がっこうへ",
+          "role": "Hướng",
+          "note": "学(022)+校(023)"
+        },
+        {
+          "token": "行きますか",
+          "reading": "いきますか",
+          "role": "Nghi vấn",
+          "note": "Đi"
+        }
+      ],
+      "commonMistake": "Ở đây 何で hỏi phương tiện ('bằng gì'), không phải 'tại sao'."
+    },
+    {
+      "id": "s_l06_10",
+      "lesson": 6,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "1月",
+      "kanjiIds": [
+        "040",
+        "013",
+        "014"
+      ],
+      "jp": "1月に日本へ来ました。",
+      "jpWithRuby": "<ruby>1月<rt>いちがつ</rt></ruby>に<ruby>日本<rt>にほん</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ました。",
+      "hiragana": "いちがつに にほんへ きました。",
+      "romaji": "ichigatsu ni nihon e kimashita.",
+      "vi": "Tôi đã đến Nhật vào tháng 1.",
+      "acceptedJp": [
+        "1月に日本へ来ました",
+        "一月に日本へ来ました",
+        "いちがつににほんへきました"
+      ],
+      "acceptedVi": [
+        "Tôi đã đến Nhật vào tháng 1",
+        "Tháng 1 tôi đã sang Nhật"
+      ],
+      "blocksJp": [
+        "1月に",
+        "日本へ",
+        "来ました",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi đã đến Nhật",
+        "vào tháng 1",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Tháng] に [Nơi] へ 来ました",
+        "vocab": "1月 (tháng 1), 来ました (đã đến)",
+        "template": "[Tháng] に 日本へ 来ました。"
+      },
+      "breakdown": [
+        {
+          "token": "1月に",
+          "reading": "いちがつに",
+          "role": "Thời gian cụ thể",
+          "note": "Tháng cần trợ từ に"
+        },
+        {
+          "token": "日本へ",
+          "reading": "にほんへ",
+          "role": "Hướng",
+          "note": "Nhật Bản"
+        },
+        {
+          "token": "来ました",
+          "reading": "きました",
+          "role": "Quá khứ",
+          "note": "Đã đến"
+        }
+      ],
+      "commonMistake": "Tên tháng đọc 月 là がつ (ichigatsu)."
+    },
+    {
+      "id": "s_l06_11",
+      "lesson": 6,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab"
+      ],
+      "grammarPattern": "〜 から 来ました",
+      "kanjiIds": [],
+      "jp": "私はベトナムから来ました。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>はベトナムから<ruby>来<rt>き</rt></ruby>ました。",
+      "hiragana": "わたしは べとなむから きました。",
+      "romaji": "watashi wa betonamu kara kimashita.",
+      "vi": "Tôi đến từ Việt Nam.",
+      "acceptedJp": [
+        "私はベトナムから来ました",
+        "わたしはべとなむからきました",
+        "ベトナムから来ました"
+      ],
+      "acceptedVi": [
+        "Tôi đến từ Việt Nam",
+        "Mình đến từ Việt Nam"
+      ],
+      "blocksJp": [
+        "私は",
+        "ベトナムから",
+        "来ました",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "đến từ",
+        "Việt Nam",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Nước] から 来ました",
+        "vocab": "ベトナム (Việt Nam), 来ました (đã đến)",
+        "template": "私は [Nước] から 来ました。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Người nói"
+        },
+        {
+          "token": "ベトナムから",
+          "reading": "べとなむから",
+          "role": "Xuất phát điểm",
+          "note": "から = từ"
+        },
+        {
+          "token": "来ました",
+          "reading": "きました",
+          "role": "Quá khứ",
+          "note": "Đã đến"
+        }
+      ],
+      "commonMistake": "Không dùng へ ở đây — xuất phát điểm dùng から."
+    },
+    {
+      "id": "s_l06_12",
+      "lesson": 6,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "一人で",
+      "kanjiIds": [
+        "015",
+        "022",
+        "023"
+      ],
+      "jp": "一人で学校へ来ます。",
+      "jpWithRuby": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ます。",
+      "hiragana": "ひとりで がっこうへ きます。",
+      "romaji": "hitori de gakkou e kimasu.",
+      "vi": "Tôi đến trường một mình.",
+      "acceptedJp": [
+        "一人で学校へ来ます",
+        "ひとりでがっこうへきます"
+      ],
+      "acceptedVi": [
+        "Tôi đến trường một mình",
+        "Mình tự đến trường một mình"
+      ],
+      "blocksJp": [
+        "一人で",
+        "学校へ",
+        "来ます",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi đến trường",
+        "một mình",
+        "."
+      ],
+      "hints": {
+        "grammar": "一人で [Nơi] へ 来ます",
+        "vocab": "一人で (một mình), 学校 (trường học)",
+        "template": "一人で [Địa điểm] へ 来ます。"
+      },
+      "breakdown": [
+        {
+          "token": "一人で",
+          "reading": "ひとりで",
+          "role": "Trạng thái",
+          "note": "Đọc đặc biệt ひとり"
+        },
+        {
+          "token": "学校へ",
+          "reading": "がっこうへ",
+          "role": "Hướng",
+          "note": "Trường học"
+        },
+        {
+          "token": "来ます",
+          "reading": "きます",
+          "role": "Động từ",
+          "note": "Đến"
+        }
+      ],
+      "commonMistake": "一人 đọc là ひとり (hitori), KHÔNG đọc là いちにん."
+    }
+  ]
+}

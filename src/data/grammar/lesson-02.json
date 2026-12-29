@@ -1,0 +1,111 @@
+[
+  {
+    "id": "g02-01",
+    "lesson": 2,
+    "code": "2.1",
+    "title": "Chỉ định vật độc lập: これ / それ / あれ",
+    "formula": "これ / それ / あれ は N です。",
+    "explanation": "Đứng độc lập (không có danh từ theo sau). これ: gần người nói; それ: gần người nghe; あれ: xa cả hai người.",
+    "examples": [
+      {
+        "ruby": "これは ノートです。",
+        "vi": "Đây là quyển vở."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g02-02",
+    "lesson": 2,
+    "code": "2.2",
+    "title": "Hỏi đồ vật là cái gì (なん)",
+    "formula": "これは <ruby>何<rt>なん</rt></ruby>ですか。",
+    "explanation": "なん (cái gì) dùng hỏi tên đồ vật. Trật tự câu hỏi trong tiếng Nhật không thay đổi so với câu trần thuật.",
+    "examples": [
+      {
+        "ruby": "A：これは <ruby>何<rt>なん</rt></ruby>ですか。　B：ボールペンです。",
+        "vi": "A: Cái này là cái gì? B: Là cái bút bi."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g02-03",
+    "lesson": 2,
+    "code": "2.3",
+    "title": "Hỏi nội dung / chủng loại (なんの N)",
+    "formula": "<ruby>何<rt>なん</rt></ruby>の N",
+    "explanation": "Dùng để hỏi danh từ N thuộc nội dung hay chủng loại gì ('N gì / N về cái gì').",
+    "examples": [
+      {
+        "ruby": "A：これは <ruby>何<rt>なん</rt></ruby>の カタログですか。　B：コンピューターの カタログです。",
+        "vi": "A: Đây là cuốn ca-ta-lô gì vậy? B: Là ca-ta-lô máy tính."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g02-04",
+    "lesson": 2,
+    "code": "2.4",
+    "title": "Chỉ định đi kèm danh từ: この / その / あの N",
+    "formula": "この N / その N / あの N",
+    "explanation": "Luôn bắt buộc có danh từ đứng ngay phía sau. Dùng chỉ cả vật lẫn người theo quy luật khoảng cách gần tôi / gần bạn / xa cả hai.",
+    "examples": [
+      {
+        "ruby": "この <ruby>車<rt>くるま</rt></ruby>は <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>製<rt>せい</rt></ruby>です。",
+        "vi": "Ô tô này sản xuất tại Nhật Bản."
+      }
+    ],
+    "note": "Phân biệt: これ đứng một mình; この luôn phải có N đi kèm."
+  },
+  {
+    "id": "g02-05",
+    "lesson": 2,
+    "code": "2.5",
+    "title": "Hỏi danh tính người (だれ / どなた)",
+    "formula": "あの <ruby>人<rt>ひと</rt></ruby>は だれですか。",
+    "explanation": "だれ dùng hỏi 'ai'. Khi muốn hỏi lịch sự hơn (với người lớn tuổi, cấp trên, khách hàng) dùng どなた.",
+    "examples": [
+      {
+        "ruby": "A：あの <ruby>人<rt>ひと</rt></ruby>は だれですか。　B：リンさんです。",
+        "vi": "A: Người kia là ai? B: Là bạn Lin."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g02-06",
+    "lesson": 2,
+    "code": "2.6",
+    "title": "Sở hữu (N1 の N2 / だれの N)",
+    "formula": "N1 の N2 ／ だれの N",
+    "explanation": "の chỉ người sở hữu. Khi đồ vật sở hữu đã rõ trong ngữ cảnh, có thể lược bỏ N2 (ví dụ: わたしのです = của tôi, だれのですか = của ai?).",
+    "examples": [
+      {
+        "ruby": "それは わたしの <ruby>本<rt>ほん</rt></ruby>です。",
+        "vi": "Đó là quyển sách của tôi."
+      },
+      {
+        "ruby": "それは だれのですか。",
+        "vi": "Đó là của ai?"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g02-07",
+    "lesson": 2,
+    "code": "2.7",
+    "title": "Câu hỏi lựa chọn (S1 か、S2 か)",
+    "formula": "S1 か、S2 か。",
+    "explanation": "Hỏi xem là phương án nào trong hai thứ. Không trả lời はい hoặc いいえ mà nêu thẳng phương án được chọn.",
+    "examples": [
+      {
+        "ruby": "A：これは <ruby>砂<rt>さ</rt></ruby><ruby>糖<rt>とう</rt></ruby>ですか、<ruby>塩<rt>しお</rt></ruby>ですか。　B：<ruby>砂<rt>さ</rt></ruby><ruby>糖<rt>とう</rt></ruby>です。",
+        "vi": "A: Đây là đường hay muối? B: Là đường."
+      }
+    ],
+    "note": ""
+  }
+]

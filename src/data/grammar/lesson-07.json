@@ -1,0 +1,74 @@
+[
+  {
+    "id": "g07-01",
+    "lesson": 7,
+    "code": "7.1",
+    "title": "Tính từ đuôi い và đuôi な — Khẳng định & Phủ định",
+    "formula": "いA です / いA(bỏ い)くないです ｜ なA です / なA じゃありません",
+    "explanation": "Tính từ い phủ định bỏ い + くないです (ngoại lệ: いい → よくないです). Tính từ な khi làm vị ngữ bỏ な (きれいです, きれいじゃありません). Phủ định nhẹ nhàng dùng あまり + phủ định ('không ... lắm').",
+    "examples": [
+      {
+        "ruby": "この <ruby>部<rt>へ</rt></ruby><ruby>屋<rt>や</rt></ruby>は <ruby>広<rt>ひろ</rt></ruby>いです。／ <ruby>広<rt>ひろ</rt></ruby>くないです。",
+        "vi": "Căn phòng này rộng. / Không rộng."
+      },
+      {
+        "ruby": "<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>は あまり <ruby>難<rt>むずか</rt></ruby>しくないです。",
+        "vi": "Chữ Hán không khó lắm."
+      }
+    ],
+    "note": "Cẩn thận: きれい và 嫌い (きらい) kết thúc bằng い nhưng là tính từ đuôi な!"
+  },
+  {
+    "id": "g07-02",
+    "lesson": 7,
+    "code": "7.2",
+    "title": "Tính từ bổ nghĩa trước danh từ",
+    "formula": "いA + N ／ なA + な + N",
+    "explanation": "Khi đứng trước danh từ để bổ nghĩa, tính từ い giữ nguyên い, còn tính từ な phải gắn な vào giữa.",
+    "examples": [
+      {
+        "ruby": "<ruby>富<rt>ふ</rt></ruby><ruby>士<rt>じ</rt></ruby><ruby>山<rt>さん</rt></ruby>は <ruby>高<rt>たか</rt></ruby>い <ruby>山<rt>やま</rt></ruby>です。",
+        "vi": "Núi Phú Sĩ là ngọn núi cao."
+      },
+      {
+        "ruby": "<ruby>富<rt>ふ</rt></ruby><ruby>士<rt>じ</rt></ruby><ruby>山<rt>さん</rt></ruby>は <ruby>有<rt>ゆう</rt></ruby><ruby>名<rt>めい</rt></ruby>な <ruby>山<rt>やま</rt></ruby>です。",
+        "vi": "Núi Phú Sĩ là ngọn núi nổi tiếng."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g07-03",
+    "lesson": 7,
+    "code": "7.3",
+    "title": "Hỏi cảm tưởng (どう) & Hỏi tính chất (どんな N)",
+    "formula": "N は どうですか。／ N は どんな N2 ですか。",
+    "explanation": "どう hỏi cảm tưởng, đánh giá chung ('thế nào?'). どんな luôn đứng trước danh từ để hỏi tính chất, đặc điểm ('là N như thế nào?').",
+    "examples": [
+      {
+        "ruby": "<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>の <ruby>生<rt>せい</rt></ruby><ruby>活<rt>かつ</rt></ruby>は どうですか。",
+        "vi": "Cuộc sống ở Nhật thế nào?"
+      },
+      {
+        "ruby": "<ruby>富<rt>ふ</rt></ruby><ruby>士<rt>じ</rt></ruby><ruby>山<rt>さん</rt></ruby>は どんな <ruby>山<rt>やま</rt></ruby>ですか。",
+        "vi": "Núi Phú Sĩ là ngọn núi như thế nào?"
+      }
+    ],
+    "note": "Mở rộng nối câu: そして (cùng chiều: 広いです。そして、きれいです), ～が、～ (trái chiều 'nhưng': 広いですが、きれいじゃありません), ～ね (cảm thán/đồng cảm)."
+  },
+  {
+    "id": "g07-04",
+    "lesson": 7,
+    "code": "7.4",
+    "title": "Từ để hỏi どれ (cái nào trong ≥3 vật)",
+    "formula": "N は どれですか。",
+    "explanation": "どれ dùng hỏi 'cái nào?' khi lựa chọn 1 đối tượng trong nhóm từ 3 vật trở lên.",
+    "examples": [
+      {
+        "ruby": "リンさんの かばんは どれですか。",
+        "vi": "Cặp của Lin là cái nào?"
+      }
+    ],
+    "note": "Phân biệt: 2 đối tượng dùng どちら (Bài 11); từ 3 đối tượng trở lên dùng どれ."
+  }
+]

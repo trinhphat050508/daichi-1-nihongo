@@ -1,0 +1,62 @@
+[
+  {
+    "id": "g03-01",
+    "lesson": 3,
+    "code": "3.1",
+    "title": "Chỉ định địa điểm: ここ / そこ / あそこ",
+    "formula": "ここ / そこ / あそこ は N (địa điểm) です。",
+    "explanation": "ここ: vị trí người nói (hoặc nơi cả hai đang cùng đứng); そこ: vị trí người nghe; あそこ: xa cả hai người.",
+    "examples": [
+      {
+        "ruby": "ここは <ruby>食<rt>しょく</rt></ruby><ruby>堂<rt>どう</rt></ruby>です。",
+        "vi": "Đây là nhà ăn."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g03-02",
+    "lesson": 3,
+    "code": "3.2",
+    "title": "Hỏi đáp nơi tồn tại (どこですか)",
+    "formula": "N1 は N2 (địa điểm) です。／ どこですか。",
+    "explanation": "Cho biết người hoặc đồ vật đang ở đâu. Dùng từ để hỏi どこ ('ở đâu').",
+    "examples": [
+      {
+        "ruby": "A：コピー<ruby>機<rt>き</rt></ruby>は どこですか。　B：あそこです。",
+        "vi": "A: Máy photocopy ở đâu? B: Ở đằng kia."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g03-03",
+    "lesson": 3,
+    "code": "3.3",
+    "title": "Hỏi giá tiền & tầng lầu (いくら / なんがい)",
+    "formula": "～<ruby>円<rt>えん</rt></ruby>です。／ いくらですか。",
+    "explanation": "円 (yên) là đơn vị tiền Nhật; いくら dùng hỏi giá ('bao nhiêu tiền'). Tương tự, ～階 đếm tầng lầu (hỏi: 何階 なんがい).",
+    "examples": [
+      {
+        "ruby": "A：この パソコンは いくらですか。　B：89,000<ruby>円<rt>えん</rt></ruby>です。",
+        "vi": "A: Cái máy tính này bao nhiêu tiền? B: 89.000 yên."
+      }
+    ],
+    "note": "Chú ý biến âm số đếm: 300 = さんびゃく, 600 = ろっぴゃく, 800 = はっぴゃく, 3000 = さんぜん, 8000 = はっせん; tầng 3 = さんがい."
+  },
+  {
+    "id": "g03-04",
+    "lesson": 3,
+    "code": "3.4",
+    "title": "Hỏi xuất xứ / hãng sản xuất (どこの N)",
+    "formula": "どこの N",
+    "explanation": "どこの hỏi quốc gia hoặc công ty sản xuất ra đồ vật ('xuất xứ từ đâu / của hãng nào').",
+    "examples": [
+      {
+        "ruby": "A：それは どこの <ruby>車<rt>くるま</rt></ruby>ですか。　B：アメリカの <ruby>車<rt>くるま</rt></ruby>です。",
+        "vi": "A: Đó là ô tô xuất xứ từ đâu? B: Là ô tô xuất xứ từ Mỹ."
+      }
+    ],
+    "note": ""
+  }
+]

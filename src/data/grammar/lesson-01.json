@@ -1,0 +1,85 @@
+[
+  {
+    "id": "g01-01",
+    "lesson": 1,
+    "code": "1.1",
+    "title": "Câu danh từ khẳng định (phi quá khứ)",
+    "formula": "N1 は N2 です。",
+    "explanation": "Nêu chủ đề N1 rồi khẳng định hoặc giải thích về N2. Trợ từ は viết là 'ha' nhưng luôn đọc là わ (wa).",
+    "examples": [
+      {
+        "ruby": "わたしは リン・タイです。",
+        "vi": "Tôi là Lin Tai."
+      },
+      {
+        "ruby": "わたしは <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。",
+        "vi": "Tôi là sinh viên."
+      }
+    ],
+    "note": "～さん đặt sau tên người nghe/người thứ 3 để tôn trọng — tuyệt đối không gắn sau tên của chính mình."
+  },
+  {
+    "id": "g01-02",
+    "lesson": 1,
+    "code": "1.2",
+    "title": "Câu hỏi Có / Không (～か)",
+    "formula": "S か。",
+    "explanation": "Thêm か vào cuối câu để tạo câu hỏi (trật tự từ giữ nguyên, lên giọng cuối câu). Trả lời khẳng định dùng はい (hoặc はい、そうです), phủ định dùng いいえ. Khi chủ đề đã rõ có thể lược bỏ 'N1 は'.",
+    "examples": [
+      {
+        "ruby": "ポンさんは <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>ですか。",
+        "vi": "Pon là sinh viên phải không?"
+      },
+      {
+        "ruby": "はい、<ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。／ はい、そうです。",
+        "vi": "Vâng, là sinh viên. / Vâng, đúng vậy."
+      }
+    ],
+    "note": "Tiền tố お～ (như お名前, お国) dùng khi hỏi lịch sự về người khác, không dùng cho bản thân."
+  },
+  {
+    "id": "g01-03",
+    "lesson": 1,
+    "code": "1.3",
+    "title": "Câu danh từ phủ định",
+    "formula": "N1 は N2 じゃ ありません。",
+    "explanation": "Dạng phủ định của です trong văn nói lịch sự hàng ngày (văn viết trang trọng hơn dùng ではありません).",
+    "examples": [
+      {
+        "ruby": "アンさんは <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>じゃ ありません。",
+        "vi": "An không phải là sinh viên."
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "g01-04",
+    "lesson": 1,
+    "code": "1.4",
+    "title": "Trợ từ も (nghĩa 'cũng')",
+    "formula": "N1 も N2 です。",
+    "explanation": "Trợ từ も thay thế hoàn toàn cho は khi thông tin N2 giống hệt chủ đề đã nêu ở câu trước.",
+    "examples": [
+      {
+        "ruby": "リンさんは <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。キムさんも <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。",
+        "vi": "Lin là sinh viên. Kim cũng là sinh viên."
+      }
+    ],
+    "note": "Không viết 'はも', trợ từ も đứng thay trực tiếp cho は."
+  },
+  {
+    "id": "g01-05",
+    "lesson": 1,
+    "code": "1.5",
+    "title": "Trợ từ の nối danh từ (thuộc về)",
+    "formula": "N1 の N2",
+    "explanation": "Nối hai danh từ; ở Bài 1 diễn tả tổ chức, trường học, công ty mà N2 trực thuộc.",
+    "examples": [
+      {
+        "ruby": "リンさんは <ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby><ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>の <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。",
+        "vi": "Lin là sinh viên của trường tiếng Nhật."
+      }
+    ],
+    "note": ""
+  }
+]

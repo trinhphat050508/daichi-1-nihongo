@@ -1,0 +1,842 @@
+{
+  "id": "lesson-03",
+  "lesson": 3,
+  "title": "Bài 3 (第3課): Từ chỉ định 2 — ここ / そこ / あそこ & Giá tiền",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l03_01",
+      "lesson": 3,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "ここは N です",
+      "kanjiIds": [
+        "038",
+        "039"
+      ],
+      "jp": "ここは教室です。",
+      "jpWithRuby": "ここは<ruby>教室<rt>きょうしつ</rt></ruby>です。",
+      "hiragana": "ここは きょうしつです。",
+      "romaji": "koko wa kyoushitsu desu.",
+      "vi": "Đây là lớp học.",
+      "acceptedJp": [
+        "ここは教室です",
+        "ここはきょうしつです"
+      ],
+      "acceptedVi": [
+        "Đây là lớp học",
+        "Chỗ này là phòng học"
+      ],
+      "blocksJp": [
+        "ここは",
+        "教室",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Đây",
+        "là",
+        "lớp học",
+        "."
+      ],
+      "hints": {
+        "grammar": "ここは [Địa điểm] です",
+        "vocab": "ここ (chỗ này), 教室 (lớp học)",
+        "template": "ここは [N] です。"
+      },
+      "breakdown": [
+        {
+          "token": "ここは",
+          "reading": "ここは",
+          "role": "Chỉ định nơi",
+          "note": "Nơi người nói đứng"
+        },
+        {
+          "token": "教室",
+          "reading": "きょうしつ",
+          "role": "Danh từ",
+          "note": "Ghép 教(038)+室(039)"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Dùng ここ cho địa điểm, không dùng これ."
+    },
+    {
+      "id": "s_l03_02",
+      "lesson": 3,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N は どこですか",
+      "kanjiIds": [
+        "036",
+        "037"
+      ],
+      "jp": "受付はどこですか。",
+      "jpWithRuby": "<ruby>受付<rt>うけつけ</rt></ruby>はどこですか。",
+      "hiragana": "うけつけは どこですか。",
+      "romaji": "uketsuke wa doko desu ka.",
+      "vi": "Quầy lễ tân ở đâu?",
+      "acceptedJp": [
+        "受付はどこですか",
+        "うけつけはどこですか"
+      ],
+      "acceptedVi": [
+        "Quầy lễ tân ở đâu?",
+        "Lễ tân ở đâu vậy?"
+      ],
+      "blocksJp": [
+        "受付は",
+        "どこ",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Quầy lễ tân",
+        "ở đâu",
+        "?"
+      ],
+      "hints": {
+        "grammar": "N は どこですか",
+        "vocab": "受付 (lễ tân), どこ (ở đâu)",
+        "template": "[Địa điểm] は どこですか。"
+      },
+      "breakdown": [
+        {
+          "token": "受付は",
+          "reading": "うけつけは",
+          "role": "Chủ đề",
+          "note": "Ghép 受(036)+付(037)"
+        },
+        {
+          "token": "どこ",
+          "reading": "どこ",
+          "role": "Từ hỏi nơi",
+          "note": "Ở đâu"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "Hỏi lịch sự hơn dùng どちらですか."
+    },
+    {
+      "id": "s_l03_03",
+      "lesson": 3,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N は あそこです",
+      "kanjiIds": [
+        "034",
+        "039"
+      ],
+      "jp": "会議室はあそこです。",
+      "jpWithRuby": "<ruby>会議室<rt>かいぎしつ</rt></ruby>はあそこです。",
+      "hiragana": "かいぎしつは あそこです。",
+      "romaji": "kaigishitsu wa asoko desu.",
+      "vi": "Phòng họp ở đằng kia.",
+      "acceptedJp": [
+        "会議室はあそこです",
+        "かいぎしつはあそこです"
+      ],
+      "acceptedVi": [
+        "Phòng họp ở đằng kia",
+        "Phòng họp ở kia"
+      ],
+      "blocksJp": [
+        "会議室は",
+        "あそこ",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Phòng họp",
+        "ở",
+        "đằng kia",
+        "."
+      ],
+      "hints": {
+        "grammar": "N は あそこです",
+        "vocab": "会議室 (phòng họp), あそこ (đằng kia)",
+        "template": "[Địa điểm] は あそこです。"
+      },
+      "breakdown": [
+        {
+          "token": "会議室は",
+          "reading": "かいぎしつは",
+          "role": "Chủ đề",
+          "note": "Ghép 会(034)+議+室(039)"
+        },
+        {
+          "token": "あそこ",
+          "reading": "あそこ",
+          "role": "Chỉ định nơi",
+          "note": "Xa cả hai người"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "あそこ chỉ nơi xa cả người nói lẫn người nghe."
+    },
+    {
+      "id": "s_l03_04",
+      "lesson": 3,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "いくらですか",
+      "kanjiIds": [
+        "014"
+      ],
+      "jp": "この本はいくらですか。",
+      "jpWithRuby": "この<ruby>本<rt>ほん</rt></ruby>はいくらですか。",
+      "hiragana": "このほんは いくらですか。",
+      "romaji": "kono hon wa ikura desu ka.",
+      "vi": "Quyển sách này bao nhiêu tiền?",
+      "acceptedJp": [
+        "この本はいくらですか",
+        "このほんはいくらですか"
+      ],
+      "acceptedVi": [
+        "Quyển sách này bao nhiêu tiền?",
+        "Cuốn sách này giá bao nhiêu?"
+      ],
+      "blocksJp": [
+        "この",
+        "本は",
+        "いくら",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Quyển sách này",
+        "bao nhiêu tiền",
+        "?"
+      ],
+      "hints": {
+        "grammar": "N は いくらですか",
+        "vocab": "いくら (bao nhiêu tiền), 本 (sách)",
+        "template": "この [Vật] は いくらですか。"
+      },
+      "breakdown": [
+        {
+          "token": "この",
+          "reading": "この",
+          "role": "Chỉ định",
+          "note": "Đi kèm danh từ"
+        },
+        {
+          "token": "本は",
+          "reading": "ほんは",
+          "role": "Chủ đề",
+          "note": "Quyển sách"
+        },
+        {
+          "token": "いくら",
+          "reading": "いくら",
+          "role": "Từ hỏi giá",
+          "note": "Bao nhiêu tiền"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "Hỏi giá tiền dùng いくら (không dùng 何)."
+    },
+    {
+      "id": "s_l03_05",
+      "lesson": 3,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Số tiền + 円",
+      "kanjiIds": [
+        "032",
+        "033"
+      ],
+      "jp": "1万円です。",
+      "jpWithRuby": "<ruby>1万<rt>いちまん</rt></ruby><ruby>円<rt>えん</rt></ruby>です。",
+      "hiragana": "いちまんえんです。",
+      "romaji": "ichiman en desu.",
+      "vi": "10.000 Yên.",
+      "acceptedJp": [
+        "1万円です",
+        "一万円です",
+        "いちまんえんです"
+      ],
+      "acceptedVi": [
+        "10.000 Yên",
+        "10 nghìn Yên",
+        "1 vạn Yên",
+        "10000 yên"
+      ],
+      "blocksJp": [
+        "1万",
+        "円",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "10.000",
+        "Yên",
+        "."
+      ],
+      "hints": {
+        "grammar": "Số + 万 + 円です",
+        "vocab": "万 (vạn/10.000), 円 (Yên Nhật)",
+        "template": "[Số] 円です。"
+      },
+      "breakdown": [
+        {
+          "token": "1万",
+          "reading": "いちまん",
+          "role": "Số đếm",
+          "note": "Ghép 1 + 万(032)"
+        },
+        {
+          "token": "円",
+          "reading": "えん",
+          "role": "Đơn vị tiền",
+          "note": "Kanji 033"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Nhớ quy đổi: 1万 (いちまん) = 10.000, không phải 1.000."
+    },
+    {
+      "id": "s_l03_06",
+      "lesson": 3,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_compound",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Số tiền + 円",
+      "kanjiIds": [
+        "025",
+        "026",
+        "032",
+        "033"
+      ],
+      "jp": "この時計は4万円です。",
+      "jpWithRuby": "この<ruby>時計<rt>とけい</rt></ruby>は<ruby>4万<rt>よんまん</rt></ruby><ruby>円<rt>えん</rt></ruby>です。",
+      "hiragana": "このとけいは よんまんえんです。",
+      "romaji": "kono tokei wa yonman en desu.",
+      "vi": "Chiếc đồng hồ này giá 40.000 Yên.",
+      "acceptedJp": [
+        "この時計は4万円です",
+        "この時計は四万円です",
+        "このとけいはよんまんえんです"
+      ],
+      "acceptedVi": [
+        "Chiếc đồng hồ này giá 40.000 Yên",
+        "Đồng hồ này 40 nghìn Yên"
+      ],
+      "blocksJp": [
+        "この",
+        "時計は",
+        "4万円",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Chiếc đồng hồ này",
+        "giá",
+        "40.000 Yên",
+        "."
+      ],
+      "hints": {
+        "grammar": "N は [Số tiền] 円です",
+        "vocab": "時計 (đồng hồ), 4万円 (40.000 Yên)",
+        "template": "この [Vật] は 4万円です。"
+      },
+      "breakdown": [
+        {
+          "token": "この",
+          "reading": "この",
+          "role": "Chỉ định",
+          "note": "Đi kèm danh từ"
+        },
+        {
+          "token": "時計は",
+          "reading": "とけいは",
+          "role": "Chủ đề",
+          "note": "Đọc đặc biệt とけい"
+        },
+        {
+          "token": "4万円",
+          "reading": "よんまんえん",
+          "role": "Giá tiền",
+          "note": "Số 4 luôn đọc よん trước 万"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "4万 đọc là よんまん (không đọc し・まん)."
+    },
+    {
+      "id": "s_l03_07",
+      "lesson": 3,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N は こちらです",
+      "kanjiIds": [
+        "028"
+      ],
+      "jp": "図書館はそちらです。",
+      "jpWithRuby": "<ruby>図書館<rt>としょかん</rt></ruby>はそちらです。",
+      "hiragana": "としょかんは そちらです。",
+      "romaji": "toshokan wa sochira desu.",
+      "vi": "Thư viện ở phía đó.",
+      "acceptedJp": [
+        "図書館はそちらです",
+        "としょかんはそちらです"
+      ],
+      "acceptedVi": [
+        "Thư viện ở phía đó",
+        "Thư viện ở đằng đó"
+      ],
+      "blocksJp": [
+        "図書館は",
+        "そちら",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Thư viện",
+        "ở",
+        "phía đó",
+        "."
+      ],
+      "hints": {
+        "grammar": "N は こちら / そちら / あちら です",
+        "vocab": "図書館 (thư viện), そちら (phía đó)",
+        "template": "[Địa điểm] は そちらです。"
+      },
+      "breakdown": [
+        {
+          "token": "図書館は",
+          "reading": "としょかんは",
+          "role": "Chủ đề",
+          "note": "Chứa 書(028)"
+        },
+        {
+          "token": "そちら",
+          "reading": "そちら",
+          "role": "Chỉ định lịch sự",
+          "note": "Phía đó"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "図書館 đọc là としょかん (không phải とうしょかん)."
+    },
+    {
+      "id": "s_l03_08",
+      "lesson": 3,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "どこの N ですか",
+      "kanjiIds": [
+        "025",
+        "026"
+      ],
+      "jp": "これはどこの時計ですか。",
+      "jpWithRuby": "これはどこの<ruby>時計<rt>とけい</rt></ruby>ですか。",
+      "hiragana": "これは どこの とけいですか。",
+      "romaji": "kore wa doko no tokei desu ka.",
+      "vi": "Đây là đồng hồ của nước/hãng nào?",
+      "acceptedJp": [
+        "これはどこの時計ですか",
+        "これはどこのとけいですか"
+      ],
+      "acceptedVi": [
+        "Đây là đồng hồ của hãng nào?",
+        "Đây là đồng hồ của nước nào?"
+      ],
+      "blocksJp": [
+        "これは",
+        "どこの",
+        "時計",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Đây là",
+        "đồng hồ",
+        "của nước/hãng nào",
+        "?"
+      ],
+      "hints": {
+        "grammar": "どこの N ですか (xuất xứ/hãng)",
+        "vocab": "どこの (của đâu), 時計 (đồng hồ)",
+        "template": "これは どこの [Vật] ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "これは",
+          "reading": "これは",
+          "role": "Chủ đề",
+          "note": "Vật gần người nói"
+        },
+        {
+          "token": "どこの",
+          "reading": "どこの",
+          "role": "Từ hỏi xuất xứ",
+          "note": "Hỏi nước/hãng sản xuất"
+        },
+        {
+          "token": "時計",
+          "reading": "とけい",
+          "role": "Danh từ",
+          "note": "Đồng hồ"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "Trả lời bằng tên nước hoặc tên công ty: 日本の時計です."
+    },
+    {
+      "id": "s_l03_09",
+      "lesson": 3,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N は そこです",
+      "kanjiIds": [
+        "024",
+        "022",
+        "023"
+      ],
+      "jp": "専門学校の門はそこです。",
+      "jpWithRuby": "<ruby>専門学校<rt>せんもんがっこう</rt></ruby>の<ruby>門<rt>もん</rt></ruby>はそこです。",
+      "hiragana": "せんもんがっこうの もんは そこです。",
+      "romaji": "senmon gakkou no mon wa soko desu.",
+      "vi": "Cổng trường dạy nghề ở chỗ đó.",
+      "acceptedJp": [
+        "専門学校の門はそこです",
+        "せんもんがっこうのもんはそこです"
+      ],
+      "acceptedVi": [
+        "Cổng trường chuyên môn ở đó",
+        "Cổng trường dạy nghề ở chỗ đó"
+      ],
+      "blocksJp": [
+        "専門学校の",
+        "門は",
+        "そこ",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Cổng trường chuyên môn",
+        "ở",
+        "chỗ đó",
+        "."
+      ],
+      "hints": {
+        "grammar": "N1 の N2 は そこです",
+        "vocab": "専門 (chuyên môn), 学校 (trường), 門 (cổng)",
+        "template": "[N1] の [N2] は そこです。"
+      },
+      "breakdown": [
+        {
+          "token": "専門学校の",
+          "reading": "せんもんがっこうの",
+          "role": "Bổ nghĩa",
+          "note": "Ghép 専+門(024)+学(022)+校(023)"
+        },
+        {
+          "token": "門は",
+          "reading": "もんは",
+          "role": "Chủ đề",
+          "note": "Kanji 024"
+        },
+        {
+          "token": "そこ",
+          "reading": "そこ",
+          "role": "Chỉ định nơi",
+          "note": "Gần người nghe"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "専門 đọc là せんもん; chú ý 学校 có っ."
+    },
+    {
+      "id": "s_l03_10",
+      "lesson": 3,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "何階ですか",
+      "kanjiIds": [
+        "038",
+        "039"
+      ],
+      "jp": "教室は3階です。",
+      "jpWithRuby": "<ruby>教室<rt>きょうしつ</rt></ruby>は<ruby>3階<rt>さんがい</rt></ruby>です。",
+      "hiragana": "きょうしつは さんがいです。",
+      "romaji": "kyoushitsu wa sangai desu.",
+      "vi": "Lớp học ở tầng 3.",
+      "acceptedJp": [
+        "教室は3階です",
+        "教室は三階です",
+        "きょうしつはさんがいです"
+      ],
+      "acceptedVi": [
+        "Lớp học ở tầng 3",
+        "Phòng học ở lầu 3"
+      ],
+      "blocksJp": [
+        "教室は",
+        "3階",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Lớp học",
+        "ở",
+        "tầng 3",
+        "."
+      ],
+      "hints": {
+        "grammar": "Số + 階 (tầng)",
+        "vocab": "教室 (lớp học), 3階 (tầng 3)",
+        "template": "[N] は [Số] 階です。"
+      },
+      "breakdown": [
+        {
+          "token": "教室は",
+          "reading": "きょうしつは",
+          "role": "Chủ đề",
+          "note": "Lớp học"
+        },
+        {
+          "token": "3階",
+          "reading": "さんがい",
+          "role": "Tầng",
+          "note": "Số 3 biến âm thành がい"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Tầng 3 đọc là さんがい (sangai), không phải さんかい."
+    },
+    {
+      "id": "s_l03_11",
+      "lesson": 3,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "お国はどちらですか",
+      "kanjiIds": [
+        "017"
+      ],
+      "jp": "お国はどちらですか。",
+      "jpWithRuby": "お<ruby>国<rt>くに</rt></ruby>はどちらですか。",
+      "hiragana": "おくには どちらですか。",
+      "romaji": "okuni wa dochira desu ka.",
+      "vi": "Bạn đến từ nước nào?",
+      "acceptedJp": [
+        "お国はどちらですか",
+        "おくにはどちらですか"
+      ],
+      "acceptedVi": [
+        "Bạn đến từ nước nào?",
+        "Quốc tịch của bạn là gì?",
+        "Nước của bạn ở đâu?"
+      ],
+      "blocksJp": [
+        "お国は",
+        "どちら",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Nước của bạn",
+        "là",
+        "nước nào",
+        "?"
+      ],
+      "hints": {
+        "grammar": "お国は どちらですか (lịch sự)",
+        "vocab": "国 (đất nước), どちら (phía nào/đâu)",
+        "template": "お国は どちらですか。"
+      },
+      "breakdown": [
+        {
+          "token": "お国は",
+          "reading": "おくには",
+          "role": "Chủ đề",
+          "note": "お lịch sự + 国(017)"
+        },
+        {
+          "token": "どちら",
+          "reading": "どちら",
+          "role": "Từ hỏi lịch sự",
+          "note": "Thay cho どこ"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "Không tự thêm お vào trước 国 khi nói về nước mình."
+    },
+    {
+      "id": "s_l03_12",
+      "lesson": 3,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "Đếm tầng / giá tiền",
+      "kanjiIds": [
+        "027",
+        "028",
+        "033"
+      ],
+      "jp": "この辞書は2,500円です。",
+      "jpWithRuby": "この<ruby>辞書<rt>じしょ</rt></ruby>は<ruby>2,500円<rt>にせんごひゃくえん</rt></ruby>です。",
+      "hiragana": "このじしょは にせんごひゃくえんです。",
+      "romaji": "kono jisho wa nisengohyaku en desu.",
+      "vi": "Quyển từ điển này giá 2.500 Yên.",
+      "acceptedJp": [
+        "この辞書は2500円です",
+        "この辞書は2,500円です",
+        "このじしょはにせんごひゃくえんです"
+      ],
+      "acceptedVi": [
+        "Quyển từ điển này giá 2.500 Yên",
+        "Từ điển này 2500 Yên"
+      ],
+      "blocksJp": [
+        "この",
+        "辞書は",
+        "2,500円",
+        "です",
+        "。"
+      ],
+      "blocksVi": [
+        "Quyển từ điển này",
+        "giá",
+        "2.500 Yên",
+        "."
+      ],
+      "hints": {
+        "grammar": "Số lớn + 円です",
+        "vocab": "辞書 (từ điển), 2,500円 (2.500 Yên)",
+        "template": "この [Vật] は [Giá] 円です。"
+      },
+      "breakdown": [
+        {
+          "token": "この",
+          "reading": "この",
+          "role": "Chỉ định",
+          "note": "Đi kèm danh từ"
+        },
+        {
+          "token": "辞書は",
+          "reading": "じしょは",
+          "role": "Chủ đề",
+          "note": "Từ điển"
+        },
+        {
+          "token": "2,500円",
+          "reading": "にせんごひゃくえん",
+          "role": "Giá tiền",
+          "note": "にせん + ごひゃく + えん"
+        },
+        {
+          "token": "です",
+          "reading": "です",
+          "role": "Đuôi câu",
+          "note": "Khẳng định"
+        }
+      ],
+      "commonMistake": "Chú ý biến âm của 百 ở 300 (さんびゃく), 600 (ろっぴゃく), 800 (はっぴゃく); 500 đọc bình thường ごひゃく."
+    }
+  ]
+}

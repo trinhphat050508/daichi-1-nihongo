@@ -1,0 +1,865 @@
+{
+  "id": "lesson-10",
+  "lesson": 10,
+  "title": "Bài 10 (第10課): Động từ 4 — Đối tượng tiếp nhận & đưa hành động (に)",
+  "count": 12,
+  "items": [
+    {
+      "id": "s_l10_01",
+      "lesson": 10,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 に N2 を あげます",
+      "kanjiIds": [
+        "018",
+        "014"
+      ],
+      "jp": "私は山田さんに本をあげました。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>山田<rt>やまだ</rt></ruby>さんに<ruby>本<rt>ほん</rt></ruby>をあげました。",
+      "hiragana": "わたしは やまださんに ほんを あげました。",
+      "romaji": "watashi wa yamada-san ni hon o agemashita.",
+      "vi": "Tôi đã tặng sách cho anh/chị Yamada.",
+      "acceptedJp": [
+        "私は山田さんに本をあげました",
+        "わたしはやまださんにほんをあげました"
+      ],
+      "acceptedVi": [
+        "Tôi đã tặng sách cho anh Yamada",
+        "Tôi đã tặng sách cho chị Yamada",
+        "Tôi đã đưa sách cho anh/chị Yamada"
+      ],
+      "blocksJp": [
+        "私は",
+        "山田さんに",
+        "本を",
+        "あげました",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi đã tặng",
+        "sách",
+        "cho anh/chị Yamada",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Người nhận] に [Vật] を あげます",
+        "vocab": "あげます (tặng/đưa)",
+        "template": "私は [Người] に [Vật] を あげました。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Người cho",
+          "note": "Chủ đề"
+        },
+        {
+          "token": "山田さんに",
+          "reading": "やまださんに",
+          "role": "Người nhận",
+          "note": "Dùng に"
+        },
+        {
+          "token": "本を",
+          "reading": "ほんを",
+          "role": "Vật tặng",
+          "note": "Dùng を"
+        },
+        {
+          "token": "あげました",
+          "reading": "あげました",
+          "role": "Quá khứ",
+          "note": "Đã tặng"
+        }
+      ],
+      "commonMistake": "Người NHẬN luôn gắn trợ từ に."
+    },
+    {
+      "id": "s_l10_02",
+      "lesson": 10,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 に N2 を もらいます",
+      "kanjiIds": [
+        "018",
+        "016",
+        "045"
+      ],
+      "jp": "私は田中さんにお土産をもらいました。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>田中<rt>たなか</rt></ruby>さんにお<ruby>土産<rt>みやげ</rt></ruby>をもらいました。",
+      "hiragana": "わたしは たなかさんに おみやげを もらいました。",
+      "romaji": "watashi wa tanaka-san ni omiyage o moraimashita.",
+      "vi": "Tôi đã nhận quà lưu niệm từ anh/chị Tanaka.",
+      "acceptedJp": [
+        "私は田中さんにお土産をもらいました",
+        "わたしはたなかさんにおみやげをもらいました"
+      ],
+      "acceptedVi": [
+        "Tôi đã nhận quà lưu niệm từ anh Tanaka",
+        "Tôi đã nhận quà từ anh/chị Tanaka"
+      ],
+      "blocksJp": [
+        "私は",
+        "田中さんに",
+        "お土産を",
+        "もらいました",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi đã nhận",
+        "quà lưu niệm",
+        "từ anh/chị Tanaka",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Người cho] に [Vật] を もらいます",
+        "vocab": "お土産 (quà lưu niệm), もらいます (nhận)",
+        "template": "私は [Người] に お土産を もらいました。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Người nhận",
+          "note": "Chủ đề"
+        },
+        {
+          "token": "田中さんに",
+          "reading": "たなかさんに",
+          "role": "Người cho",
+          "note": "Có thể dùng に hoặc から"
+        },
+        {
+          "token": "お土産を",
+          "reading": "おみやげを",
+          "role": "Vật nhận",
+          "note": "Đọc đặc biệt おみやげ"
+        },
+        {
+          "token": "もらいました",
+          "reading": "もらいました",
+          "role": "Quá khứ",
+          "note": "Đã nhận"
+        }
+      ],
+      "commonMistake": "お土産 đọc đặc biệt là おみやげ (omiyage), không đọc theo âm từng chữ."
+    },
+    {
+      "id": "s_l10_03",
+      "lesson": 10,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 に N2 を 教えます",
+      "kanjiIds": [
+        "020",
+        "021",
+        "022",
+        "013",
+        "014",
+        "038"
+      ],
+      "jp": "先生は学生に日本語を教えます。",
+      "jpWithRuby": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えます。",
+      "hiragana": "せんせいは がくせいに にほんごを おしえます。",
+      "romaji": "sensei wa gakusei ni nihongo o oshiemasu.",
+      "vi": "Giáo viên dạy tiếng Nhật cho học sinh.",
+      "acceptedJp": [
+        "先生は学生に日本語を教えます",
+        "せんせいはがくせいににほんごをおしえます"
+      ],
+      "acceptedVi": [
+        "Giáo viên dạy tiếng Nhật cho học sinh",
+        "Thầy/cô dạy tiếng Nhật cho sinh viên"
+      ],
+      "blocksJp": [
+        "先生は",
+        "学生に",
+        "日本語を",
+        "教えます",
+        "。"
+      ],
+      "blocksVi": [
+        "Giáo viên",
+        "dạy tiếng Nhật",
+        "cho học sinh",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Người dạy] は [Người học] に [Môn] を 教えます",
+        "vocab": "教えます (dạy/chỉ)",
+        "template": "先生は 学生に [Môn] を 教えます。"
+      },
+      "breakdown": [
+        {
+          "token": "先生は",
+          "reading": "せんせいは",
+          "role": "Người dạy",
+          "note": "Chủ đề"
+        },
+        {
+          "token": "学生に",
+          "reading": "がくせいに",
+          "role": "Người tiếp nhận",
+          "note": "Dùng に"
+        },
+        {
+          "token": "日本語を",
+          "reading": "にほんごを",
+          "role": "Nội dung dạy",
+          "note": "Dùng を"
+        },
+        {
+          "token": "教えます",
+          "reading": "おしえます",
+          "role": "Động từ",
+          "note": "Kanji 038"
+        }
+      ],
+      "commonMistake": "Chữ 教 trong 教えます đọc âm Kun là おしえます."
+    },
+    {
+      "id": "s_l10_04",
+      "lesson": 10,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 に N2 を 貸します",
+      "kanjiIds": [
+        "027",
+        "028"
+      ],
+      "jp": "友達に辞書を貸しました。",
+      "jpWithRuby": "<ruby>友達<rt>ともだち</rt></ruby>に<ruby>辞書<rt>じしょ</rt></ruby>を<ruby>貸<rt>か</rt></ruby>しました。",
+      "hiragana": "ともだちに じしょを かしました。",
+      "romaji": "tomodachi ni jisho o kashimashita.",
+      "vi": "Tôi đã cho bạn mượn từ điển.",
+      "acceptedJp": [
+        "友達に辞書を貸しました",
+        "ともだちにじしょをかしました"
+      ],
+      "acceptedVi": [
+        "Tôi đã cho bạn mượn từ điển",
+        "Mình cho bạn mượn từ điển"
+      ],
+      "blocksJp": [
+        "友達に",
+        "辞書を",
+        "貸しました",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi đã cho bạn",
+        "mượn từ điển",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Người] に [Vật] を 貸します",
+        "vocab": "貸します (cho mượn)",
+        "template": "友達に [Vật] を 貸しました。"
+      },
+      "breakdown": [
+        {
+          "token": "友達に",
+          "reading": "ともだちに",
+          "role": "Người mượn",
+          "note": "Dùng に"
+        },
+        {
+          "token": "辞書を",
+          "reading": "じしょを",
+          "role": "Vật cho mượn",
+          "note": "Dùng を"
+        },
+        {
+          "token": "貸しました",
+          "reading": "かしました",
+          "role": "Quá khứ",
+          "note": "Đã cho mượn"
+        }
+      ],
+      "commonMistake": "Đừng nhầm 貸します (cho mượn) với 借ります (mượn)."
+    },
+    {
+      "id": "s_l10_05",
+      "lesson": 10,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "N1 で N2 を 借ります",
+      "kanjiIds": [
+        "028",
+        "014"
+      ],
+      "jp": "私は図書館で本を借ります。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>借<rt>か</rt></ruby>ります。",
+      "hiragana": "わたしは としょかんで ほんを かります。",
+      "romaji": "watashi wa toshokan de hon o karimasu.",
+      "vi": "Tôi mượn sách ở thư viện.",
+      "acceptedJp": [
+        "私は図書館で本を借ります",
+        "わたしはとしょかんでほんをかります",
+        "図書館で本を借ります"
+      ],
+      "acceptedVi": [
+        "Tôi mượn sách ở thư viện",
+        "Tôi mượn sách tại thư viện"
+      ],
+      "blocksJp": [
+        "私は",
+        "図書館で",
+        "本を",
+        "借ります",
+        "。"
+      ],
+      "blocksVi": [
+        "Tôi",
+        "mượn sách",
+        "ở thư viện",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Nơi] で [Vật] を 借ります",
+        "vocab": "図書館 (thư viện), 借ります (mượn)",
+        "template": "図書館で 本を 借ります。"
+      },
+      "breakdown": [
+        {
+          "token": "私は",
+          "reading": "わたしは",
+          "role": "Chủ đề",
+          "note": "Người nói"
+        },
+        {
+          "token": "図書館で",
+          "reading": "としょかんで",
+          "role": "Địa điểm",
+          "note": "Hành động tại thư viện"
+        },
+        {
+          "token": "本を",
+          "reading": "ほんを",
+          "role": "Vật mượn",
+          "note": "Sách"
+        },
+        {
+          "token": "借ります",
+          "reading": "かります",
+          "role": "Động từ",
+          "note": "Mượn"
+        }
+      ],
+      "commonMistake": "Khi mượn của một tổ chức (như thư viện), dùng から hoặc で thay vì に."
+    },
+    {
+      "id": "s_l10_06",
+      "lesson": 10,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "もう 〜 ましたか",
+      "kanjiIds": [
+        "029",
+        "030",
+        "028"
+      ],
+      "jp": "もう手紙を書きましたか。",
+      "jpWithRuby": "もう<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きましたか。",
+      "hiragana": "もう てがみを かきましたか。",
+      "romaji": "mou tegami o kakimashita ka.",
+      "vi": "Bạn đã viết thư rồi chưa?",
+      "acceptedJp": [
+        "もう手紙を書きましたか",
+        "もうてがみをかきましたか"
+      ],
+      "acceptedVi": [
+        "Bạn đã viết thư chưa?",
+        "Bạn viết thư rồi à?"
+      ],
+      "blocksJp": [
+        "もう",
+        "手紙を",
+        "書きましたか",
+        "。"
+      ],
+      "blocksVi": [
+        "Bạn đã viết thư",
+        "rồi chưa",
+        "?"
+      ],
+      "hints": {
+        "grammar": "もう V ましたか (đã ~ chưa?)",
+        "vocab": "もう (rồi), 手紙 (thư), 書きました (đã viết)",
+        "template": "もう [N] を [V] ましたか。"
+      },
+      "breakdown": [
+        {
+          "token": "もう",
+          "reading": "もう",
+          "role": "Phó từ",
+          "note": "Đã (rồi)"
+        },
+        {
+          "token": "手紙を",
+          "reading": "てがみを",
+          "role": "Tân ngữ",
+          "note": "Thư"
+        },
+        {
+          "token": "書きましたか",
+          "reading": "かきましたか",
+          "role": "Quá khứ nghi vấn",
+          "note": "Đã viết chưa?"
+        }
+      ],
+      "commonMistake": "Nếu chưa làm thì trả lời: いいえ、まだです (Không, chưa)."
+    },
+    {
+      "id": "s_l10_07",
+      "lesson": 10,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "いいえ、まだです",
+      "kanjiIds": [
+        "051",
+        "049",
+        "028"
+      ],
+      "jp": "いいえ、まだです。今晩書きます。",
+      "jpWithRuby": "いいえ、まだです。<ruby>今晩<rt>こんばん</rt></ruby><ruby>書<rt>か</rt></ruby>きます。",
+      "hiragana": "いいえ、まだです。こんばん かきます。",
+      "romaji": "iie, mada desu. konban kakimasu.",
+      "vi": "Chưa ạ. Tối nay tôi sẽ viết.",
+      "acceptedJp": [
+        "いいえ、まだです。今晩書きます",
+        "いいえまだですこんばんかきます"
+      ],
+      "acceptedVi": [
+        "Chưa. Tối nay tôi sẽ viết.",
+        "Không, chưa ạ. Tối nay mình sẽ viết."
+      ],
+      "blocksJp": [
+        "いいえ、",
+        "まだです。",
+        "今晩",
+        "書きます",
+        "。"
+      ],
+      "blocksVi": [
+        "Chưa ạ.",
+        "Tối nay",
+        "tôi sẽ viết",
+        "."
+      ],
+      "hints": {
+        "grammar": "いいえ、まだです (trả lời chưa)",
+        "vocab": "まだ (chưa), 今晩 (tối nay)",
+        "template": "いいえ、まだです。今晩 [V] ます。"
+      },
+      "breakdown": [
+        {
+          "token": "いいえ、",
+          "reading": "いいえ、",
+          "role": "Phủ định",
+          "note": "Không"
+        },
+        {
+          "token": "まだです。",
+          "reading": "まだです。",
+          "role": "Chưa hoàn thành",
+          "note": "Chưa làm"
+        },
+        {
+          "token": "今晩",
+          "reading": "こんばん",
+          "role": "Thời gian",
+          "note": "今(051)+晩(049)"
+        },
+        {
+          "token": "書きます",
+          "reading": "かきます",
+          "role": "Động từ",
+          "note": "Sẽ viết"
+        }
+      ],
+      "commonMistake": "Không trả lời いいえ、書きませんでした cho câu hỏi もう〜ましたか."
+    },
+    {
+      "id": "s_l10_08",
+      "lesson": 10,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "family"
+      ],
+      "grammarPattern": "妻 / 夫",
+      "kanjiIds": [],
+      "jp": "私の妻は花が好きです。",
+      "jpWithRuby": "<ruby>私<rt>わたし</rt></ruby>の<ruby>妻<rt>つま</rt></ruby>は<ruby>花<rt>はな</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。",
+      "hiragana": "わたしの つまは はなが すきです。",
+      "romaji": "watashi no tsuma wa hana ga suki desu.",
+      "vi": "Vợ tôi thích hoa.",
+      "acceptedJp": [
+        "私の妻は花が好きです",
+        "わたしのつまははながすきです",
+        "妻は花が好きです"
+      ],
+      "acceptedVi": [
+        "Vợ tôi thích hoa",
+        "Bà xã tôi thích hoa"
+      ],
+      "blocksJp": [
+        "私の",
+        "妻は",
+        "花が",
+        "好きです",
+        "。"
+      ],
+      "blocksVi": [
+        "Vợ tôi",
+        "thích hoa",
+        "."
+      ],
+      "hints": {
+        "grammar": "Xưng hô vợ mình: 妻",
+        "vocab": "妻 (vợ tôi), 花 (hoa)",
+        "template": "私の妻は [N] が 好きです。"
+      },
+      "breakdown": [
+        {
+          "token": "私の",
+          "reading": "わたしの",
+          "role": "Sở hữu",
+          "note": "Của tôi"
+        },
+        {
+          "token": "妻は",
+          "reading": "つまは",
+          "role": "Chủ đề",
+          "note": "Vợ mình"
+        },
+        {
+          "token": "花が",
+          "reading": "はなが",
+          "role": "Bổ ngữ",
+          "note": "Dùng が"
+        },
+        {
+          "token": "好きです",
+          "reading": "すきです",
+          "role": "Tính từ な",
+          "note": "Thích"
+        }
+      ],
+      "commonMistake": "Nói về vợ MÌNH dùng 妻 (つま); nói về vợ NGƯỜI KHÁC dùng 奥さん (おくさん)."
+    },
+    {
+      "id": "s_l10_09",
+      "lesson": 10,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "family",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "ご主人",
+      "kanjiIds": [
+        "015",
+        "034",
+        "035"
+      ],
+      "jp": "ご主人は会社員ですか。",
+      "jpWithRuby": "ご<ruby>主人<rt>しゅじん</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>ですか。",
+      "hiragana": "ごしゅじんは かいしゃいんですか。",
+      "romaji": "goshujin wa kaishain desu ka.",
+      "vi": "Chồng chị là nhân viên công ty phải không?",
+      "acceptedJp": [
+        "ご主人は会社員ですか",
+        "ごしゅじんはかいしゃいんですか"
+      ],
+      "acceptedVi": [
+        "Chồng chị là nhân viên công ty phải không?",
+        "Chồng bạn có phải là nhân viên công ty không?"
+      ],
+      "blocksJp": [
+        "ご主人は",
+        "会社員",
+        "ですか",
+        "。"
+      ],
+      "blocksVi": [
+        "Chồng chị",
+        "có phải là",
+        "nhân viên công ty",
+        "không?"
+      ],
+      "hints": {
+        "grammar": "Xưng hô chồng người khác: ご主人",
+        "vocab": "ご主人 (chồng người khác)",
+        "template": "ご主人は [Nghề] ですか。"
+      },
+      "breakdown": [
+        {
+          "token": "ご主人は",
+          "reading": "ごしゅじんは",
+          "role": "Chủ đề",
+          "note": "Chồng người khác"
+        },
+        {
+          "token": "会社員",
+          "reading": "かいしゃいん",
+          "role": "Nghề",
+          "note": "Nhân viên công ty"
+        },
+        {
+          "token": "ですか",
+          "reading": "ですか",
+          "role": "Nghi vấn",
+          "note": "Hỏi"
+        }
+      ],
+      "commonMistake": "Nói về chồng MÌNH dùng 夫 (おっと) hoặc 主人, không thêm ご."
+    },
+    {
+      "id": "s_l10_10",
+      "lesson": 10,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "会います",
+      "kanjiIds": [
+        "051",
+        "050",
+        "018",
+        "016",
+        "034"
+      ],
+      "jp": "今夜、田中さんに会います。",
+      "jpWithRuby": "<ruby>今夜<rt>こんや</rt></ruby>、<ruby>田中<rt>たなか</rt></ruby>さんに<ruby>会<rt>あ</rt></ruby>います。",
+      "hiragana": "こんや、たなかさんに あいます。",
+      "romaji": "konya, tanaka-san ni aimasu.",
+      "vi": "Tối nay tôi gặp anh/chị Tanaka.",
+      "acceptedJp": [
+        "今夜、田中さんに会います",
+        "こんやたなかさんにあいます"
+      ],
+      "acceptedVi": [
+        "Tối nay tôi gặp anh Tanaka",
+        "Đêm nay tôi sẽ gặp anh/chị Tanaka"
+      ],
+      "blocksJp": [
+        "今夜、",
+        "田中さんに",
+        "会います",
+        "。"
+      ],
+      "blocksVi": [
+        "Tối nay,",
+        "tôi gặp",
+        "anh/chị Tanaka",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Người] に 会います (gặp ai đó)",
+        "vocab": "今夜 (tối nay/đêm nay), 会います (gặp)",
+        "template": "今夜、[Người] に 会います。"
+      },
+      "breakdown": [
+        {
+          "token": "今夜、",
+          "reading": "こんや、",
+          "role": "Thời gian",
+          "note": "今(051)+夜(050)"
+        },
+        {
+          "token": "田中さんに",
+          "reading": "たなかさんに",
+          "role": "Đối tượng",
+          "note": "Dùng に"
+        },
+        {
+          "token": "会います",
+          "reading": "あいます",
+          "role": "Động từ",
+          "note": "会(034)"
+        }
+      ],
+      "commonMistake": "Trước 会います dùng trợ từ に (không dùng を)."
+    },
+    {
+      "id": "s_l10_11",
+      "lesson": 10,
+      "difficulty": 1,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "〜 に 送ります",
+      "kanjiIds": [
+        "013"
+      ],
+      "jp": "母の日に母に花を送ります。",
+      "jpWithRuby": "<ruby>母<rt>はは</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>母<rt>はは</rt></ruby>に<ruby>花<rt>はな</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ります。",
+      "hiragana": "ははのひに ははに はなを おくります。",
+      "romaji": "haha no hi ni haha ni hana o okurimasu.",
+      "vi": "Vào Ngày của Mẹ tôi gửi hoa cho mẹ.",
+      "acceptedJp": [
+        "母の日に母に花を送ります",
+        "ははのひにははにはなをおくります"
+      ],
+      "acceptedVi": [
+        "Vào Ngày của Mẹ tôi gửi hoa cho mẹ",
+        "Ngày của Mẹ tôi tặng/gửi hoa cho mẹ"
+      ],
+      "blocksJp": [
+        "母の日に",
+        "母に",
+        "花を",
+        "送ります",
+        "。"
+      ],
+      "blocksVi": [
+        "Vào Ngày của Mẹ",
+        "tôi gửi hoa",
+        "cho mẹ",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Ngày] に [Người] に [Vật] を 送ります",
+        "vocab": "母の日 (Ngày của Mẹ), 母 (mẹ tôi), 送ります (gửi)",
+        "template": "母の日に 母に 花を 送ります。"
+      },
+      "breakdown": [
+        {
+          "token": "母の日に",
+          "reading": "ははのひに",
+          "role": "Ngày lễ",
+          "note": "母 + の + 日(013)"
+        },
+        {
+          "token": "母に",
+          "reading": "ははに",
+          "role": "Người nhận",
+          "note": "Mẹ mình = はは"
+        },
+        {
+          "token": "花を",
+          "reading": "はなを",
+          "role": "Vật gửi",
+          "note": "Hoa"
+        },
+        {
+          "token": "送ります",
+          "reading": "おくります",
+          "role": "Động từ",
+          "note": "Gửi"
+        }
+      ],
+      "commonMistake": "Nhớ 日 trong 母の日 đọc là ひ (hi)."
+    },
+    {
+      "id": "s_l10_12",
+      "lesson": 10,
+      "difficulty": 2,
+      "tags": [
+        "grammar",
+        "important_vocab",
+        "kanji_007_054"
+      ],
+      "grammarPattern": "かけます / 電話",
+      "kanjiIds": [
+        "054",
+        "034",
+        "035"
+      ],
+      "jp": "後で会社に電話をかけます。",
+      "jpWithRuby": "<ruby>後<rt>あと</rt></ruby>で<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>をかけます。",
+      "hiragana": "あとで かいしゃに でんわを かけます。",
+      "romaji": "ato de kaisha ni denwa o kakemasu.",
+      "vi": "Lát nữa tôi sẽ gọi điện thoại cho công ty.",
+      "acceptedJp": [
+        "後で会社に電話をかけます",
+        "あとでかいしゃにでんわをかけます"
+      ],
+      "acceptedVi": [
+        "Lát nữa tôi gọi điện cho công ty",
+        "Chốc nữa tôi sẽ gọi điện thoại đến công ty"
+      ],
+      "blocksJp": [
+        "後で",
+        "会社に",
+        "電話を",
+        "かけます",
+        "。"
+      ],
+      "blocksVi": [
+        "Lát nữa",
+        "tôi sẽ gọi điện",
+        "cho công ty",
+        "."
+      ],
+      "hints": {
+        "grammar": "[Đối tượng] に 電話をかけます",
+        "vocab": "後で (lát nữa), 会社 (công ty), 電話をかけます (gọi điện)",
+        "template": "後で [Nơi/Người] に 電話をかけます。"
+      },
+      "breakdown": [
+        {
+          "token": "後で",
+          "reading": "あとで",
+          "role": "Thời gian",
+          "note": "Lát nữa"
+        },
+        {
+          "token": "会社に",
+          "reading": "かいしゃに",
+          "role": "Đích nhận",
+          "note": "Dùng に"
+        },
+        {
+          "token": "電話を",
+          "reading": "でんわを",
+          "role": "Tân ngữ",
+          "note": "Điện thoại"
+        },
+        {
+          "token": "かけます",
+          "reading": "かけます",
+          "role": "Động từ",
+          "note": "Gọi"
+        }
+      ],
+      "commonMistake": "Gọi điện luôn dùng động từ かけます (cụm 電話をかけます)."
+    }
+  ]
+}

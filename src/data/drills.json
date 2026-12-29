@@ -1,0 +1,666 @@
+{
+  "particles": [
+    {
+      "id": "dp-01",
+      "lesson": 1,
+      "promptRuby": "わたし [ ___ ] <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。",
+      "vi": "Tôi là sinh viên.",
+      "options": [
+        "は",
+        "を",
+        "に",
+        "で"
+      ],
+      "answer": "は",
+      "explanation": "Trợ từ は (đọc là wa) dùng để đánh dấu chủ đề của câu danh từ N1 は N2 です (Bài 1)."
+    },
+    {
+      "id": "dp-02",
+      "lesson": 1,
+      "promptRuby": "リンさんは <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。キムさん [ ___ ] <ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。",
+      "vi": "Lin là sinh viên. Kim cũng là sinh viên.",
+      "options": [
+        "も",
+        "は",
+        "の",
+        "と"
+      ],
+      "answer": "も",
+      "explanation": "Trợ từ も ('cũng') thay thế cho は khi thông tin vị ngữ giống với chủ đề đã nêu trước đó (Bài 1)."
+    },
+    {
+      "id": "dp-03",
+      "lesson": 2,
+      "promptRuby": "それは わたし [ ___ ] <ruby>本<rt>ほん</rt></ruby>です。",
+      "vi": "Đó là quyển sách của tôi.",
+      "options": [
+        "の",
+        "は",
+        "が",
+        "に"
+      ],
+      "answer": "の",
+      "explanation": "Trợ từ の nối hai danh từ để biểu thị sự sở hữu ('của tôi') (Bài 2)."
+    },
+    {
+      "id": "dp-04",
+      "lesson": 4,
+      "promptRuby": "わたしは <ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> パン [ ___ ] <ruby>食<rt>た</rt></ruby>べます。",
+      "vi": "Mỗi sáng tôi ăn bánh mì.",
+      "options": [
+        "を",
+        "が",
+        "で",
+        "に"
+      ],
+      "answer": "を",
+      "explanation": "Trợ từ を (đọc là o) đánh dấu tân ngữ trực tiếp của hành động 'ăn bánh mì' (Bài 4)."
+    },
+    {
+      "id": "dp-05",
+      "lesson": 4,
+      "promptRuby": "コンビニ [ ___ ] コーヒーを <ruby>買<rt>か</rt></ruby>います。",
+      "vi": "Tôi mua cà phê ở cửa hàng tiện lợi.",
+      "options": [
+        "で",
+        "に",
+        "へ",
+        "を"
+      ],
+      "answer": "で",
+      "explanation": "Trợ từ で dùng để chỉ địa điểm diễn ra hành động (mua hàng tại cửa hàng tiện lợi) (Bài 4)."
+    },
+    {
+      "id": "dp-06",
+      "lesson": 4,
+      "promptRuby": "パン [ ___ ] <ruby>野<rt>や</rt></ruby><ruby>菜<rt>さい</rt></ruby>を <ruby>食<rt>た</rt></ruby>べます。",
+      "vi": "Tôi ăn bánh mì và rau.",
+      "options": [
+        "と",
+        "や",
+        "で",
+        "の"
+      ],
+      "answer": "と",
+      "explanation": "Trợ từ と nối và liệt kê đầy đủ hai danh từ ('bánh mì và rau') (Bài 4)."
+    },
+    {
+      "id": "dp-07",
+      "lesson": 4,
+      "promptRuby": "<ruby>今<rt>け</rt></ruby><ruby>朝<rt>さ</rt></ruby>は <ruby>何<rt>なに</rt></ruby> [ ___ ] <ruby>食<rt>た</rt></ruby>べませんでした。",
+      "vi": "Sáng nay tôi không ăn gì cả.",
+      "options": [
+        "も",
+        "を",
+        "が",
+        "は"
+      ],
+      "answer": "も",
+      "explanation": "Từ để hỏi 何 + も + động từ phủ định biểu thị sự phủ định hoàn toàn ('không ... gì cả') (Bài 4)."
+    },
+    {
+      "id": "dp-08",
+      "lesson": 5,
+      "promptRuby": "<ruby>毎<rt>まい</rt></ruby><ruby>朝<rt>あさ</rt></ruby> 7<ruby>時<rt>じ</rt></ruby><ruby>半<rt>はん</rt></ruby> [ ___ ] <ruby>起<rt>お</rt></ruby>きます。",
+      "vi": "Mỗi sáng tôi thức dậy vào lúc 7 giờ rưỡi.",
+      "options": [
+        "に",
+        "で",
+        "から",
+        "へ"
+      ],
+      "answer": "に",
+      "explanation": "Trợ từ に đánh dấu thời điểm cụ thể có con số (7 giờ rưỡi) mà hành động xảy ra (Bài 5)."
+    },
+    {
+      "id": "dp-09",
+      "lesson": 5,
+      "promptRuby": "<ruby>月<rt>げつ</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby> [ ___ ] <ruby>金<rt>きん</rt></ruby><ruby>曜<rt>よう</rt></ruby><ruby>日<rt>び</rt></ruby>まで <ruby>勉<rt>べん</rt></ruby><ruby>強<rt>きょう</rt></ruby>します。",
+      "vi": "Tôi học từ thứ Hai đến thứ Sáu.",
+      "options": [
+        "から",
+        "まで",
+        "より",
+        "に"
+      ],
+      "answer": "から",
+      "explanation": "N1 から N2 まで diễn tả khoảng thời gian 'từ N1 đến N2' (Bài 5)."
+    },
+    {
+      "id": "dp-10",
+      "lesson": 5,
+      "promptRuby": "9<ruby>時<rt>じ</rt></ruby>から 5<ruby>時<rt>じ</rt></ruby> [ ___ ] <ruby>働<rt>はたら</rt></ruby>きます。",
+      "vi": "Tôi làm việc từ 9 giờ đến 5 giờ.",
+      "options": [
+        "まで",
+        "から",
+        "に",
+        "より"
+      ],
+      "answer": "まで",
+      "explanation": "Trợ từ まで đánh dấu điểm kết thúc của khoảng thời gian ('đến 5 giờ') (Bài 5)."
+    },
+    {
+      "id": "dp-11",
+      "lesson": 6,
+      "promptRuby": "<ruby>来<rt>らい</rt></ruby><ruby>月<rt>げつ</rt></ruby> ロンドン [ ___ ] <ruby>行<rt>い</rt></ruby>きます。",
+      "vi": "Tháng tới tôi sẽ đi Luân Đôn.",
+      "options": [
+        "へ",
+        "で",
+        "を",
+        "から"
+      ],
+      "answer": "へ",
+      "explanation": "Trợ từ へ (đọc là e) chỉ hướng di chuyển cùng 行きます / 来ます / 帰ります (Bài 6)."
+    },
+    {
+      "id": "dp-12",
+      "lesson": 6,
+      "promptRuby": "バス [ ___ ] <ruby>大<rt>たい</rt></ruby><ruby>使<rt>し</rt></ruby><ruby>館<rt>かん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+      "vi": "Tôi đi đến đại sứ quán bằng xe buýt.",
+      "options": [
+        "で",
+        "に",
+        "へ",
+        "と"
+      ],
+      "answer": "で",
+      "explanation": "Trợ từ で chỉ phương tiện di chuyển ('bằng xe buýt'). Lưu ý đi bộ là 歩いて không dùng で (Bài 6)."
+    },
+    {
+      "id": "dp-13",
+      "lesson": 6,
+      "promptRuby": "<ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さん [ ___ ] <ruby>病<rt>びょう</rt></ruby><ruby>院<rt>いん</rt></ruby>へ <ruby>行<rt>い</rt></ruby>きます。",
+      "vi": "Tôi đi bệnh viện cùng anh Tanaka.",
+      "options": [
+        "と",
+        "に",
+        "で",
+        "や"
+      ],
+      "answer": "と",
+      "explanation": "Trợ từ と đặt sau danh từ chỉ người để nói 'làm gì cùng với ai' (Bài 6)."
+    },
+    {
+      "id": "dp-14",
+      "lesson": 8,
+      "promptRuby": "あそこ [ ___ ] スーパーが あります。",
+      "vi": "Ở đằng kia có siêu thị.",
+      "options": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "answer": "に",
+      "explanation": "Trong câu tồn tại (あります / います), địa điểm tồn tại luôn đi với trợ từ に (không dùng で) (Bài 8)."
+    },
+    {
+      "id": "dp-15",
+      "lesson": 8,
+      "promptRuby": "<ruby>町<rt>まち</rt></ruby>に <ruby>古<rt>ふる</rt></ruby>い <ruby>教<rt>きょう</rt></ruby><ruby>会<rt>かい</rt></ruby> [ ___ ] きれいな <ruby>公<rt>こう</rt></ruby><ruby>園<rt>えん</rt></ruby>が あります。",
+      "vi": "Trong thành phố có nhà thờ cũ, công viên đẹp (và nhiều nơi khác nữa).",
+      "options": [
+        "や",
+        "を",
+        "に",
+        "より"
+      ],
+      "answer": "や",
+      "explanation": "Trợ từ や dùng để liệt kê tiêu biểu một vài ví dụ, hàm ý vẫn còn những thứ khác nữa (Bài 8)."
+    },
+    {
+      "id": "dp-16",
+      "lesson": 9,
+      "promptRuby": "わたしは <ruby>映<rt>えい</rt></ruby><ruby>画<rt>が</rt></ruby> [ ___ ] <ruby>好<rt>す</rt></ruby>きです。",
+      "vi": "Tôi thích phim ảnh.",
+      "options": [
+        "が",
+        "を",
+        "に",
+        "で"
+      ],
+      "answer": "が",
+      "explanation": "Bổ ngữ của 好き / 嫌い / 上手 / 下手 luôn dùng trợ từ が, không dùng を (Bài 9)."
+    },
+    {
+      "id": "dp-17",
+      "lesson": 9,
+      "promptRuby": "わたしは <ruby>韓<rt>かん</rt></ruby><ruby>国<rt>こく</rt></ruby><ruby>語<rt>ご</rt></ruby> [ ___ ] <ruby>分<rt>わ</rt></ruby>かります。",
+      "vi": "Tôi hiểu (biết) tiếng Hàn Quốc.",
+      "options": [
+        "が",
+        "を",
+        "で",
+        "と"
+      ],
+      "answer": "が",
+      "explanation": "Động từ 分かります (hiểu) luôn đi với trợ từ が đánh dấu đối tượng (Bài 9)."
+    },
+    {
+      "id": "dp-18",
+      "lesson": 9,
+      "promptRuby": "<ruby>簡<rt>かん</rt></ruby><ruby>単<rt>たん</rt></ruby>です [ ___ ]、<ruby>分<rt>わ</rt></ruby>かります。",
+      "vi": "Vì đơn giản nên tôi hiểu.",
+      "options": [
+        "から",
+        "まで",
+        "より",
+        "が"
+      ],
+      "answer": "から",
+      "explanation": "S1 から、S2 diễn tả quan hệ nguyên nhân – kết quả ('vì ... nên ...') (Bài 9)."
+    },
+    {
+      "id": "dp-19",
+      "lesson": 10,
+      "promptRuby": "わたしは <ruby>友<rt>とも</rt></ruby><ruby>達<rt>だち</rt></ruby> [ ___ ] <ruby>傘<rt>かさ</rt></ruby>を <ruby>貸<rt>か</rt></ruby>しました。",
+      "vi": "Tôi đã cho bạn tôi mượn cái ô.",
+      "options": [
+        "に",
+        "で",
+        "を",
+        "の"
+      ],
+      "answer": "に",
+      "explanation": "Với các động từ cho/nhận (貸します, あげます, 借ります, もらいます...), người nhận hoặc người đưa đi với trợ từ に (Bài 10)."
+    },
+    {
+      "id": "dp-20",
+      "lesson": 10,
+      "promptRuby": "はし [ ___ ] すしを <ruby>食<rt>た</rt></ruby>べます。",
+      "vi": "Tôi ăn sushi bằng đũa.",
+      "options": [
+        "で",
+        "に",
+        "を",
+        "と"
+      ],
+      "answer": "で",
+      "explanation": "Trợ từ で chỉ công cụ, dụng cụ thực hiện hành động ('bằng đũa') (Bài 10)."
+    },
+    {
+      "id": "dp-21",
+      "lesson": 10,
+      "promptRuby": "コーヒーと ケーキ [ ___ ] します。",
+      "vi": "Tôi chọn cà phê và bánh ngọt.",
+      "options": [
+        "に",
+        "を",
+        "で",
+        "が"
+      ],
+      "answer": "に",
+      "explanation": "Mẫu câu N にします dùng khi quyết định chọn một món/phương án (Bài 10)."
+    },
+    {
+      "id": "dp-22",
+      "lesson": 11,
+      "promptRuby": "ソウルは <ruby>東<rt>とう</rt></ruby><ruby>京<rt>きょう</rt></ruby> [ ___ ] <ruby>寒<rt>さむ</rt></ruby>いです。",
+      "vi": "Seoul lạnh hơn Tokyo.",
+      "options": [
+        "より",
+        "から",
+        "まで",
+        "で"
+      ],
+      "answer": "より",
+      "explanation": "N1 は N2 より A là mẫu câu so sánh hơn: 'N1 thì A hơn N2' (Bài 11)."
+    },
+    {
+      "id": "dp-23",
+      "lesson": 11,
+      "promptRuby": "スポーツ [ ___ ] サッカーが いちばん <ruby>好<rt>す</rt></ruby>きです。",
+      "vi": "Trong các môn thể thao tôi thích bóng đá nhất.",
+      "options": [
+        "で",
+        "に",
+        "の",
+        "より"
+      ],
+      "answer": "で",
+      "explanation": "Trong câu so sánh nhất (N1 で N2 が いちばん A), phạm vi so sánh N1 đi với trợ từ で (Bài 11)."
+    },
+    {
+      "id": "dp-24",
+      "lesson": 11,
+      "promptRuby": "<ruby>東<rt>とう</rt></ruby><ruby>京<rt>きょう</rt></ruby>は <ruby>人<rt>ひと</rt></ruby> [ ___ ] <ruby>多<rt>おお</rt></ruby>いです。",
+      "vi": "Tokyo đông người.",
+      "options": [
+        "が",
+        "を",
+        "は",
+        "で"
+      ],
+      "answer": "が",
+      "explanation": "Mẫu N1 は N2 が A mô tả đặc điểm bộ phận/thuộc tính của N1 (Bài 11)."
+    }
+  ],
+  "family": [
+    {
+      "id": "df-01",
+      "lesson": 10,
+      "context": "Nói về CHỒNG CỦA TÔI với đồng nghiệp ở công ty",
+      "promptRuby": "わたしの [ ___ ] は エンジニアです。",
+      "vi": "Chồng tôi là kỹ sư.",
+      "options": [
+        {
+          "ruby": "<ruby>夫<rt>おっと</rt></ruby>",
+          "text": "夫"
+        },
+        {
+          "ruby": "ご<ruby>主<rt>しゅ</rt></ruby><ruby>人<rt>じん</rt></ruby>",
+          "text": "ご主人"
+        },
+        {
+          "ruby": "お<ruby>父<rt>とう</rt></ruby>さん",
+          "text": "お父さん"
+        },
+        {
+          "ruby": "<ruby>父<rt>ちち</rt></ruby>",
+          "text": "父"
+        }
+      ],
+      "answer": "夫",
+      "explanation": "Khi nói về chồng của mình với người ngoài dùng 夫 (おっと). ご主人 chỉ dùng cho chồng của người khác!"
+    },
+    {
+      "id": "df-02",
+      "lesson": 10,
+      "context": "Hỏi về VỢ CỦA ANH KIMURA",
+      "promptRuby": "<ruby>木<rt>き</rt></ruby><ruby>村<rt>むら</rt></ruby>さんの [ ___ ] は お<ruby>元<rt>げん</rt></ruby><ruby>気<rt>き</rt></ruby>ですか。",
+      "vi": "Vợ của anh Kimura có khỏe không?",
+      "options": [
+        {
+          "ruby": "<ruby>奥<rt>おく</rt></ruby>さん",
+          "text": "奥さん"
+        },
+        {
+          "ruby": "<ruby>妻<rt>つま</rt></ruby>",
+          "text": "妻"
+        },
+        {
+          "ruby": "<ruby>母<rt>はは</rt></ruby>",
+          "text": "母"
+        },
+        {
+          "ruby": "<ruby>姉<rt>あね</rt></ruby>",
+          "text": "姉"
+        }
+      ],
+      "answer": "奥さん",
+      "explanation": "Vợ của người khác luôn gọi lịch sự là 奥さん (おくさん). 妻 (つま) chỉ dùng cho vợ của chính mình."
+    },
+    {
+      "id": "df-03",
+      "lesson": 10,
+      "context": "Giới thiệu VỢ CỦA TÔI với bạn mới quen",
+      "promptRuby": "[ ___ ] は <ruby>春<rt>はる</rt></ruby><ruby>江<rt>え</rt></ruby>です。",
+      "vi": "Vợ tôi là Harue.",
+      "options": [
+        {
+          "ruby": "<ruby>妻<rt>つま</rt></ruby>",
+          "text": "妻"
+        },
+        {
+          "ruby": "<ruby>奥<rt>おく</rt></ruby>さん",
+          "text": "奥さん"
+        },
+        {
+          "ruby": "お<ruby>母<rt>かあ</rt></ruby>さん",
+          "text": "お母さん"
+        },
+        {
+          "ruby": "ご<ruby>主<rt>しゅ</rt></ruby><ruby>人<rt>じん</rt></ruby>",
+          "text": "ご主人"
+        }
+      ],
+      "answer": "妻",
+      "explanation": "Khi nói về vợ mình với người ngoài dùng 妻 (つま) — tuyệt đối không dùng 奥さん cho vợ mình."
+    },
+    {
+      "id": "df-04",
+      "lesson": 10,
+      "context": "Hỏi về CHỒNG CỦA CHỊ TANAKA",
+      "promptRuby": "<ruby>田<rt>た</rt></ruby><ruby>中<rt>なか</rt></ruby>さんの [ ___ ] は どんな <ruby>仕<rt>し</rt></ruby><ruby>事<rt>ごと</rt></ruby>ですか。",
+      "vi": "Chồng của chị Tanaka làm công việc gì?",
+      "options": [
+        {
+          "ruby": "ご<ruby>主<rt>しゅ</rt></ruby><ruby>人<rt>じん</rt></ruby>",
+          "text": "ご主人"
+        },
+        {
+          "ruby": "<ruby>夫<rt>おっと</rt></ruby>",
+          "text": "夫"
+        },
+        {
+          "ruby": "<ruby>兄<rt>あに</rt></ruby>",
+          "text": "兄"
+        },
+        {
+          "ruby": "<ruby>父<rt>ちち</rt></ruby>",
+          "text": "父"
+        }
+      ],
+      "answer": "ご主人",
+      "explanation": "Chồng của người khác gọi là ご主人 (ごしゅじん)."
+    },
+    {
+      "id": "df-05",
+      "lesson": 9,
+      "context": "Kể về BỐ CỦA TÔI với giáo viên",
+      "promptRuby": "わたしの [ ___ ] は <ruby>銀<rt>ぎん</rt></ruby><ruby>行<rt>こう</rt></ruby><ruby>員<rt>いん</rt></ruby>です。",
+      "vi": "Bố tôi là nhân viên ngân hàng.",
+      "options": [
+        {
+          "ruby": "<ruby>父<rt>ちち</rt></ruby>",
+          "text": "父"
+        },
+        {
+          "ruby": "お<ruby>父<rt>とう</rt></ruby>さん",
+          "text": "お父さん"
+        },
+        {
+          "ruby": "<ruby>祖<rt>そ</rt></ruby><ruby>父<rt>ふ</rt></ruby>",
+          "text": "祖父"
+        },
+        {
+          "ruby": "<ruby>兄<rt>あに</rt></ruby>",
+          "text": "兄"
+        }
+      ],
+      "answer": "父",
+      "explanation": "Nói về bố mình với người ngoài dùng 父 (ちち). お父さん dùng cho bố người khác (hoặc khi gọi trực tiếp bố mình)."
+    },
+    {
+      "id": "df-06",
+      "lesson": 9,
+      "context": "Hỏi về MẸ CỦA BẠN LIN",
+      "promptRuby": "リンさんの [ ___ ] は <ruby>料<rt>りょう</rt></ruby><ruby>理<rt>り</rt></ruby>が <ruby>上<rt>じょう</rt></ruby><ruby>手<rt>ず</rt></ruby>ですか。",
+      "vi": "Mẹ của bạn Lin có nấu ăn giỏi không?",
+      "options": [
+        {
+          "ruby": "お<ruby>母<rt>かあ</rt></ruby>さん",
+          "text": "お母さん"
+        },
+        {
+          "ruby": "<ruby>母<rt>はは</rt></ruby>",
+          "text": "母"
+        },
+        {
+          "ruby": "お<ruby>姉<rt>ねえ</rt></ruby>さん",
+          "text": "お姉さん"
+        },
+        {
+          "ruby": "<ruby>祖<rt>そ</rt></ruby><ruby>母<rt>ぼ</rt></ruby>",
+          "text": "祖母"
+        }
+      ],
+      "answer": "お母さん",
+      "explanation": "Mẹ của người khác luôn dùng dạng lịch sự お母さん (おかあさん)."
+    },
+    {
+      "id": "df-07",
+      "lesson": 9,
+      "context": "Hỏi số người trong GIA ĐÌNH CỦA NGƯỜI NGHE",
+      "promptRuby": "[ ___ ] は <ruby>何<rt>なん</rt></ruby><ruby>人<rt>にん</rt></ruby>ですか。",
+      "vi": "Gia đình bạn có mấy người?",
+      "options": [
+        {
+          "ruby": "ご<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>",
+          "text": "ご家族"
+        },
+        {
+          "ruby": "<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>",
+          "text": "家族"
+        },
+        {
+          "ruby": "<ruby>両<rt>りょう</rt></ruby><ruby>親<rt>しん</rt></ruby>",
+          "text": "両親"
+        },
+        {
+          "ruby": "<ruby>子<rt>こ</rt></ruby><ruby>供<rt>ども</rt></ruby>",
+          "text": "子供"
+        }
+      ],
+      "answer": "ご家族",
+      "explanation": "Hỏi về gia đình người khác thêm tiền tố kính ngữ ご thành ご家族 (ごかぞく)."
+    },
+    {
+      "id": "df-08",
+      "lesson": 9,
+      "context": "Kể về ANH TRAI CỦA TÔI",
+      "promptRuby": "わたしの [ ___ ] は <ruby>大<rt>だい</rt></ruby><ruby>学<rt>がく</rt></ruby><ruby>生<rt>せい</rt></ruby>です。",
+      "vi": "Anh trai tôi là sinh viên đại học.",
+      "options": [
+        {
+          "ruby": "<ruby>兄<rt>あに</rt></ruby>",
+          "text": "兄"
+        },
+        {
+          "ruby": "お<ruby>兄<rt>にい</rt></ruby>さん",
+          "text": "お兄さん"
+        },
+        {
+          "ruby": "<ruby>弟<rt>おとうと</rt></ruby>",
+          "text": "弟"
+        },
+        {
+          "ruby": "<ruby>姉<rt>あね</rt></ruby>",
+          "text": "姉"
+        }
+      ],
+      "answer": "兄",
+      "explanation": "Nói về anh trai mình với người ngoài dùng 兄 (あに). お兄さん dùng cho anh trai người khác."
+    },
+    {
+      "id": "df-09",
+      "lesson": 9,
+      "context": "Hỏi về CHỊ GÁI CỦA BẠN",
+      "promptRuby": "[ ___ ] は どこに いますか。",
+      "vi": "Chị gái của bạn đang ở đâu?",
+      "options": [
+        {
+          "ruby": "お<ruby>姉<rt>ねえ</rt></ruby>さん",
+          "text": "お姉さん"
+        },
+        {
+          "ruby": "<ruby>姉<rt>あね</rt></ruby>",
+          "text": "姉"
+        },
+        {
+          "ruby": "<ruby>妹<rt>いもうと</rt></ruby>",
+          "text": "妹"
+        },
+        {
+          "ruby": "<ruby>母<rt>はは</rt></ruby>",
+          "text": "母"
+        }
+      ],
+      "answer": "お姉さん",
+      "explanation": "Chị gái của người khác gọi là お姉さん (おねえさん), không dùng 姉."
+    },
+    {
+      "id": "df-10",
+      "lesson": 9,
+      "context": "Hỏi về EM TRAI CỦA BẠN",
+      "promptRuby": "[ ___ ] は <ruby>高<rt>こう</rt></ruby><ruby>校<rt>こう</rt></ruby><ruby>生<rt>せい</rt></ruby>ですか。",
+      "vi": "Em trai của bạn là học sinh cấp 3 phải không?",
+      "options": [
+        {
+          "ruby": "<ruby>弟<rt>おとうと</rt></ruby>さん",
+          "text": "弟さん"
+        },
+        {
+          "ruby": "<ruby>弟<rt>おとうと</rt></ruby>",
+          "text": "弟"
+        },
+        {
+          "ruby": "お<ruby>弟<rt>おとうと</rt></ruby>さん",
+          "text": "お弟さん"
+        },
+        {
+          "ruby": "<ruby>妹<rt>いもうと</rt></ruby>さん",
+          "text": "妹さん"
+        }
+      ],
+      "answer": "弟さん",
+      "explanation": "Em trai người khác chỉ thêm さん thành 弟さん (おとうとさん) — lưu ý KHÔNG có chữ お ở đầu!"
+    },
+    {
+      "id": "df-11",
+      "lesson": 9,
+      "context": "Kể về BỐ MẸ CỦA TÔI",
+      "promptRuby": "わたしの [ ___ ] は ベトナムに います。",
+      "vi": "Bố mẹ tôi đang ở Việt Nam.",
+      "options": [
+        {
+          "ruby": "<ruby>両<rt>りょう</rt></ruby><ruby>親<rt>しん</rt></ruby>",
+          "text": "両親"
+        },
+        {
+          "ruby": "ご<ruby>両<rt>りょう</rt></ruby><ruby>親<rt>しん</rt></ruby>",
+          "text": "ご両親"
+        },
+        {
+          "ruby": "ご<ruby>家<rt>か</rt></ruby><ruby>族<rt>ぞく</rt></ruby>",
+          "text": "ご家族"
+        },
+        {
+          "ruby": "お<ruby>父<rt>とう</rt></ruby>さん",
+          "text": "お父さん"
+        }
+      ],
+      "answer": "両親",
+      "explanation": "Bố mẹ mình dùng 両親 (りょうしん), không gắn ご. ご両親 dùng cho bố mẹ người khác."
+    },
+    {
+      "id": "df-12",
+      "lesson": 9,
+      "context": "Kể về ÔNG CỦA TÔI (Bổ sung)",
+      "promptRuby": "わたしの [ ___ ] は 80<ruby>歳<rt>さい</rt></ruby>です。",
+      "vi": "Ông tôi 80 tuổi.",
+      "options": [
+        {
+          "ruby": "<ruby>祖<rt>そ</rt></ruby><ruby>父<rt>ふ</rt></ruby>",
+          "text": "祖父"
+        },
+        {
+          "ruby": "おじいさん",
+          "text": "おじいさん"
+        },
+        {
+          "ruby": "<ruby>祖<rt>そ</rt></ruby><ruby>母<rt>ぼ</rt></ruby>",
+          "text": "祖母"
+        },
+        {
+          "ruby": "<ruby>父<rt>ちち</rt></ruby>",
+          "text": "父"
+        }
+      ],
+      "answer": "祖父",
+      "explanation": "Ông của mình nói với người ngoài dùng 祖父 (そふ); ông của người khác dùng おじいさん (tránh nhầm おじさん = chú/bác)."
+    }
+  ]
+}
