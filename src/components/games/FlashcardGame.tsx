@@ -14,6 +14,8 @@ import type { VocabItem } from '../../types';
 import { useApp } from '../../context/AppContext';
 import { RubyText } from '../RubyText';
 import { SpeakButton } from '../SpeakButton';
+import { HintPanel } from '../HintPanel';
+import { buildVocabHints } from '../../utils/hints';
 import { shuffleArray } from '../../utils/japanese';
 import { speakJapanese } from '../../utils/speech';
 
@@ -23,10 +25,11 @@ interface FlashcardGameProps {
 }
 
 export const FlashcardGame: React.FC<FlashcardGameProps> = ({ words, onExit }) => {
-  const { progress, markMastered, markReview } = useApp();
+  const { progress, markMastered, markReview, recordUsedHint } = useApp();
   const [deck, setDeck] = useState<VocabItem[]>(() => shuffleArray(words));
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
+  const [hintLevel, setHintLevel] = useState<0 | 1 | 2 | 3>(0);
   const [localFurigana, setLocalFurigana] = useState<boolean>(progress.settings.showFurigana);
   const [viFirst, setViFirst] = useState(false);
   const [sessionMastered, setSessionMastered] = useState<string[]>([]);
@@ -40,18 +43,23 @@ export const FlashcardGame: React.FC<FlashcardGameProps> = ({ words, onExit }) =
   const handleGrade = useCallback(
     (known: boolean) => {
       if (!current) return;
-      if (known) {
+      if (known && hintLevel === 0) {
         markMastered(current.id, true);
         setSessionMastered((prev) => [...prev, current.id]);
+      } else if (known && hintLevel > 0) {
+        recordUsedHint(current.id, true);
+        markReview(current.id, true);
+        setSessionReview((prev) => [...prev, current.id]);
       } else {
         markReview(current.id, true);
         setSessionReview((prev) => [...prev, current.id]);
       }
       setFlipped(false);
+      setHintLevel(0);
       setSwipeDelta(0);
       setIndex((i) => i + 1);
     },
-    [current, markMastered, markReview]
+    [current, hintLevel, markMastered, markReview, recordUsedHint]
   );
 
   // Keyboard shortcuts (Space = flip, ArrowRight = Known, ArrowLeft = Review, ArrowUp = Speak)
@@ -330,6 +338,26 @@ export const FlashcardGame: React.FC<FlashcardGameProps> = ({ words, onExit }) =
           </div>
         </div>
       </div>
+
+      {/* Progressive 3-Level HintPanel */}
+      {(() => {
+        const hintData = buildVocabHints(current, viFirst ? 'vi-jp' : 'jp-vi');
+        return (
+          <HintPanel
+            compact
+            level={hintLevel}
+            steps={hintData.steps}
+            commonMistake={hintData.commonMistake}
+            answered={flipped}
+            onNextHint={() => {
+              setHintLevel((h) => (h < 3 ? ((h + 1) as 1 | 2 | 3) : 3));
+              recordUsedHint(current.id, true);
+            }}
+            onRevealAnswer={() => setFlipped(true)}
+            revealLabel="Lật thẻ xem đáp án"
+          />
+        );
+      })()}
 
       {/* Action Buttons */}
       <div className="grid grid-cols-2 gap-3 pt-1">

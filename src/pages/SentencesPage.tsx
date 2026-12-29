@@ -32,6 +32,7 @@ import type { KanjiItem, SentenceItem } from '../types';
 import { KanjiText, extractUniqueKanji } from '../components/KanjiText';
 import { JapaneseInput } from '../components/JapaneseInput';
 import { SpeakButton } from '../components/SpeakButton';
+import { HintPanel } from '../components/HintPanel';
 import { convertRomajiToKana, katakanaToHiraganaIme } from '../utils/ime';
 import { katakanaToHiragana, shuffleArray, stripVietnameseDiacritics } from '../utils/japanese';
 import { speakJapanese } from '../utils/speech';
@@ -114,6 +115,7 @@ export const SentencesPage: React.FC = () => {
     sentenceReviewSet,
     markSentenceMastered,
     markSentenceReview,
+    recordUsedHint,
     openKanjiModal,
     recordStudyActivity,
   } = useApp();
@@ -284,6 +286,10 @@ export const SentencesPage: React.FC = () => {
     if (ok) {
       setCheckState('correct');
       setSessionCorrect((n) => n + 1);
+      if (hintLevel > 0) {
+        recordUsedHint(current.id, true);
+        markSentenceReview(current.id, true);
+      }
       speakJapanese(current.hiragana || current.jp, progress.settings.speechRate);
     } else {
       setCheckState('wrong');
@@ -293,6 +299,7 @@ export const SentencesPage: React.FC = () => {
   const handleReveal = () => {
     if (!current) return;
     setCheckState('revealed');
+    recordUsedHint(current.id, true);
     markSentenceReview(current.id, true);
     speakJapanese(current.hiragana || current.jp, progress.settings.speechRate);
   };
@@ -1005,13 +1012,40 @@ export const SentencesPage: React.FC = () => {
               </div>
             )}
 
-            {/* Wrong Feedback */}
-            {checkState === 'wrong' && (
-              <div className="rounded-xl border border-rose-300 dark:border-rose-800 bg-rose-50/70 dark:bg-rose-950/30 px-3.5 py-2.5 flex items-center gap-2 text-xs font-bold text-rose-700 dark:text-rose-300">
-                <XCircle size={16} className="shrink-0" />
-                <span>Chưa khớp đáp án chuẩn! Hãy kiểm tra lại trợ từ / chia đuôi câu, mở gợi ý hoặc bấm "Xem đáp án".</span>
-              </div>
-            )}
+            {/* Wrong Feedback — highlight exact mismatched block/token instead of generic message */}
+            {checkState === 'wrong' && (() => {
+              const expectedBlocks = blockLang === 'jp' ? current.blocksJp : current.blocksVi;
+              let mismatchDetail = 'Kiểm tra lại trợ từ, thứ tự từ hoặc cách chia đuôi câu.';
+              if (mode === 'blocks' && selectedBlocks.length > 0) {
+                const firstBadIdx = selectedBlocks.findIndex(
+                  (b, i) => b.text !== expectedBlocks[i]
+                );
+                if (firstBadIdx >= 0) {
+                  mismatchDetail = `Mảnh thứ ${firstBadIdx + 1}「${selectedBlocks[firstBadIdx].text}」chưa đúng vị trí.`;
+                } else if (selectedBlocks.length < expectedBlocks.length) {
+                  mismatchDetail = `Thiếu mảnh câu ở cuối (đã ghép ${selectedBlocks.length}/${expectedBlocks.length} mảnh).`;
+                }
+              } else if (mode === 'vi-jp' && jpInput.trim()) {
+                const normUser = normalizeJpSentence(convertRomajiToKana(jpInput, 'hiragana', true));
+                const particles = ['は', 'が', 'を', 'に', 'で', 'へ', 'と', 'や', 'から', 'まで', 'より', 'の', 'も'];
+                const expectedNorm = normalizeJpSentence(current.hiragana || current.jp);
+                const missingParticle = particles.find((p) => expectedNorm.includes(p) && !normUser.includes(p));
+                const extraParticle = particles.find((p) => !expectedNorm.includes(p) && normUser.includes(p));
+                if (missingParticle && extraParticle) {
+                  mismatchDetail = `Khả năng nhầm trợ từ: bạn đang dùng「${extraParticle}」thay vì「${missingParticle}」.`;
+                } else if (missingParticle) {
+                  mismatchDetail = `Thiếu trợ từ「${missingParticle}」hoặc chưa chia đúng đuôi câu.`;
+                } else if (extraParticle) {
+                  mismatchDetail = `Kiểm tra lại trợ từ「${extraParticle}」trong câu của bạn.`;
+                }
+              }
+              return (
+                <div className="rounded-xl border border-rose-300 dark:border-rose-800 bg-rose-50/70 dark:bg-rose-950/30 px-3.5 py-2.5 flex items-start gap-2 text-xs font-bold text-rose-700 dark:text-rose-300">
+                  <XCircle size={16} className="shrink-0 mt-0.5" />
+                  <span>{mismatchDetail}</span>
+                </div>
+              );
+            })()}
 
             {/* Correct / Revealed Feedback + Full Breakdown + Next Button */}
             {isAnsweredOrRevealed && (

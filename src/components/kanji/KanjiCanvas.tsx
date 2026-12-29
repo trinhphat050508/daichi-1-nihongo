@@ -21,6 +21,8 @@ interface KanjiCanvasProps {
   onToggleTrace: () => void;
   showStrokeOrder: boolean;
   onToggleStrokeOrder: () => void;
+  /** Level 2 hint: show ONLY the single next stroke faintly without revealing the full character */
+  showNextStrokeOnly?: boolean;
   onRecognize: () => void;
   recognizeLabel?: string;
   recognizing?: boolean;
@@ -37,6 +39,7 @@ export const KanjiCanvas: React.FC<KanjiCanvasProps> = ({
   onToggleTrace,
   showStrokeOrder,
   onToggleStrokeOrder,
+  showNextStrokeOnly = false,
   onRecognize,
   recognizeLabel = 'Nhận diện chữ vừa viết',
   recognizing = false,
@@ -307,6 +310,43 @@ export const KanjiCanvas: React.FC<KanjiCanvasProps> = ({
                   strokeWidth={idx === animatingStep ? 4.8 : 3.2}
                 />
               ))}
+            </g>
+          )}
+
+          {/* Level 2 Hint: Show ONLY the single next stroke faintly */}
+          {showNextStrokeOnly && !showStrokeOrder && guideTemplate && strokes.length < guideTemplate.paths.length && (
+            <g>
+              <path
+                d={guideTemplate.paths[strokes.length]}
+                fill="none"
+                stroke="#D97706"
+                strokeOpacity={0.5}
+                strokeWidth={4.2}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeDasharray="3 2"
+              />
+              {guideTemplate.numbers[strokes.length] && (
+                <g>
+                  <circle
+                    cx={guideTemplate.numbers[strokes.length][0] + 2}
+                    cy={guideTemplate.numbers[strokes.length][1] - 2}
+                    r={4.4}
+                    fill="#D97706"
+                    fillOpacity={0.9}
+                  />
+                  <text
+                    x={guideTemplate.numbers[strokes.length][0] + 2}
+                    y={guideTemplate.numbers[strokes.length][1] - 0.5}
+                    textAnchor="middle"
+                    fontSize="4.6"
+                    fontWeight="700"
+                    fill="#FFFFFF"
+                  >
+                    {strokes.length + 1}
+                  </text>
+                </g>
+              )}
             </g>
           )}
 

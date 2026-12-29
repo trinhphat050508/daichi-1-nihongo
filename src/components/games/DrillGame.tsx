@@ -13,6 +13,8 @@ import { FAMILY_DRILLS, PARTICLE_DRILLS } from '../../data/loader';
 import { useApp } from '../../context/AppContext';
 import { RubyText } from '../RubyText';
 import { SpeakButton } from '../SpeakButton';
+import { HintPanel } from '../HintPanel';
+import { buildFamilyDrillHints, buildParticleDrillHints } from '../../utils/hints';
 import { shuffleArray } from '../../utils/japanese';
 
 interface DrillGameProps {
@@ -35,12 +37,13 @@ interface UnifiedDrillItem {
 }
 
 export const DrillGame: React.FC<DrillGameProps> = ({ selectedLessons, onExit }) => {
-  const { updateGameRecords, recordStudyActivity, setShowQuickRef } = useApp();
+  const { updateGameRecords, recordStudyActivity, recordUsedHint, setShowQuickRef } = useApp();
   const [mode, setMode] = useState<DrillMode>('mixed');
   const [started, setStarted] = useState(false);
   const [items, setItems] = useState<UnifiedDrillItem[]>([]);
   const [index, setIndex] = useState(0);
   const [chosen, setChosen] = useState<string | null>(null);
+  const [hintLevel, setHintLevel] = useState<0 | 1 | 2 | 3>(0);
   const [correctCount, setCorrectCount] = useState(0);
 
   const availablePool = useMemo(() => {
@@ -85,6 +88,7 @@ export const DrillGame: React.FC<DrillGameProps> = ({ selectedLessons, onExit })
     setItems(shuffled);
     setIndex(0);
     setChosen(null);
+    setHintLevel(0);
     setCorrectCount(0);
     setStarted(true);
     recordStudyActivity();
@@ -94,6 +98,9 @@ export const DrillGame: React.FC<DrillGameProps> = ({ selectedLessons, onExit })
     if (chosen !== null || !current) return;
     setChosen(val);
     const isRight = val === current.answer;
+    if (isRight && hintLevel > 0) {
+      recordUsedHint(current.id, true);
+    }
     const nextCorrect = isRight ? correctCount + 1 : correctCount;
     if (isRight) setCorrectCount(nextCorrect);
 
@@ -109,6 +116,7 @@ export const DrillGame: React.FC<DrillGameProps> = ({ selectedLessons, onExit })
   const handleNext = () => {
     setIndex((i) => i + 1);
     setChosen(null);
+    setHintLevel(0);
   };
 
   if (!started) {
@@ -288,6 +296,44 @@ export const DrillGame: React.FC<DrillGameProps> = ({ selectedLessons, onExit })
           <p className="text-sm text-slate-500 dark:text-slate-400 mt-2">{current.vi}</p>
         </div>
       </div>
+
+      {/* Progressive 3-Level HintPanel */}
+      {(() => {
+        const hintData =
+          current.kind === 'family'
+            ? buildFamilyDrillHints({
+                context: current.context,
+                answer: current.answer,
+                vi: current.vi,
+                explanation: current.explanation,
+              })
+            : buildParticleDrillHints({
+                lesson: current.lesson,
+                promptRuby: current.promptRuby,
+                vi: current.vi,
+                options: current.options.map((o) => o.text),
+                answer: current.answer,
+                explanation: current.explanation,
+              });
+        return (
+          <HintPanel
+            compact
+            level={hintLevel}
+            steps={hintData.steps}
+            commonMistake={chosen !== null && chosen !== current.answer ? hintData.commonMistake : undefined}
+            isWrong={chosen !== null && chosen !== current.answer}
+            answered={chosen !== null}
+            onNextHint={() => {
+              setHintLevel((h) => (h < 3 ? ((h + 1) as 1 | 2 | 3) : 3));
+              recordUsedHint(current.id, true);
+            }}
+            onRevealAnswer={() => {
+              recordUsedHint(current.id, true);
+              setChosen('__revealed__');
+            }}
+          />
+        );
+      })()}
 
       {/* 4 Options */}
       <div className="grid grid-cols-2 gap-2.5">

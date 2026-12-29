@@ -13,6 +13,8 @@ import { useApp } from '../../context/AppContext';
 import { RubyText } from '../RubyText';
 import { SpeakButton } from '../SpeakButton';
 import { JapaneseInput } from '../JapaneseInput';
+import { HintPanel } from '../HintPanel';
+import { buildVocabHints } from '../../utils/hints';
 import { convertRomajiToKana } from '../../utils/ime';
 import {
   getAcceptedReadings,
@@ -30,7 +32,7 @@ interface TypingGameProps {
 type PromptMode = 'kanji' | 'vi';
 
 export const TypingGame: React.FC<TypingGameProps> = ({ words, onExit }) => {
-  const { progress, updateGameRecords, markReview, recordStudyActivity } = useApp();
+  const { progress, updateGameRecords, markReview, recordUsedHint, recordStudyActivity } = useApp();
   const [promptMode, setPromptMode] = useState<PromptMode>('kanji');
   const [started, setStarted] = useState(false);
 
@@ -38,7 +40,7 @@ export const TypingGame: React.FC<TypingGameProps> = ({ words, onExit }) => {
   const [index, setIndex] = useState(0);
   const [input, setInput] = useState('');
   const [status, setStatus] = useState<'idle' | 'correct' | 'wrong' | 'revealed'>('idle');
-  const [hintShown, setHintShown] = useState(false);
+  const [hintLevel, setHintLevel] = useState<0 | 1 | 2 | 3>(0);
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
@@ -64,7 +66,7 @@ export const TypingGame: React.FC<TypingGameProps> = ({ words, onExit }) => {
     setIndex(0);
     setInput('');
     setStatus('idle');
-    setHintShown(false);
+    setHintLevel(0);
     setScore(0);
     setStreak(0);
     setBestStreak(0);
@@ -78,7 +80,7 @@ export const TypingGame: React.FC<TypingGameProps> = ({ words, onExit }) => {
     setIndex((i) => i + 1);
     setInput('');
     setStatus('idle');
-    setHintShown(false);
+    setHintLevel(0);
     window.setTimeout(() => inputRef.current?.focus(), 60);
   };
 
@@ -97,8 +99,9 @@ export const TypingGame: React.FC<TypingGameProps> = ({ words, onExit }) => {
 
     const accepted = getAcceptedReadings(current.reading, current.jp);
     if (accepted.includes(userNorm)) {
+      const usedHint = hintLevel > 0;
       const nextStreak = streak + 1;
-      const gained = (hintShown ? 70 : 100) + Math.min(nextStreak * 10, 60);
+      const gained = (usedHint ? 60 : 100) + Math.min(nextStreak * 10, 60);
       const nextScore = score + gained;
       const nextBest = Math.max(bestStreak, nextStreak);
       setScore(nextScore);
@@ -106,6 +109,10 @@ export const TypingGame: React.FC<TypingGameProps> = ({ words, onExit }) => {
       setBestStreak(nextBest);
       setCorrectCount((c) => c + 1);
       setStatus('correct');
+      if (usedHint) {
+        recordUsedHint(current.id, true);
+        markReview(current.id, true);
+      }
       speakJapanese(current.reading || current.jp, progress.settings.speechRate);
       updateGameRecords((r) => ({
         ...r,
@@ -122,6 +129,7 @@ export const TypingGame: React.FC<TypingGameProps> = ({ words, onExit }) => {
     if (!current) return;
     setStatus('revealed');
     setStreak(0);
+    recordUsedHint(current.id, true);
     markReview(current.id, true);
     speakJapanese(current.reading || current.jp, progress.settings.speechRate);
   };
@@ -234,8 +242,6 @@ export const TypingGame: React.FC<TypingGameProps> = ({ words, onExit }) => {
     );
   }
 
-  const primaryReading = current.reading.split('／')[0].trim();
-
   return (
     <div className="max-w-xl mx-auto space-y-4">
       <div className="flex items-center justify-between text-xs font-bold">
@@ -293,12 +299,6 @@ export const TypingGame: React.FC<TypingGameProps> = ({ words, onExit }) => {
                 <RubyText html={current.ruby} forceFurigana={true} />
               </div>
             )}
-          </div>
-        )}
-
-        {hintShown && status !== 'correct' && status !== 'revealed' && (
-          <div className="inline-block px-3 py-1 rounded-lg bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-200 text-xs font-jp font-semibold">
-            Gợi ý: bắt đầu bằng「{primaryReading.slice(0, 2)}…」({primaryReading.length} ký tự)
           </div>
         )}
       </div>
@@ -366,29 +366,31 @@ export const TypingGame: React.FC<TypingGameProps> = ({ words, onExit }) => {
             </button>
           </div>
         ) : (
-          <div className="flex gap-2">
+          <div className="space-y-2.5">
             <button
               type="submit"
-              className="flex-1 h-11 rounded-xl bg-teal-700 hover:bg-teal-600 text-white font-bold text-sm cursor-pointer transition-colors"
+              className="w-full h-11 rounded-xl bg-teal-700 hover:bg-teal-600 text-white font-bold text-sm cursor-pointer transition-colors"
             >
               Kiểm tra (Enter)
             </button>
-            <button
-              type="button"
-              onClick={() => setHintShown(true)}
-              className="h-11 px-3.5 rounded-xl border border-amber-300 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer"
-            >
-              <Lightbulb size={15} />
-              <span>Gợi ý</span>
-            </button>
-            <button
-              type="button"
-              onClick={handleReveal}
-              className="h-11 px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer"
-            >
-              <SkipForward size={15} />
-              <span>Xem đáp án</span>
-            </button>
+            {(() => {
+              const hintData = buildVocabHints(current, 'reading');
+              return (
+                <HintPanel
+                  compact
+                  level={hintLevel}
+                  steps={hintData.steps}
+                  commonMistake={hintData.commonMistake}
+                  isWrong={status === 'wrong'}
+                  answered={false}
+                  onNextHint={() => {
+                    setHintLevel((h) => (h < 3 ? ((h + 1) as 1 | 2 | 3) : 3));
+                    recordUsedHint(current.id, true);
+                  }}
+                  onRevealAnswer={handleReveal}
+                />
+              );
+            })()}
           </div>
         )}
       </form>

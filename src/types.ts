@@ -274,6 +274,7 @@ export interface UserProgress {
   compoundReviewIds?: string[];
   sentenceMasteredIds?: string[];
   sentenceReviewIds?: string[];
+  hintedItemIds?: string[];
   kanjiPracticeCounts?: Record<string, number>;
   typingStats?: TypingStats;
   customSentences?: CustomSentenceNote[];

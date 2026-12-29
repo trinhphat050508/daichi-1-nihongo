@@ -19,6 +19,8 @@ import { useApp } from '../../context/AppContext';
 import { RubyText } from '../RubyText';
 import { SpeakButton } from '../SpeakButton';
 import { JapaneseInput } from '../JapaneseInput';
+import { HintPanel } from '../HintPanel';
+import { buildCompoundHints } from '../../utils/hints';
 import { convertRomajiToKana } from '../../utils/ime';
 import { normalizeKanaInput, shuffleArray } from '../../utils/japanese';
 import { speakJapanese } from '../../utils/speech';
@@ -322,7 +324,7 @@ const CompoundReadingQuiz: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => v
   pool,
   onExit,
 }) => {
-  const { progress, updateGameRecords, markCompoundReview, recordStudyActivity } = useApp();
+  const { progress, updateGameRecords, markCompoundReview, recordUsedHint, recordStudyActivity } = useApp();
 
   const buildQuestions = () => {
     const src = pool.length >= 4 ? pool : ALL_COMPOUNDS;
@@ -339,6 +341,7 @@ const CompoundReadingQuiz: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => v
   const [questions, setQuestions] = useState(buildQuestions);
   const [idx, setIdx] = useState(0);
   const [chosen, setChosen] = useState<string | null>(null);
+  const [hintLevel, setHintLevel] = useState<0 | 1 | 2 | 3>(0);
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
   const [correctCount, setCorrectCount] = useState(0);
@@ -350,6 +353,7 @@ const CompoundReadingQuiz: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => v
     setQuestions(buildQuestions());
     setIdx(0);
     setChosen(null);
+    setHintLevel(0);
     setScore(0);
     setStreak(0);
     setCorrectCount(0);
@@ -361,11 +365,16 @@ const CompoundReadingQuiz: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => v
     setChosen(opt);
     recordStudyActivity();
     if (opt === cur.item.reading) {
+      const usedHint = hintLevel > 0;
       const nextStreak = streak + 1;
-      const nextScore = score + 100 + Math.min(nextStreak * 15, 75);
+      const nextScore = score + (usedHint ? 60 : 100) + Math.min(nextStreak * 15, 75);
       setScore(nextScore);
       setStreak(nextStreak);
       setCorrectCount((c) => c + 1);
+      if (usedHint) {
+        recordUsedHint(cur.item.id, true);
+        markCompoundReview(cur.item.id, true);
+      }
       speakJapanese(cur.item.reading, progress.settings.speechRate);
       updateGameRecords((r) => ({
         ...r,
@@ -454,6 +463,32 @@ const CompoundReadingQuiz: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => v
         </div>
       </div>
 
+      {/* Progressive 3-Level HintPanel */}
+      {(() => {
+        const hintData = buildCompoundHints(cur.item);
+        return (
+          <HintPanel
+            compact
+            level={hintLevel}
+            steps={hintData.steps}
+            commonMistake={chosen !== null && chosen !== cur.item.reading ? hintData.commonMistake : undefined}
+            isWrong={chosen !== null && chosen !== cur.item.reading}
+            answered={chosen !== null}
+            onNextHint={() => {
+              setHintLevel((h) => (h < 3 ? ((h + 1) as 1 | 2 | 3) : 3));
+              recordUsedHint(cur.item.id, true);
+            }}
+            onRevealAnswer={() => {
+              recordUsedHint(cur.item.id, true);
+              markCompoundReview(cur.item.id, true);
+              setChosen('__revealed__');
+              setStreak(0);
+              speakJapanese(cur.item.reading, progress.settings.speechRate);
+            }}
+          />
+        );
+      })()}
+
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
         {cur.options.map((opt) => {
           const isAnswer = opt === cur.item.reading;
@@ -488,7 +523,9 @@ const CompoundReadingQuiz: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => v
           <div className="text-xs sm:text-sm space-y-0.5">
             <div className="font-bold text-slate-900 dark:text-white">
               {chosen === cur.item.reading
-                ? `Chính xác! ${cur.item.reading} (${cur.item.romaji})`
+                ? hintLevel > 0
+                  ? `Đúng (có gợi ý): ${cur.item.reading} (${cur.item.romaji})`
+                  : `Chính xác! ${cur.item.reading} (${cur.item.romaji})`
                 : `Đáp án đúng là「${cur.item.reading}」(${cur.item.romaji})`}
             </div>
             {cur.item.specialNote && (
@@ -500,6 +537,7 @@ const CompoundReadingQuiz: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => v
             onClick={() => {
               setIdx((i) => i + 1);
               setChosen(null);
+              setHintLevel(0);
             }}
             className="h-10 px-4 rounded-xl bg-teal-700 hover:bg-teal-600 text-white text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer shrink-0"
           >
@@ -517,7 +555,7 @@ const CompoundTypingGame: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => vo
   pool,
   onExit,
 }) => {
-  const { progress, updateGameRecords, markCompoundReview, recordStudyActivity } = useApp();
+  const { progress, updateGameRecords, markCompoundReview, recordUsedHint, recordStudyActivity } = useApp();
 
   const buildDeck = () => {
     const src = pool.length >= 1 ? pool : ALL_COMPOUNDS;
@@ -528,7 +566,7 @@ const CompoundTypingGame: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => vo
   const [idx, setIdx] = useState(0);
   const [input, setInput] = useState('');
   const [status, setStatus] = useState<'idle' | 'correct' | 'wrong' | 'revealed'>('idle');
-  const [hint, setHint] = useState(false);
+  const [hintLevel, setHintLevel] = useState<0 | 1 | 2 | 3>(0);
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
   const [correctCount, setCorrectCount] = useState(0);
@@ -542,7 +580,7 @@ const CompoundTypingGame: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => vo
     setIdx(0);
     setInput('');
     setStatus('idle');
-    setHint(false);
+    setHintLevel(0);
     setScore(0);
     setStreak(0);
     setCorrectCount(0);
@@ -553,7 +591,7 @@ const CompoundTypingGame: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => vo
     setIdx((i) => i + 1);
     setInput('');
     setStatus('idle');
-    setHint(false);
+    setHintLevel(0);
     window.setTimeout(() => inputRef.current?.focus(), 50);
   };
 
@@ -569,12 +607,17 @@ const CompoundTypingGame: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => vo
 
     const finalized = convertRomajiToKana(input, 'hiragana', true);
     if (isReadingOrRomajiMatch(finalized, cur) || isReadingOrRomajiMatch(input, cur)) {
+      const usedHint = hintLevel > 0;
       const nextStreak = streak + 1;
-      const nextScore = score + (hint ? 70 : 100) + Math.min(nextStreak * 10, 60);
+      const nextScore = score + (usedHint ? 60 : 100) + Math.min(nextStreak * 10, 60);
       setScore(nextScore);
       setStreak(nextStreak);
       setCorrectCount((c) => c + 1);
       setStatus('correct');
+      if (usedHint) {
+        recordUsedHint(cur.id, true);
+        markCompoundReview(cur.id, true);
+      }
       speakJapanese(cur.reading, progress.settings.speechRate);
       updateGameRecords((r) => ({
         ...r,
@@ -663,13 +706,6 @@ const CompoundTypingGame: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => vo
           </div>
           <p className="text-sm font-semibold text-slate-500 dark:text-slate-400">{cur.vi}</p>
         </div>
-
-        {hint && status !== 'correct' && status !== 'revealed' && (
-          <div className="inline-block px-3 py-1 rounded-lg bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-200 text-xs font-semibold">
-            Gợi ý: <span className="font-jp">{cur.reading.slice(0, 2)}…</span> (
-            <code>{cur.romaji.slice(0, 3)}…</code>)
-          </div>
-        )}
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-3">
@@ -698,7 +734,7 @@ const CompoundTypingGame: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => vo
 
         {status === 'wrong' && (
           <p className="text-center text-xs font-bold text-rose-600 dark:text-rose-400">
-            Chưa khớp! Kiểm tra trường âm/xúc âm (vd: <code>gakkou</code> / <code>がっこう</code>) hoặc bấm Gợi ý.
+            Chưa khớp! Kiểm tra trường âm/xúc âm hoặc mở gợi ý bên dưới.
           </p>
         )}
 
@@ -724,32 +760,37 @@ const CompoundTypingGame: React.FC<{ pool: KanjiCompoundItem[]; onExit: () => vo
             </button>
           </div>
         ) : (
-          <div className="flex gap-2">
+          <div className="space-y-2.5">
             <button
               type="submit"
-              className="flex-1 h-11 rounded-xl bg-teal-700 hover:bg-teal-600 text-white font-bold text-sm cursor-pointer"
+              className="w-full h-11 rounded-xl bg-teal-700 hover:bg-teal-600 text-white font-bold text-sm cursor-pointer"
             >
               Kiểm tra (Enter)
             </button>
-            <button
-              type="button"
-              onClick={() => setHint(true)}
-              className="h-11 px-3.5 rounded-xl border border-amber-300 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer"
-            >
-              <Lightbulb size={15} /> Gợi ý
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                setStatus('revealed');
-                setStreak(0);
-                markCompoundReview(cur.id, true);
-                speakJapanese(cur.reading, progress.settings.speechRate);
-              }}
-              className="h-11 px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer"
-            >
-              <SkipForward size={15} /> Xem đáp án
-            </button>
+            {(() => {
+              const hintData = buildCompoundHints(cur);
+              return (
+                <HintPanel
+                  compact
+                  level={hintLevel}
+                  steps={hintData.steps}
+                  commonMistake={hintData.commonMistake}
+                  isWrong={status === 'wrong'}
+                  answered={false}
+                  onNextHint={() => {
+                    setHintLevel((h) => (h < 3 ? ((h + 1) as 1 | 2 | 3) : 3));
+                    recordUsedHint(cur.id, true);
+                  }}
+                  onRevealAnswer={() => {
+                    setStatus('revealed');
+                    setStreak(0);
+                    recordUsedHint(cur.id, true);
+                    markCompoundReview(cur.id, true);
+                    speakJapanese(cur.reading, progress.settings.speechRate);
+                  }}
+                />
+              );
+            })()}
           </div>
         )}
       </form>

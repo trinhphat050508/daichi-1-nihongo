@@ -5,6 +5,8 @@ import { ALL_VOCAB } from '../../data/loader';
 import { useApp } from '../../context/AppContext';
 import { RubyText } from '../RubyText';
 import { SpeakButton } from '../SpeakButton';
+import { HintPanel } from '../HintPanel';
+import { buildVocabHints } from '../../utils/hints';
 import { shuffleArray } from '../../utils/japanese';
 
 interface QuizGameProps {
@@ -36,7 +38,7 @@ function buildQuestions(pool: VocabItem[], count: number): QuizQuestion[] {
 }
 
 export const QuizGame: React.FC<QuizGameProps> = ({ words, onExit }) => {
-  const { updateGameRecords, markReview, recordStudyActivity } = useApp();
+  const { updateGameRecords, markReview, recordUsedHint, recordStudyActivity } = useApp();
 
   const [direction, setDirection] = useState<Direction>('jp-vi');
   const [timerSec, setTimerSec] = useState<TimerOption>(15);
@@ -48,6 +50,7 @@ export const QuizGame: React.FC<QuizGameProps> = ({ words, onExit }) => {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [timedOut, setTimedOut] = useState(false);
   const [timeLeft, setTimeLeft] = useState<number>(15);
+  const [hintLevel, setHintLevel] = useState<0 | 1 | 2 | 3>(0);
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
   const [bestStreak, setBestStreak] = useState(0);
@@ -65,6 +68,7 @@ export const QuizGame: React.FC<QuizGameProps> = ({ words, onExit }) => {
     setSelectedId(null);
     setTimedOut(false);
     setTimeLeft(timerSec);
+    setHintLevel(0);
     setScore(0);
     setStreak(0);
     setBestStreak(0);
@@ -84,16 +88,22 @@ export const QuizGame: React.FC<QuizGameProps> = ({ words, onExit }) => {
       }
 
       const isCorrect = optionId === current.target.id;
+      const usedHint = hintLevel > 0;
       if (isCorrect) {
         const nextStreak = streak + 1;
         const speedBonus = timerSec > 0 ? Math.ceil(timeLeft * 2) : 0;
-        const gained = 100 + Math.min(nextStreak * 15, 90) + speedBonus;
+        const base = 100 + Math.min(nextStreak * 15, 90) + speedBonus;
+        const gained = usedHint ? Math.round(base * 0.6) : base;
         const nextScore = score + gained;
         setScore(nextScore);
         setStreak(nextStreak);
         setCorrectCount((c) => c + 1);
         const nextBest = Math.max(bestStreak, nextStreak);
         setBestStreak(nextBest);
+        if (usedHint) {
+          recordUsedHint(current.target.id, true);
+          markReview(current.target.id, true);
+        }
         updateGameRecords((r) => ({
           ...r,
           quizBestScore: Math.max(r.quizBestScore, nextScore),
@@ -105,7 +115,7 @@ export const QuizGame: React.FC<QuizGameProps> = ({ words, onExit }) => {
         markReview(current.target.id, true);
       }
     },
-    [answered, current, streak, timerSec, timeLeft, score, bestStreak, updateGameRecords, markReview]
+    [answered, current, hintLevel, streak, timerSec, timeLeft, score, bestStreak, updateGameRecords, markReview, recordUsedHint]
   );
 
   // Countdown timer
@@ -123,6 +133,7 @@ export const QuizGame: React.FC<QuizGameProps> = ({ words, onExit }) => {
     setQIndex((i) => i + 1);
     setSelectedId(null);
     setTimedOut(false);
+    setHintLevel(0);
     setTimeLeft(timerSec);
   }, [timerSec]);
 
@@ -393,6 +404,29 @@ export const QuizGame: React.FC<QuizGameProps> = ({ words, onExit }) => {
         </div>
       </div>
 
+      {/* Progressive 3-Level HintPanel */}
+      {(() => {
+        const hintData = buildVocabHints(current.target, direction);
+        return (
+          <HintPanel
+            compact
+            level={hintLevel}
+            steps={hintData.steps}
+            commonMistake={hintData.commonMistake}
+            isWrong={answered && selectedId !== current.target.id}
+            answered={answered}
+            onNextHint={() => {
+              setHintLevel((h) => (h < 3 ? ((h + 1) as 1 | 2 | 3) : 3));
+              recordUsedHint(current.target.id, true);
+            }}
+            onRevealAnswer={() => {
+              recordUsedHint(current.target.id, true);
+              handleAnswer(null);
+            }}
+          />
+        );
+      })()}
+
       {/* 4 Options */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
         {current.options.map((opt, idx) => {
@@ -450,7 +484,13 @@ export const QuizGame: React.FC<QuizGameProps> = ({ words, onExit }) => {
         <div className="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-slate-100 dark:bg-slate-800/80">
           <div className="text-xs sm:text-sm font-semibold">
             {selectedId === current.target.id ? (
-              <span className="text-emerald-700 dark:text-emerald-400">Chính xác! Tiếp tục phát huy.</span>
+              hintLevel > 0 ? (
+                <span className="text-amber-700 dark:text-amber-300">
+                  Đúng (có gợi ý) — Đã đưa vào "Nên ôn lại".
+                </span>
+              ) : (
+                <span className="text-emerald-700 dark:text-emerald-400">Chính xác! Điểm tối đa.</span>
+              )
             ) : timedOut ? (
               <span className="text-rose-600 dark:text-rose-400">
                 Hết giờ! Đã thêm vào danh sách Cần ôn lại.

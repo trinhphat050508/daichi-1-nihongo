@@ -48,6 +48,7 @@ interface AppContextValue {
   compoundReviewSet: Set<string>;
   sentenceMasteredSet: Set<string>;
   sentenceReviewSet: Set<string>;
+  hintedSet: Set<string>;
 
   toggleFurigana: () => void;
   toggleDarkMode: () => void;
@@ -62,6 +63,7 @@ interface AppContextValue {
   markCompoundReview: (id: string, needReview?: boolean) => void;
   markSentenceMastered: (id: string, mastered?: boolean) => void;
   markSentenceReview: (id: string, needReview?: boolean) => void;
+  recordUsedHint: (id: string, used?: boolean) => void;
   recordTypingSession: (payload: {
     cpm: number;
     wpm: number;
@@ -155,6 +157,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const sentenceReviewSet = useMemo(
     () => new Set(progress.sentenceReviewIds || []),
     [progress.sentenceReviewIds]
+  );
+  const hintedSet = useMemo(
+    () => new Set(progress.hintedItemIds || []),
+    [progress.hintedItemIds]
   );
 
   const toggleFurigana = useCallback(() => {
@@ -311,6 +317,19 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         : curR.filter((x) => x !== id);
       const compoundMasteredIds = target ? curM.filter((x) => x !== id) : curM;
       return { ...nextBase, compoundMasteredIds, compoundReviewIds };
+    });
+  }, []);
+
+  const recordUsedHint = useCallback((id: string, used = true) => {
+    if (!id) return;
+    setProgress((prev) => {
+      const cur = prev.hintedItemIds || [];
+      if (used && cur.includes(id)) return prev;
+      if (!used && !cur.includes(id)) return prev;
+      const hintedItemIds = used
+        ? Array.from(new Set([...cur, id])).slice(-500)
+        : cur.filter((x) => x !== id);
+      return { ...prev, hintedItemIds };
     });
   }, []);
 
@@ -480,6 +499,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     compoundReviewSet,
     sentenceMasteredSet,
     sentenceReviewSet,
+    hintedSet,
     toggleFurigana,
     toggleDarkMode,
     toggleRomaji,
@@ -493,6 +513,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     markCompoundReview,
     markSentenceMastered,
     markSentenceReview,
+    recordUsedHint,
     recordTypingSession,
     recordTypingMistake,
     clearTypingMistake,

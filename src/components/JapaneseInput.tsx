@@ -6,7 +6,9 @@ import {
   type ImeCandidate,
   type ImeMode,
 } from '../utils/ime';
-import { IME_DICTIONARY } from '../data/loader';
+import { IME_DICTIONARY, ALL_KANJI, ALL_VOCAB } from '../data/loader';
+import { useApp } from '../context/AppContext';
+import { shortenGloss } from '../utils/hints';
 import { JapaneseVirtualKeyboard } from './JapaneseVirtualKeyboard';
 
 export interface JapaneseInputProps {
@@ -79,13 +81,35 @@ export const JapaneseInput: React.FC<JapaneseInputProps> = ({
     setKanjiEnabled(defaultKanjiConvert);
   }, [defaultKanjiConvert]);
 
-  // Compute Kanji candidates for trailing Hiragana
+  const { masteredSet, kanjiMasteredSet } = useApp();
+
+  // Compute Kanji candidates for trailing Hiragana, prioritizing learned Lesson 1–11 & Kanji 007–054 items
+  const learnedSurfaceSet = useMemo(() => {
+    const s = new Set<string>();
+    for (const v of ALL_VOCAB) {
+      if (masteredSet.has(v.id)) s.add(v.jp.replace(/\((お|ご)\)/g, '$1').trim());
+    }
+    for (const k of ALL_KANJI) {
+      if (kanjiMasteredSet.has(k.id)) s.add(k.char);
+    }
+    return s;
+  }, [masteredSet, kanjiMasteredSet]);
+
   const lookup = useMemo(() => {
     if (!kanjiEnabled || mode !== 'hiragana' || !value || dismissedForValue === value) {
       return null;
     }
-    return lookupTrailingCandidates(value, IME_DICTIONARY, 6);
-  }, [kanjiEnabled, mode, value, dismissedForValue]);
+    const raw = lookupTrailingCandidates(value, IME_DICTIONARY, 12);
+    if (!raw) return null;
+    const rank = (c: ImeCandidate): number => {
+      if (learnedSurfaceSet.has(c.surface)) return 0;
+      if (c.source === 'vocab' || c.source === 'family') return 1;
+      if (c.source === 'compound') return 2;
+      return 3;
+    };
+    const sorted = [...raw.candidates].sort((a, b) => rank(a) - rank(b)).slice(0, 6);
+    return { ...raw, candidates: sorted };
+  }, [kanjiEnabled, mode, value, dismissedForValue, learnedSurfaceSet]);
 
   useEffect(() => {
     setActiveCandIdx(-1);
@@ -368,12 +392,20 @@ export const JapaneseInput: React.FC<JapaneseInputProps> = ({
               >
                 <span className="font-jp text-sm font-extrabold">{cand.surface}</span>
                 <span
-                  className={`text-[10px] truncate max-w-28 ${
+                  className={`text-[10px] truncate max-w-24 ${
                     highlighted ? 'text-teal-100' : 'text-slate-500 dark:text-slate-400'
                   }`}
                 >
-                  {cand.vi}
+                  {shortenGloss(cand.vi)}
                 </span>
+                {learnedSurfaceSet.has(cand.surface) && (
+                  <span
+                    className={`w-1.5 h-1.5 rounded-full shrink-0 ${
+                      highlighted ? 'bg-amber-300' : 'bg-emerald-500'
+                    }`}
+                    title="Đã học trong bài"
+                  />
+                )}
               </button>
             );
           })}

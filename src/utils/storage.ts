@@ -52,6 +52,7 @@ export function createDefaultProgress(): UserProgress {
     compoundReviewIds: [],
     sentenceMasteredIds: [],
     sentenceReviewIds: [],
+    hintedItemIds: [],
     kanjiPracticeCounts: {},
     typingStats: createDefaultTypingStats(),
     customSentences: [],
@@ -197,6 +198,9 @@ export function validateImportedProgress(raw: unknown): UserProgress | null {
       : [],
     sentenceReviewIds: Array.isArray(obj.sentenceReviewIds)
       ? Array.from(new Set(obj.sentenceReviewIds.filter((x): x is string => typeof x === 'string')))
+      : [],
+    hintedItemIds: Array.isArray(obj.hintedItemIds)
+      ? Array.from(new Set(obj.hintedItemIds.filter((x): x is string => typeof x === 'string')))
       : [],
     kanjiPracticeCounts:
       obj.kanjiPracticeCounts && typeof obj.kanjiPracticeCounts === 'object'

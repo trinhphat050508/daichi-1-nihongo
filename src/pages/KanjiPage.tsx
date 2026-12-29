@@ -13,7 +13,6 @@ import {
   Wifi,
   WifiOff,
   XCircle,
-  Eye,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { ALL_KANJI, KANJI_STROKES, TOTAL_COMPOUNDS } from '../data/loader';
@@ -28,6 +27,8 @@ import { KanjiCanvas } from '../components/kanji/KanjiCanvas';
 import { KanjiDetailCard } from '../components/kanji/KanjiDetailCard';
 import { KanjiCompoundsSection } from '../components/kanji/KanjiCompoundsSection';
 import { SpeakButton } from '../components/SpeakButton';
+import { HintPanel } from '../components/HintPanel';
+import { buildKanjiWriteHints } from '../utils/hints';
 import { katakanaToHiragana, shuffleArray, stripVietnameseDiacritics } from '../utils/japanese';
 
 type KanjiMode = 'free' | 'compounds' | 'quiz' | 'list';
@@ -39,6 +40,7 @@ export const KanjiPage: React.FC = () => {
     progress,
     kanjiMasteredSet,
     setKanjiStatus,
+    recordUsedHint,
     updateGameRecords,
     recordStudyActivity,
   } = useApp();
@@ -69,6 +71,7 @@ export const KanjiPage: React.FC = () => {
   } | null>(null);
   const [quizStreak, setQuizStreak] = useState(0);
   const [quizCorrect, setQuizCorrect] = useState(0);
+  const [quizHintLevel, setQuizHintLevel] = useState<0 | 1 | 2 | 3>(0);
   const [quizRevealGuide, setQuizRevealGuide] = useState(false);
 
   // --- LIST STATE ---
@@ -147,6 +150,7 @@ export const KanjiPage: React.FC = () => {
     setQuizResult(null);
     setQuizStreak(0);
     setQuizCorrect(0);
+    setQuizHintLevel(0);
     setQuizRevealGuide(false);
     setQuizStarted(true);
     recordStudyActivity();
@@ -169,6 +173,7 @@ export const KanjiPage: React.FC = () => {
       const foundIdx = top5.findIndex((c) => c.kanji.id === currentQuizKanji.id);
       const rank = foundIdx >= 0 ? foundIdx + 1 : null;
       const passed = rank !== null && rank <= quizTopRule;
+      const usedHint = quizHintLevel > 0 || quizRevealGuide;
 
       setQuizResult({ passed, rank, top5 });
       setQuizRevealGuide(true);
@@ -177,7 +182,12 @@ export const KanjiPage: React.FC = () => {
         const nextStreak = quizStreak + 1;
         setQuizStreak(nextStreak);
         setQuizCorrect((c) => c + 1);
-        setKanjiStatus(currentQuizKanji.id, 'practiced');
+        if (usedHint) {
+          recordUsedHint(`kanji-${currentQuizKanji.id}`, true);
+          setKanjiStatus(currentQuizKanji.id, 'needs_practice');
+        } else {
+          setKanjiStatus(currentQuizKanji.id, 'practiced');
+        }
         updateGameRecords((r) => ({
           ...r,
           kanjiQuizBestStreak: Math.max(r.kanjiQuizBestStreak || 0, nextStreak),
@@ -195,6 +205,7 @@ export const KanjiPage: React.FC = () => {
     setQuizIdx((i) => i + 1);
     setQuizStrokes([]);
     setQuizResult(null);
+    setQuizHintLevel(0);
     setQuizRevealGuide(false);
   };
 
@@ -620,37 +631,56 @@ export const KanjiPage: React.FC = () => {
 
           {/* Drawing Canvas */}
           <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-5 space-y-4">
+            {(() => {
+              const hintData = buildKanjiWriteHints(currentQuizKanji);
+              return (
+                <HintPanel
+                  compact
+                  level={quizHintLevel}
+                  steps={hintData.steps}
+                  commonMistake={quizResult && !quizResult.passed ? hintData.commonMistake : undefined}
+                  isWrong={Boolean(quizResult && !quizResult.passed)}
+                  answered={Boolean(quizResult)}
+                  onNextHint={() => {
+                    const next = (quizHintLevel < 3 ? quizHintLevel + 1 : 3) as 0 | 1 | 2 | 3;
+                    setQuizHintLevel(next);
+                    recordUsedHint(`kanji-${currentQuizKanji.id}`, true);
+                    if (next === 3) {
+                      setQuizRevealGuide(true);
+                      setQuizStreak(0);
+                    }
+                  }}
+                  onRevealAnswer={() => {
+                    setQuizHintLevel(3);
+                    setQuizRevealGuide(true);
+                    setQuizStreak(0);
+                    recordUsedHint(`kanji-${currentQuizKanji.id}`, true);
+                  }}
+                  revealLabel="Hiện chữ mẫu mờ"
+                />
+              );
+            })()}
+
             <KanjiCanvas
               strokes={quizStrokes}
               onChangeStrokes={(s) => {
                 if (!quizResult) setQuizStrokes(s);
               }}
-              guideTemplate={quizRevealGuide ? KANJI_STROKES[currentQuizKanji.char] : null}
-              guideChar={quizRevealGuide ? currentQuizKanji.char : null}
-              showTrace={quizRevealGuide}
+              guideTemplate={
+                quizRevealGuide || quizHintLevel >= 2
+                  ? KANJI_STROKES[currentQuizKanji.char]
+                  : null
+              }
+              guideChar={quizRevealGuide || quizHintLevel >= 3 ? currentQuizKanji.char : null}
+              showTrace={quizRevealGuide || quizHintLevel >= 3}
               onToggleTrace={() => setQuizRevealGuide((v) => !v)}
-              showStrokeOrder={quizRevealGuide}
+              showStrokeOrder={quizRevealGuide || quizHintLevel >= 3}
               onToggleStrokeOrder={() => setQuizRevealGuide((v) => !v)}
+              showNextStrokeOnly={!quizRevealGuide && quizHintLevel === 2}
               onRecognize={handleQuizCheck}
               recognizing={recognizing}
-              allowTraceAndHint={quizRevealGuide}
+              allowTraceAndHint={quizRevealGuide || quizHintLevel >= 3}
             />
-
-            {!quizResult && !quizRevealGuide && (
-              <div className="text-center">
-                <button
-                  type="button"
-                  onClick={() => {
-                    setQuizRevealGuide(true);
-                    setQuizStreak(0);
-                  }}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-slate-400 hover:text-amber-600 cursor-pointer"
-                >
-                  <Eye size={13} />
-                  <span>Quên mặt chữ? Bấm xem bóng mờ gợi ý</span>
-                </button>
-              </div>
-            )}
 
             {/* Quiz Evaluation Banner */}
             {quizResult && (

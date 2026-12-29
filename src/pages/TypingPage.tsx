@@ -40,6 +40,7 @@ import {
   katakanaToHiraganaIme,
   type ImeMode,
 } from '../utils/ime';
+import { getTypingCharHint } from '../utils/hints';
 import { shuffleArray } from '../utils/japanese';
 import { speakJapanese } from '../utils/speech';
 
@@ -108,8 +109,8 @@ export const TypingPage: React.FC = () => {
   const [sentenceFilter, setSentenceFilter] = useState<'all' | 'cross' | 'translate'>('all');
   const [practiceMistakesOnly, setPracticeMistakesOnly] = useState(false);
 
-  // Settings
-  const [showRomajiHint, setShowRomajiHint] = useState(true);
+  // Settings — default "Tự nhớ" (hide Romaji until toggled or 2 consecutive mistakes)
+  const [showRomajiHint, setShowRomajiHint] = useState(false);
   const [autoSpeakOnDone, setAutoSpeakOnDone] = useState(true);
 
   // Active session state
@@ -489,11 +490,7 @@ export const TypingPage: React.FC = () => {
 
     const stuckIdx = firstDiff >= 0 ? firstDiff : Math.min(typedChars.length, targetChars.length - 1);
     const nextChar = targetChars[stuckIdx] || '';
-    const nextSlice = current.reading.slice(stuckIdx, stuckIdx + 2);
-    const nextRomaji =
-      nextChar === 'っ' || nextChar === 'ッ'
-        ? 'gấp đôi phụ âm kế tiếp (hoặc xtsu)'
-        : kanaToRomaji(nextSlice).slice(0, 4) || current.romajiHint;
+    const nextRomaji = getTypingCharHint(nextChar, current.reading, stuckIdx);
 
     return { chars, nextChar, nextRomaji };
   }, [current, input]);
@@ -1123,9 +1120,11 @@ export const TypingPage: React.FC = () => {
                   )}
                 </div>
                 {wrongStreakOnItem >= 2 && charComparison.nextChar && (
-                  <div className="text-xs font-bold text-rose-600 dark:text-rose-400">
-                    💡 Gợi ý ký tự đang kẹt「{charComparison.nextChar}」: gõ{' '}
-                    <code>{charComparison.nextRomaji}</code>
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-orange-300 dark:border-orange-800 bg-orange-50/90 dark:bg-orange-950/40 text-xs font-bold text-orange-900 dark:text-orange-200">
+                    <span>
+                      ⚠️ Kẹt ở「<span className="font-jp">{charComparison.nextChar}</span>」:{' '}
+                      {charComparison.nextRomaji}
+                    </span>
                   </div>
                 )}
               </div>

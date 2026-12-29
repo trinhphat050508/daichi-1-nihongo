@@ -21,6 +21,8 @@ import {
 import { KanjiCanvas } from './KanjiCanvas';
 import { SpeakButton } from '../SpeakButton';
 import { KanjiText } from '../KanjiText';
+import { HintPanel } from '../HintPanel';
+import { buildKanjiWriteHints } from '../../utils/hints';
 import {
   checkGlyphSimilarity,
   recognizeKanjiOffline,
@@ -47,7 +49,8 @@ export const KanjiWriteModal: React.FC = () => {
 
   const [activeChar, setActiveChar] = useState<string>('');
   const [strokes, setStrokes] = useState<Stroke[]>([]);
-  const [showTrace, setShowTrace] = useState<boolean>(true);
+  const [hintLevel, setHintLevel] = useState<0 | 1 | 2 | 3>(0);
+  const [showTrace, setShowTrace] = useState<boolean>(false);
   const [showStrokeOrder, setShowStrokeOrder] = useState<boolean>(false);
   const [feedback, setFeedback] = useState<CheckFeedback | null>(null);
 
@@ -64,7 +67,8 @@ export const KanjiWriteModal: React.FC = () => {
     if (!kanjiModal) return;
     setActiveChar(kanjiModal.char);
     setStrokes([]);
-    setShowTrace(true);
+    setHintLevel(0);
+    setShowTrace(false);
     setShowStrokeOrder(false);
     setFeedback(null);
   }, [kanjiModal]);
@@ -72,6 +76,9 @@ export const KanjiWriteModal: React.FC = () => {
   const switchChar = useCallback((nextChar: string) => {
     setActiveChar(nextChar);
     setStrokes([]);
+    setHintLevel(0);
+    setShowTrace(false);
+    setShowStrokeOrder(false);
     setFeedback(null);
   }, []);
 
@@ -399,6 +406,35 @@ export const KanjiWriteModal: React.FC = () => {
             </div>
           </div>
 
+          {/* Progressive 3-Level HintPanel (Level 1: stroke/meaning, Level 2: next stroke only, Level 3: full trace) */}
+          {kanjiItem && (() => {
+            const hintData = buildKanjiWriteHints(kanjiItem);
+            return (
+              <HintPanel
+                compact
+                level={hintLevel}
+                steps={hintData.steps}
+                commonMistake={feedback && !feedback.passed ? hintData.commonMistake : undefined}
+                isWrong={Boolean(feedback && !feedback.passed)}
+                answered={Boolean(feedback && feedback.passed)}
+                onNextHint={() => {
+                  const next = (hintLevel < 3 ? hintLevel + 1 : 3) as 0 | 1 | 2 | 3;
+                  setHintLevel(next);
+                  if (next === 3) {
+                    setShowTrace(true);
+                    setShowStrokeOrder(true);
+                  }
+                }}
+                onRevealAnswer={() => {
+                  setHintLevel(3);
+                  setShowTrace(true);
+                  setShowStrokeOrder(true);
+                }}
+                revealLabel="Hiện chữ mẫu mờ"
+              />
+            );
+          })()}
+
           {/* Drawing Canvas */}
           <KanjiCanvas
             strokes={strokes}
@@ -412,6 +448,7 @@ export const KanjiWriteModal: React.FC = () => {
             onToggleTrace={() => setShowTrace((v) => !v)}
             showStrokeOrder={showStrokeOrder}
             onToggleStrokeOrder={() => setShowStrokeOrder((v) => !v)}
+            showNextStrokeOnly={hintLevel === 2}
             onRecognize={handleCheckDrawing}
             recognizeLabel="Kiểm tra chữ đã vẽ"
             allowTraceAndHint={true}
