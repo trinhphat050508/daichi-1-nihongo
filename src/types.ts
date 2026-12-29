@@ -264,7 +264,24 @@ export interface TypingStats {
   mistakes: TypingMistakeItem[];
 }
 
+export type CloudSyncStatus =
+  | 'unconfigured'
+  | 'guest'
+  | 'syncing'
+  | 'synced'
+  | 'offline'
+  | 'error';
+
+export interface CloudUser {
+  uid: string;
+  displayName: string | null;
+  email: string | null;
+  photoURL: string | null;
+}
+
 export interface UserProgress {
+  schemaVersion?: number;
+  updatedAt?: number;
   masteredVocabIds: string[];
   reviewVocabIds: string[];
   understoodGrammarIds: string[];

@@ -36,6 +36,8 @@ export function createDefaultTypingStats(): TypingStats {
   };
 }
 
+export const PROGRESS_SCHEMA_VERSION = 2;
+
 export function createDefaultProgress(): UserProgress {
   const prefersDark =
     typeof window !== 'undefined' &&
@@ -43,6 +45,8 @@ export function createDefaultProgress(): UserProgress {
     window.matchMedia('(prefers-color-scheme: dark)').matches;
 
   return {
+    schemaVersion: PROGRESS_SCHEMA_VERSION,
+    updatedAt: 0,
     masteredVocabIds: [],
     reviewVocabIds: [],
     understoodGrammarIds: [],
@@ -90,6 +94,8 @@ export function loadProgress(): UserProgress {
     return {
       ...fallback,
       ...parsed,
+      schemaVersion: PROGRESS_SCHEMA_VERSION,
+      updatedAt: typeof parsed.updatedAt === 'number' && parsed.updatedAt >= 0 ? parsed.updatedAt : 0,
       masteredVocabIds: Array.isArray(parsed.masteredVocabIds) ? parsed.masteredVocabIds : [],
       reviewVocabIds: Array.isArray(parsed.reviewVocabIds) ? parsed.reviewVocabIds : [],
       understoodGrammarIds: Array.isArray(parsed.understoodGrammarIds) ? parsed.understoodGrammarIds : [],
@@ -178,6 +184,8 @@ export function validateImportedProgress(raw: unknown): UserProgress | null {
 
   return {
     ...base,
+    schemaVersion: PROGRESS_SCHEMA_VERSION,
+    updatedAt: typeof obj.updatedAt === 'number' && obj.updatedAt >= 0 ? obj.updatedAt : Date.now(),
     masteredVocabIds: Array.from(new Set(mastered)),
     reviewVocabIds: Array.from(new Set(review)),
     understoodGrammarIds: Array.from(new Set(understood)),

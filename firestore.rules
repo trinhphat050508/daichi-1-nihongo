@@ -1,0 +1,257 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Collection: users/{userId}/progress
+// Document ID: {docId} (e.g., "main"; alphanumeric, "_" or "-", 1..64 chars)
+// Owner: Authenticated user whose request.auth.uid == userId
+// Fields (all optional to support flexible/incremental sync & schema evolution,
+//         but strictly typed and size-bounded to prevent DoS & schema pollution):
+//   - schemaVersion: int (optional, 1..1000) - progress schema version
+//   - updatedAt: timestamp | string (<= 64 chars) | int (>= 0) (optional) - last sync time
+//   - masteredVocabIds: list (optional, <= 5000 items) - mastered vocab IDs
+//   - reviewVocabIds: list (optional, <= 5000 items) - vocab IDs marked for review
+//   - understoodGrammarIds: list (optional, <= 1000 items) - understood grammar IDs
+//   - kanjiMasteredIds: list (optional, <= 3000 items) - mastered kanji IDs
+//   - kanjiNeedsPracticeIds: list (optional, <= 3000 items) - kanji needing practice
+//   - compoundMasteredIds: list (optional, <= 3000 items) - mastered compound IDs
+//   - compoundReviewIds: list (optional, <= 3000 items) - compound IDs for review
+//   - sentenceMasteredIds: list (optional, <= 3000 items) - mastered sentence IDs
+//   - sentenceReviewIds: list (optional, <= 3000 items) - sentence IDs for review
+//   - hintedItemIds: list (optional, <= 5000 items) - item IDs where hints were used
+//   - kanjiPracticeCounts: map (optional, <= 3000 entries) - char -> practice count
+//   - typingStats: map (optional, strictly validated keys & bounds)
+//       - bestCpm, bestWpm, bestAccuracy, sprint60BestCount, sprint60BestScore,
+//         totalCharsTyped, totalSessions: number (>= 0)
+//       - mistakes: list (<= 500 items)
+//   - customSentences: list (optional, <= 500 items) - user's custom sentence notes
+//   - streakDays: int (optional, 0..100000) - consecutive study days
+//   - lastStudyDate: string (YYYY-MM-DD, 10 chars) | null (optional)
+//   - totalSessions: int (optional, 0..1000000) - total study sessions
+//   - lastLessonId: int (optional, 1..1000) - last opened lesson ID
+//   - records: map (optional, strictly validated keys & bounds)
+//       - quizBestScore, quizBestStreak, drillBestAccuracy, typingBestScore,
+//         typingBestStreak, kanjiQuizBestStreak, compoundMatchBestScore,
+//         compoundQuizBestScore, compoundTypingBestScore: number (>= 0)
+//       - matchingBestSeconds: number (>= 0) | null
+//   - settings: map (optional, strictly validated keys & bounds)
+//       - showFurigana: bool
+//       - darkMode: bool
+//       - speechRate: number (0.25..4.0)
+//       - showRomaji: bool
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function uidUnchanged() {
+      return !('uid' in request.resource.data) ||
+        request.resource.data.uid == request.auth.uid;
+    }
+
+    function uidNotModified() {
+      return !('uid' in request.resource.data) ||
+        request.resource.data.uid == resource.data.uid;
+    }
+
+    function hasOnlyAllowedFields(data, fields) {
+      return data.keys().hasOnly(fields);
+    }
+
+    function isValidOptionalList(data, field, maxSize) {
+      return !(field in data) ||
+        (data[field] is list && data[field].size() <= maxSize);
+    }
+
+    function isValidOptionalIntRange(data, field, minVal, maxVal) {
+      return !(field in data) ||
+        (data[field] is int && data[field] >= minVal && data[field] <= maxVal);
+    }
+
+    function isValidOptionalNonNegativeNumber(data, field) {
+      return !(field in data) ||
+        (data[field] is number && data[field] >= 0);
+    }
+
+    function isValidOptionalBool(data, field) {
+      return !(field in data) || (data[field] is bool);
+    }
+
+    function isValidDateOnlyString(val) {
+      return val is string &&
+        val.size() == 10 &&
+        val.matches("^\\d{4}-\\d{2}-\\d{2}$");
+    }
+
+    function isValidUpdatedAt(data) {
+      return !('updatedAt' in data) ||
+        (data.updatedAt is timestamp) ||
+        (data.updatedAt is string && data.updatedAt.size() <= 64) ||
+        (data.updatedAt is int && data.updatedAt >= 0);
+    }
+
+    // ===============================================================
+    // Domain Validators (Used in BOTH create and update rules)
+    // ===============================================================
+
+    function isValidTypingStats(stats) {
+      return stats is map &&
+        hasOnlyAllowedFields(stats, [
+          'bestCpm',
+          'bestWpm',
+          'bestAccuracy',
+          'sprint60BestCount',
+          'sprint60BestScore',
+          'totalCharsTyped',
+          'totalSessions',
+          'mistakes'
+        ]) &&
+        isValidOptionalNonNegativeNumber(stats, 'bestCpm') &&
+        isValidOptionalNonNegativeNumber(stats, 'bestWpm') &&
+        isValidOptionalNonNegativeNumber(stats, 'bestAccuracy') &&
+        isValidOptionalNonNegativeNumber(stats, 'sprint60BestCount') &&
+        isValidOptionalNonNegativeNumber(stats, 'sprint60BestScore') &&
+        isValidOptionalNonNegativeNumber(stats, 'totalCharsTyped') &&
+        isValidOptionalNonNegativeNumber(stats, 'totalSessions') &&
+        isValidOptionalList(stats, 'mistakes', 500);
+    }
+
+    function isValidGameRecords(records) {
+      return records is map &&
+        hasOnlyAllowedFields(records, [
+          'quizBestScore',
+          'quizBestStreak',
+          'matchingBestSeconds',
+          'drillBestAccuracy',
+          'typingBestScore',
+          'typingBestStreak',
+          'kanjiQuizBestStreak',
+          'compoundMatchBestScore',
+          'compoundQuizBestScore',
+          'compoundTypingBestScore'
+        ]) &&
+        isValidOptionalNonNegativeNumber(records, 'quizBestScore') &&
+        isValidOptionalNonNegativeNumber(records, 'quizBestStreak') &&
+        (!('matchingBestSeconds' in records) ||
+          records.matchingBestSeconds == null ||
+          (records.matchingBestSeconds is number && records.matchingBestSeconds >= 0)) &&
+        isValidOptionalNonNegativeNumber(records, 'drillBestAccuracy') &&
+        isValidOptionalNonNegativeNumber(records, 'typingBestScore') &&
+        isValidOptionalNonNegativeNumber(records, 'typingBestStreak') &&
+        isValidOptionalNonNegativeNumber(records, 'kanjiQuizBestStreak') &&
+        isValidOptionalNonNegativeNumber(records, 'compoundMatchBestScore') &&
+        isValidOptionalNonNegativeNumber(records, 'compoundQuizBestScore') &&
+        isValidOptionalNonNegativeNumber(records, 'compoundTypingBestScore');
+    }
+
+    function isValidSettings(settings) {
+      return settings is map &&
+        hasOnlyAllowedFields(settings, [
+          'showFurigana',
+          'darkMode',
+          'speechRate',
+          'showRomaji'
+        ]) &&
+        isValidOptionalBool(settings, 'showFurigana') &&
+        isValidOptionalBool(settings, 'darkMode') &&
+        isValidOptionalBool(settings, 'showRomaji') &&
+        (!('speechRate' in settings) ||
+          (settings.speechRate is number &&
+           settings.speechRate >= 0.25 &&
+           settings.speechRate <= 4.0));
+    }
+
+    function isValidProgressDoc(data) {
+      return data is map &&
+        data.keys().size() > 0 &&
+        hasOnlyAllowedFields(data, [
+          'schemaVersion',
+          'updatedAt',
+          'masteredVocabIds',
+          'reviewVocabIds',
+          'understoodGrammarIds',
+          'kanjiMasteredIds',
+          'kanjiNeedsPracticeIds',
+          'compoundMasteredIds',
+          'compoundReviewIds',
+          'sentenceMasteredIds',
+          'sentenceReviewIds',
+          'hintedItemIds',
+          'kanjiPracticeCounts',
+          'typingStats',
+          'customSentences',
+          'streakDays',
+          'lastStudyDate',
+          'totalSessions',
+          'lastLessonId',
+          'records',
+          'settings'
+        ]) &&
+        isValidOptionalIntRange(data, 'schemaVersion', 1, 1000) &&
+        isValidUpdatedAt(data) &&
+        isValidOptionalList(data, 'masteredVocabIds', 5000) &&
+        isValidOptionalList(data, 'reviewVocabIds', 5000) &&
+        isValidOptionalList(data, 'understoodGrammarIds', 1000) &&
+        isValidOptionalList(data, 'kanjiMasteredIds', 3000) &&
+        isValidOptionalList(data, 'kanjiNeedsPracticeIds', 3000) &&
+        isValidOptionalList(data, 'compoundMasteredIds', 3000) &&
+        isValidOptionalList(data, 'compoundReviewIds', 3000) &&
+        isValidOptionalList(data, 'sentenceMasteredIds', 3000) &&
+        isValidOptionalList(data, 'sentenceReviewIds', 3000) &&
+        isValidOptionalList(data, 'hintedItemIds', 5000) &&
+        (!('kanjiPracticeCounts' in data) ||
+          (data.kanjiPracticeCounts is map && data.kanjiPracticeCounts.size() <= 3000)) &&
+        (!('typingStats' in data) || isValidTypingStats(data.typingStats)) &&
+        isValidOptionalList(data, 'customSentences', 500) &&
+        isValidOptionalIntRange(data, 'streakDays', 0, 100000) &&
+        (!('lastStudyDate' in data) ||
+          data.lastStudyDate == null ||
+          isValidDateOnlyString(data.lastStudyDate)) &&
+        isValidOptionalIntRange(data, 'totalSessions', 0, 1000000) &&
+        isValidOptionalIntRange(data, 'lastLessonId', 1, 1000) &&
+        (!('records' in data) || isValidGameRecords(data.records)) &&
+        (!('settings' in data) || isValidSettings(data.settings));
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // User-owned learning progress documents (e.g., users/{userId}/progress/main).
+    // Note: A broad wildcard match under users/{userId}/{document=**} is intentionally
+    // omitted so it cannot bypass schema validation on progress/{docId}. Add new
+    // subcollections explicitly with their own domain validators as needed.
+    match /users/{userId}/progress/{docId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) &&
+        docId.matches("^[a-zA-Z0-9_-]{1,64}$") &&
+        uidUnchanged() &&
+        isValidProgressDoc(request.resource.data);
+      allow update: if isOwner(userId) &&
+        docId.matches("^[a-zA-Z0-9_-]{1,64}$") &&
+        uidNotModified() &&
+        isValidProgressDoc(request.resource.data);
+      allow delete: if isOwner(userId);
+    }
+
+    // Default deny all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

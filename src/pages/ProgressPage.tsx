@@ -25,6 +25,7 @@ import {
 } from '../data/loader';
 import { RubyText } from '../components/RubyText';
 import { SpeakButton } from '../components/SpeakButton';
+import { CloudSyncWidget } from '../components/CloudSyncWidget';
 
 export const ProgressPage: React.FC = () => {
   const {
@@ -306,6 +307,9 @@ export const ProgressPage: React.FC = () => {
           </div>
         )}
       </section>
+
+      {/* Cloud Sync Panel (Google Sign-In + Firestore) */}
+      <CloudSyncWidget variant="panel" />
 
       {/* Settings & Backup Export/Import */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

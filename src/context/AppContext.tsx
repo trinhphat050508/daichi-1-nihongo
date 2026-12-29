@@ -1,5 +1,15 @@
-import React, { createContext, useContext, useEffect, useMemo, useState, useCallback } from 'react';
+import React, {
+  createContext,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  useCallback,
+} from 'react';
 import type {
+  CloudSyncStatus,
+  CloudUser,
   CustomSentenceNote,
   GameId,
   GameRecords,
@@ -15,10 +25,21 @@ import {
   createDefaultProgress,
   createDefaultTypingStats,
   loadProgress,
+  PROGRESS_SCHEMA_VERSION,
   saveProgress,
   touchStudyStreak,
   validateImportedProgress,
 } from '../utils/storage';
+import {
+  fetchRemoteProgress,
+  isFirebaseConfigured,
+  mergeProgress,
+  saveRemoteProgress,
+  signInWithGoogle,
+  signOutFromCloud,
+  subscribeAuthState,
+  subscribeRemoteProgress,
+} from '../services/cloudSync';
 
 export interface GameLaunchPreset {
   gameId?: GameId;
@@ -90,12 +111,25 @@ interface AppContextValue {
   kanjiModal: KanjiModalRequest | null;
   openKanjiModal: (req: KanjiModalRequest) => void;
   closeKanjiModal: () => void;
+
+  // Cloud Sync (Firebase Auth + Firestore)
+  isCloudConfigured: boolean;
+  cloudUser: CloudUser | null;
+  cloudSyncStatus: CloudSyncStatus;
+  cloudLastSyncedAt: number | null;
+  cloudError: string | null;
+  signInGoogle: () => Promise<void>;
+  signOutCloud: (clearLocal?: boolean) => Promise<void>;
+  syncNow: () => Promise<void>;
 }
 
 const AppContext = createContext<AppContextValue | null>(null);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [progress, setProgress] = useState<UserProgress>(() => loadProgress());
+  const [progress, setProgressRaw] = useState<UserProgress>(() => loadProgress());
+  const progressRef = useRef<UserProgress>(progress);
+  progressRef.current = progress;
+
   const [activeTab, setActiveTab] = useState<TabId>('home');
   const [selectedVocabLesson, setSelectedVocabLesson] = useState<number>(() => loadProgress().lastLessonId || 1);
   const [selectedGrammarLesson, setSelectedGrammarLesson] = useState<number>(() => loadProgress().lastLessonId || 1);
@@ -103,6 +137,35 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [showQuickRef, setShowQuickRef] = useState(false);
   const [showAboutModal, setShowAboutModal] = useState(false);
   const [kanjiModal, setKanjiModal] = useState<KanjiModalRequest | null>(null);
+
+  // Cloud sync state
+  const [cloudUser, setCloudUser] = useState<CloudUser | null>(null);
+  const [cloudSyncStatus, setCloudSyncStatus] = useState<CloudSyncStatus>(() =>
+    isFirebaseConfigured ? 'guest' : 'unconfigured'
+  );
+  const [cloudLastSyncedAt, setCloudLastSyncedAt] = useState<number | null>(null);
+  const [cloudError, setCloudError] = useState<string | null>(null);
+
+  const skipNextCloudPushRef = useRef<boolean>(true);
+  const initialSyncDoneUidRef = useRef<string | null>(null);
+  const debounceTimerRef = useRef<number | null>(null);
+
+  // Wrapper for all local progress mutations: stamps updatedAt & schemaVersion automatically
+  const setProgress = useCallback(
+    (updater: UserProgress | ((prev: UserProgress) => UserProgress)) => {
+      skipNextCloudPushRef.current = false;
+      setProgressRaw((prev) => {
+        const next = typeof updater === 'function' ? updater(prev) : updater;
+        if (next === prev) return prev;
+        return {
+          ...next,
+          schemaVersion: PROGRESS_SCHEMA_VERSION,
+          updatedAt: Date.now(),
+        };
+      });
+    },
+    []
+  );
 
   const openKanjiModal = useCallback((req: KanjiModalRequest) => {
     setKanjiModal(req);
@@ -112,10 +175,206 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setKanjiModal(null);
   }, []);
 
-  // Persist to localStorage
+  // Persist to localStorage immediately (offline-first)
   useEffect(() => {
     saveProgress(progress);
   }, [progress]);
+
+  // Subscribe to Firebase Auth state
+  useEffect(() => {
+    if (!isFirebaseConfigured) {
+      setCloudSyncStatus('unconfigured');
+      return;
+    }
+    const unsub = subscribeAuthState((user) => {
+      setCloudUser(user);
+      if (!user) {
+        initialSyncDoneUidRef.current = null;
+        setCloudSyncStatus('guest');
+        setCloudLastSyncedAt(null);
+      }
+    });
+    return () => unsub();
+  }, []);
+
+  // Track browser online/offline state when signed in
+  useEffect(() => {
+    if (!cloudUser) return;
+    const handleOffline = () => setCloudSyncStatus('offline');
+    const handleOnline = () => {
+      setCloudSyncStatus('syncing');
+      saveRemoteProgress(cloudUser.uid, progressRef.current)
+        .then((ts) => {
+          setCloudLastSyncedAt(ts);
+          setCloudSyncStatus('synced');
+          setCloudError(null);
+        })
+        .catch(() => setCloudSyncStatus('offline'));
+    };
+    window.addEventListener('offline', handleOffline);
+    window.addEventListener('online', handleOnline);
+    return () => {
+      window.removeEventListener('offline', handleOffline);
+      window.removeEventListener('online', handleOnline);
+    };
+  }, [cloudUser]);
+
+  // Initial smart-merge on sign-in + real-time onSnapshot listener for multi-device sync
+  useEffect(() => {
+    if (!cloudUser || !isFirebaseConfigured) return;
+
+    let cancelled = false;
+    let unsubSnapshot: (() => void) | null = null;
+
+    const runInitialSync = async () => {
+      if (typeof navigator !== 'undefined' && !navigator.onLine) {
+        setCloudSyncStatus('offline');
+        return;
+      }
+      setCloudSyncStatus('syncing');
+      setCloudError(null);
+      try {
+        const remote = await fetchRemoteProgress(cloudUser.uid);
+        if (cancelled) return;
+
+        const merged = mergeProgress(progressRef.current, remote);
+        skipNextCloudPushRef.current = true;
+        setProgressRaw(merged);
+        saveProgress(merged);
+
+        const ts = await saveRemoteProgress(cloudUser.uid, merged);
+        if (cancelled) return;
+
+        initialSyncDoneUidRef.current = cloudUser.uid;
+        setCloudLastSyncedAt(ts);
+        setCloudSyncStatus('synced');
+
+        // Start listening to remote changes from other devices
+        unsubSnapshot = subscribeRemoteProgress(
+          cloudUser.uid,
+          (incomingRemote) => {
+            const incomingTs = incomingRemote.updatedAt || 0;
+            const currentTs = progressRef.current.updatedAt || 0;
+            if (incomingTs <= currentTs) return;
+            const reMerged = mergeProgress(progressRef.current, incomingRemote);
+            reMerged.updatedAt = incomingTs;
+            skipNextCloudPushRef.current = true;
+            setProgressRaw(reMerged);
+            saveProgress(reMerged);
+            setCloudLastSyncedAt(incomingTs);
+            setCloudSyncStatus('synced');
+          },
+          () => {
+            setCloudSyncStatus(
+              typeof navigator !== 'undefined' && !navigator.onLine ? 'offline' : 'error'
+            );
+          }
+        );
+      } catch {
+        if (!cancelled) {
+          setCloudSyncStatus(
+            typeof navigator !== 'undefined' && !navigator.onLine ? 'offline' : 'error'
+          );
+          setCloudError('Chưa đồng bộ được với đám mây. Dữ liệu vẫn an toàn trên máy.');
+        }
+      }
+    };
+
+    runInitialSync();
+
+    return () => {
+      cancelled = true;
+      if (unsubSnapshot) unsubSnapshot();
+    };
+  }, [cloudUser]);
+
+  // Debounced (2s) cloud push whenever local progress changes while signed in
+  useEffect(() => {
+    if (!cloudUser || !isFirebaseConfigured) return;
+    if (initialSyncDoneUidRef.current !== cloudUser.uid) return;
+    if (skipNextCloudPushRef.current) {
+      skipNextCloudPushRef.current = false;
+      return;
+    }
+
+    if (typeof navigator !== 'undefined' && !navigator.onLine) {
+      setCloudSyncStatus('offline');
+      return;
+    }
+
+    if (debounceTimerRef.current) {
+      window.clearTimeout(debounceTimerRef.current);
+    }
+
+    setCloudSyncStatus('syncing');
+    debounceTimerRef.current = window.setTimeout(async () => {
+      try {
+        const ts = await saveRemoteProgress(cloudUser.uid, progressRef.current);
+        setCloudLastSyncedAt(ts);
+        setCloudSyncStatus('synced');
+        setCloudError(null);
+      } catch {
+        setCloudSyncStatus(
+          typeof navigator !== 'undefined' && !navigator.onLine ? 'offline' : 'error'
+        );
+      }
+    }, 2000);
+
+    return () => {
+      if (debounceTimerRef.current) {
+        window.clearTimeout(debounceTimerRef.current);
+      }
+    };
+  }, [progress, cloudUser]);
+
+  const signInGoogle = useCallback(async () => {
+    setCloudError(null);
+    const res = await signInWithGoogle();
+    if (!res.ok && res.error) {
+      setCloudError(res.error);
+    }
+  }, []);
+
+  const signOutCloud = useCallback(async (clearLocal = false) => {
+    if (debounceTimerRef.current) {
+      window.clearTimeout(debounceTimerRef.current);
+    }
+    await signOutFromCloud();
+    setCloudUser(null);
+    initialSyncDoneUidRef.current = null;
+    setCloudLastSyncedAt(null);
+    setCloudError(null);
+    setCloudSyncStatus(isFirebaseConfigured ? 'guest' : 'unconfigured');
+    if (clearLocal) {
+      const fresh = createDefaultProgress();
+      skipNextCloudPushRef.current = true;
+      setProgressRaw((prev) => ({ ...fresh, settings: prev.settings }));
+    }
+  }, []);
+
+  const syncNow = useCallback(async () => {
+    if (!cloudUser || !isFirebaseConfigured) return;
+    if (typeof navigator !== 'undefined' && !navigator.onLine) {
+      setCloudSyncStatus('offline');
+      setCloudError('Đang ngoại tuyến — sẽ tự đồng bộ khi có mạng.');
+      return;
+    }
+    setCloudSyncStatus('syncing');
+    setCloudError(null);
+    try {
+      const remote = await fetchRemoteProgress(cloudUser.uid);
+      const merged = mergeProgress(progressRef.current, remote);
+      skipNextCloudPushRef.current = true;
+      setProgressRaw(merged);
+      saveProgress(merged);
+      const ts = await saveRemoteProgress(cloudUser.uid, merged);
+      setCloudLastSyncedAt(ts);
+      setCloudSyncStatus('synced');
+    } catch {
+      setCloudSyncStatus('error');
+      setCloudError('Đồng bộ ngay thất bại. Vui lòng thử lại sau.');
+    }
+  }, [cloudUser]);
 
   // Sync dark mode & global furigana classes on <html>
   useEffect(() => {
@@ -532,6 +791,14 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     kanjiModal,
     openKanjiModal,
     closeKanjiModal,
+    isCloudConfigured: isFirebaseConfigured,
+    cloudUser,
+    cloudSyncStatus,
+    cloudLastSyncedAt,
+    cloudError,
+    signInGoogle,
+    signOutCloud,
+    syncNow,
   };
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { MANIFEST } from '../data/loader';
+import { CloudSyncWidget } from './CloudSyncWidget';
 import type { TabId } from '../types';
 
 const NAV_ITEMS: { id: TabId; label: string; mobileLabel: string; icon: LucideIcon }[] = [
@@ -151,6 +152,9 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             >
               {progress.settings.darkMode ? <Sun size={16} /> : <Moon size={16} />}
             </button>
+
+            {/* Cloud Sync compact button / avatar */}
+            <CloudSyncWidget variant="header" />
 
             {/* Share / About Button */}
             <button
