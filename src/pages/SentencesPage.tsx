@@ -9,10 +9,8 @@ import {
   ChevronDown,
   ChevronUp,
   Flag,
-  HelpCircle,
   Languages,
   Layers,
-  Lightbulb,
   PenTool,
   Puzzle,
   RotateCcw,
@@ -196,20 +194,27 @@ export const SentencesPage: React.FC = () => {
     sentenceReviewSet,
   ]);
 
-  // Rebuild active practice deck when filters or shuffle toggle change
+  const filteredSentencesRef = useRef<SentenceItem[]>(filteredSentences);
+  filteredSentencesRef.current = filteredSentences;
+
+  // Rebuild active practice deck ONLY when the user explicitly changes filters, shuffle, or mode.
+  // Never depend on `filteredSentences` or `progress` sets so clicking "Xem đáp án" / "Thuộc câu" / "Cần ôn"
+  // or background Cloud Sync never resets `idx` back to 0 or closes the revealed answer panel!
   useEffect(() => {
-    const list = shuffledOrder ? shuffleArray(filteredSentences) : filteredSentences;
+    const source = filteredSentencesRef.current;
+    const list = shuffledOrder ? shuffleArray(source) : source;
     setDeck(list);
     setIdx(0);
     setJpInput('');
     setViInput('');
     setHintLevel(0);
     setCheckState('idle');
-  }, [filteredSentences, shuffledOrder, mode]);
+  }, [setFilter, diffFilter, tagFilter, statusFilter, shuffledOrder, mode]);
 
   const current: SentenceItem | undefined = deck[idx];
+  const currentId = current?.id;
 
-  // Rebuild shuffled blocks when current item or blockLang changes
+  // Rebuild shuffled blocks ONLY when the active sentence ID or block language changes
   useEffect(() => {
     if (!current) {
       setAvailableBlocks([]);
@@ -220,7 +225,8 @@ export const SentencesPage: React.FC = () => {
     const tagged = rawBlocks.map((text, i) => ({ id: i, text }));
     setAvailableBlocks(shuffleArray(tagged));
     setSelectedBlocks([]);
-  }, [current, blockLang]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentId, blockLang]);
 
   const resetQuestionState = () => {
     setJpInput('');
@@ -353,9 +359,17 @@ export const SentencesPage: React.FC = () => {
 
           {item.acceptedJp && item.acceptedJp.length > 1 && (
             <div className="text-[11px] text-slate-500 dark:text-slate-400 pt-1">
-              Cách viết hợp lệ khác:{' '}
+              Cách viết tiếng Nhật hợp lệ khác:{' '}
               <span className="font-jp text-slate-700 dark:text-slate-200">
-                {item.acceptedJp.slice(0, 3).join(' ／ ')}
+                {item.acceptedJp.slice(0, 4).join(' ／ ')}
+              </span>
+            </div>
+          )}
+          {item.acceptedVi && item.acceptedVi.length > 1 && (
+            <div className="text-[11px] text-slate-500 dark:text-slate-400">
+              Cách dịch tiếng Việt chấp nhận:{' '}
+              <span className="text-slate-700 dark:text-slate-200">
+                {item.acceptedVi.slice(0, 4).join(' · ')}
               </span>
             </div>
           )}
@@ -810,53 +824,32 @@ export const SentencesPage: React.FC = () => {
               )}
             </div>
 
-            {/* PROGRESSIVE 3-STEP HINTS */}
-            {!isAnsweredOrRevealed && (
-              <div className="space-y-2">
-                <div className="flex flex-wrap items-center justify-center gap-1.5">
-                  <button
-                    type="button"
-                    onClick={() => setHintLevel((h) => (h < 1 ? 1 : h < 2 ? 2 : 3))}
-                    disabled={hintLevel >= 3}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-amber-300 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 text-xs font-bold cursor-pointer disabled:opacity-45"
-                  >
-                    <Lightbulb size={14} />
-                    <span>
-                      {hintLevel === 0
-                        ? 'Gợi ý 1: Mẫu ngữ pháp'
-                        : hintLevel === 1
-                          ? 'Gợi ý 2: Từ vựng'
-                          : hintLevel === 2
-                            ? 'Gợi ý 3: Khung câu'
-                            : 'Đã mở hết 3 gợi ý'}
-                    </span>
-                  </button>
-                </div>
-
-                {hintLevel > 0 && (
-                  <div className="rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-900/60 p-3 space-y-1 text-xs text-amber-950 dark:text-amber-100">
-                    {hintLevel >= 1 && (
-                      <div>
-                        <strong className="text-amber-800 dark:text-amber-300">1. Ngữ pháp: </strong>
-                        <span className="font-jp font-semibold">{current.hints.grammar}</span>
-                      </div>
-                    )}
-                    {hintLevel >= 2 && (
-                      <div>
-                        <strong className="text-amber-800 dark:text-amber-300">2. Từ vựng: </strong>
-                        <span className="font-jp">{current.hints.vocab}</span>
-                      </div>
-                    )}
-                    {hintLevel >= 3 && (
-                      <div>
-                        <strong className="text-amber-800 dark:text-amber-300">3. Khung câu: </strong>
-                        <span className="font-jp font-semibold">{current.hints.template}</span>
-                      </div>
-                    )}
-                  </div>
-                )}
-              </div>
-            )}
+            {/* PROGRESSIVE 3-STEP HINTS (reusing existing JSON hints directly) */}
+            <HintPanel
+              level={hintLevel}
+              steps={[
+                {
+                  label: 'Ngữ pháp',
+                  content: <span className="font-jp font-semibold">{current.hints.grammar}</span>,
+                },
+                {
+                  label: 'Từ vựng',
+                  content: <span className="font-jp">{current.hints.vocab}</span>,
+                },
+                {
+                  label: 'Khung câu',
+                  content: <span className="font-jp font-semibold">{current.hints.template}</span>,
+                },
+              ]}
+              commonMistake={current.commonMistake}
+              isWrong={checkState === 'wrong'}
+              answered={isAnsweredOrRevealed}
+              onNextHint={() => {
+                setHintLevel((h) => (h < 3 ? ((h + 1) as 1 | 2 | 3) : 3));
+                recordUsedHint(current.id, true);
+              }}
+              onRevealAnswer={handleReveal}
+            />
 
             {/* ANSWER AREA BY MODE */}
             {mode === 'vi-jp' && (
@@ -881,21 +874,12 @@ export const SentencesPage: React.FC = () => {
                   }
                 />
                 {!isAnsweredOrRevealed && (
-                  <div className="flex flex-wrap gap-2">
-                    <button
-                      type="submit"
-                      className="flex-1 h-11 rounded-xl bg-teal-700 hover:bg-teal-600 text-white font-bold text-sm cursor-pointer transition-colors"
-                    >
-                      Kiểm tra (Enter)
-                    </button>
-                    <button
-                      type="button"
-                      onClick={handleReveal}
-                      className="h-11 px-4 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer"
-                    >
-                      <HelpCircle size={15} /> Xem đáp án
-                    </button>
-                  </div>
+                  <button
+                    type="submit"
+                    className="w-full h-11 rounded-xl bg-teal-700 hover:bg-teal-600 text-white font-bold text-sm cursor-pointer transition-colors"
+                  >
+                    Kiểm tra (Enter)
+                  </button>
                 )}
               </form>
             )}
@@ -915,21 +899,12 @@ export const SentencesPage: React.FC = () => {
                   className="w-full h-12 px-4 rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm sm:text-base font-medium text-slate-900 dark:text-white focus:outline-none focus:border-teal-600 disabled:opacity-70"
                 />
                 {!isAnsweredOrRevealed && (
-                  <div className="flex flex-wrap gap-2">
-                    <button
-                      type="submit"
-                      className="flex-1 h-11 rounded-xl bg-teal-700 hover:bg-teal-600 text-white font-bold text-sm cursor-pointer transition-colors"
-                    >
-                      Kiểm tra (Enter)
-                    </button>
-                    <button
-                      type="button"
-                      onClick={handleReveal}
-                      className="h-11 px-4 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold inline-flex items-center gap-1.5 cursor-pointer"
-                    >
-                      <HelpCircle size={15} /> Xem đáp án
-                    </button>
-                  </div>
+                  <button
+                    type="submit"
+                    className="w-full h-11 rounded-xl bg-teal-700 hover:bg-teal-600 text-white font-bold text-sm cursor-pointer transition-colors"
+                  >
+                    Kiểm tra (Enter)
+                  </button>
                 )}
               </form>
             )}
@@ -999,13 +974,6 @@ export const SentencesPage: React.FC = () => {
                       className="h-11 px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold inline-flex items-center gap-1 cursor-pointer disabled:opacity-40"
                     >
                       <RotateCcw size={14} /> Ghép lại
-                    </button>
-                    <button
-                      type="button"
-                      onClick={handleReveal}
-                      className="h-11 px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold inline-flex items-center gap-1 cursor-pointer"
-                    >
-                      <HelpCircle size={14} /> Xem đáp án
                     </button>
                   </div>
                 )}
